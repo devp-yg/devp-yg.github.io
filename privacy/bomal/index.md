@@ -1,10 +1,10 @@
 ---
 layout: default
 lang: ko
-i18n_key: rtvideoPrivacy
+i18n_key: bomalPrivacy
 title: "개인정보 처리방침 | 보말"
 description: "보말 앱의 개인정보 처리 및 이용에 관한 안내입니다."
-permalink: /privacy/rtvideo/
+permalink: /privacy/bomal/
 styles:
   - /assets/css/pages/legal.css
 ---
@@ -12,21 +12,21 @@ styles:
 <article id="main">
   <header class="special container">
     <span class="icon fa-tablet" aria-hidden="true"></span>
-    <h2><strong data-i18n="rtvideoPrivacy.title">개인정보 처리방침</strong></h2>
+    <h2><strong data-i18n="bomalPrivacy.title">개인정보 처리방침</strong></h2>
   </header>
 
   <section class="wrapper style1 container legal-content app-policy-content">
-    <div class="policy-app-target policy-app-target--compact" aria-label="적용 대상" data-i18n-aria-label="rtvideoPrivacy.targetLabel">
-      <span class="policy-app-target-label" data-i18n="rtvideoPrivacy.targetLabel">적용 대상</span>
+    <div class="policy-app-target policy-app-target--compact" aria-label="적용 대상" data-i18n-aria-label="bomalPrivacy.targetLabel">
+      <span class="policy-app-target-label" data-i18n="bomalPrivacy.targetLabel">적용 대상</span>
       <div class="policy-app-target-details">
-        <strong class="policy-app-target-name" data-i18n="rtvideoPrivacy.appName">보말</strong>
-        <span class="policy-app-target-description" data-i18n="rtvideoPrivacy.appDescription">실시간 자막 번역</span>
+        <strong class="policy-app-target-name" data-i18n="bomalPrivacy.appName">보말</strong>
+        <span class="policy-app-target-description" data-i18n="bomalPrivacy.appDescription">실시간 자막 번역</span>
       </div>
-      <ul class="policy-app-platforms" aria-label="지원 플랫폼" data-i18n-aria-label="rtvideoPrivacy.platformsLabel">
+      <ul class="policy-app-platforms" aria-label="지원 플랫폼" data-i18n-aria-label="bomalPrivacy.platformsLabel">
         <li>iOS</li>
       </ul>
     </div>
-    <div data-i18n-html="rtvideoPrivacy.content">
+    <div data-i18n-html="bomalPrivacy.content">
 {% capture policy_fallback %}
 <h2>제1조(개인정보의 처리 목적)</h2>
 

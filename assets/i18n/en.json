@@ -72,11 +72,11 @@
       "title": "Privacy Policy | Devp-YG",
       "description": "Privacy policy for Devp-YG applications."
     },
-    "rtvideo": {
+    "bomal": {
       "title": "Bomal - Live Translation Captions | Devp-YG",
       "description": "Meet Bomal, which turns audio playing in other apps into translated captions on iPhone and iPad."
     },
-    "rtvideoPrivacy": {
+    "bomalPrivacy": {
       "title": "Privacy Policy | Bomal",
       "description": "Information about the processing and use of personal information by the Bomal app."
     },
@@ -123,8 +123,8 @@
     "citybus": "CityBus",
     "movlog": "Movlog",
     "contact": "Contact",
-    "rtvideo": "Bomal",
-    "rtvideoDescription": "Translates speech into captions in real time",
+    "bomal": "Bomal",
+    "bomalDescription": "Translates speech into captions in real time",
     "snapqr": "SnapQR",
     "snapqrDescription": "Simple QR code creation",
     "fareflow": "FareFlow",
@@ -186,7 +186,7 @@
     "taghereDescription": "Remember this place and the spaces within it. Save places, record visits with location and Bluetooth, and look back by date.",
     "markdamName": "Markdam",
     "markdamDescription": "A Markdown viewer for reading text, tables, images, and diagrams, with PDF export for the same document.",
-    "rtvideoName": "Bomal",
+    "bomalName": "Bomal",
     "markdamScreenAlt": "Markdam Markdown reading screen",
     "findMyCity": "Find my city",
     "toolsTitle": "Small tools<br>that make a difference",
@@ -195,8 +195,8 @@
     "supportTitle": "Let’s make apps more helpful together.",
     "supportLead": "Tell us about a problem, a feature you need, or an idea for something new.",
     "sendEmail": "Send an email",
-    "rtvideoDescription": "Live translation captions for audio playing in another app. Read along in your preferred language.",
-    "rtvideoScreenAlt": "Bomal live translation captions screen",
+    "bomalDescription": "Live translation captions for audio playing in another app. Read along in your preferred language.",
+    "bomalScreenAlt": "Bomal live translation captions screen",
     "totalProducts": "Apps",
     "recentEyebrow": "NEW & NOTEWORTHY",
     "recentTitle": "Meet your next<br><em>app.</em>",
@@ -537,7 +537,7 @@
       "brandDescription": "Markdown Viewer",
       "shortName": "Markdam"
     },
-    "rtvideo": {
+    "bomal": {
       "name": "Bomal",
       "subtitle": "Live Translation Captions",
       "description": "Turn audio from videos and other content playing on iPhone or iPad into translated captions. Follow the original and translation in the app or a floating PiP caption window.",
@@ -657,7 +657,7 @@
     "targetLabel": "Applies to",
     "intro": "Devp-YG distributes the following applications (collectively, the \"Devp-YG Applications\").",
     "applies": "The privacy policy for the Devp-YG Applications listed above is as follows.",
-    "specificPolicies": "See the app-specific privacy policies for TagHere, Markdam, and Bomal: <a href=\"/privacy/taghere/\">TagHere</a> · <a href=\"/privacy/markdam/\">Markdam</a> · <a href=\"/privacy/rtvideo/\">Bomal</a>",
+    "specificPolicies": "See the app-specific privacy policies for TagHere, Markdam, and Bomal: <a href=\"/privacy/taghere/\">TagHere</a> · <a href=\"/privacy/markdam/\">Markdam</a> · <a href=\"/privacy/bomal/\">Bomal</a>",
     "articleHeading": "Privacy Policy",
     "appList": "<li>Daejeon Bus – Daejeon Metropolitan City</li><li>Busan Bus – Busan Metropolitan City</li><li>Gwangju Bus – Gwangju Metropolitan City</li><li>Andong Bus – Andong, Gyeongsangbuk-do</li><li>Yeosu Bus – Yeosu, Jeollanam-do</li><li>Incheon Bus – Incheon Metropolitan City</li><li>Tplus Mobile real-time usage widget</li><li>Movlog: Map Your Story</li><li>FareFlow</li><li>SnapQR</li>",
     "articles": [
@@ -703,7 +703,7 @@
       }
     ]
   },
-  "rtvideo": {
+  "bomal": {
     "eyebrow": "LISTEN TO IT. READ IT.",
     "title": "Audio in playback,<br><em>captions you can read.</em>",
     "description": "Bomal recognizes speech from video and audio playing in another app, then translates it into your chosen language. Follow along in the app or a floating PiP caption window.",
@@ -893,7 +893,7 @@
       "<p>If the purposes or categories of processing, external services, retention periods, or consent management methods change, the changes and their effective date will be posted on this page. Previous versions will be maintained separately. Where a change requires additional consent, it will be obtained before the change takes effect.</p>"
     ]
   },
-  "rtvideoPrivacy": {
+  "bomalPrivacy": {
     "title": "Privacy Policy",
     "targetLabel": "Scope",
     "appName": "Bomal",
