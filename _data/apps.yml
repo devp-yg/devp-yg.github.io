@@ -219,7 +219,7 @@
 
 - id: myaioffice
   short_name: MyAIOffice
-  home_screenshot: /assets/images/projects/myaioffice/shared-office-demo.png
+  home_screenshot: /assets/images/projects/myaioffice/shared-office-demo.webp
   intro_url: /myaioffice/
   project_url: https://github.com/devp-yg/MyAIOffice
   platform: desktop
