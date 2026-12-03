@@ -706,7 +706,7 @@
     "platformNote": "iOS 출시 · macOS 준비 중",
     "eyebrow": "LISTEN TO IT. READ IT.",
     "title": "재생 중인 음성을<br><em>읽는 자막으로.</em>",
-    "description": "다른 앱에서 재생 중인 영상이나 오디오의 음성을 인식해 선택한 언어로 번역합니다. 콘텐츠를 보면서 앱 창이나 떠 있는 PiP 자막 창에서 번역을 확인하세요.",
+    "description": "보말은 ‘보이는 말’이라는 뜻을 담았습니다. 다른 앱에서 재생 중인 영상이나 오디오의 음성을 선택한 언어로 번역해, 앱 화면이나 떠 있는 PiP 창에 자막으로 보여줍니다.",
     "privacyLink": "개인정보 처리방침 ↗",
     "metaPlatformLabel": "플랫폼",
     "metaPlatform": "iPhone · iPad",

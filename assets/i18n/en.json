@@ -707,7 +707,7 @@
     "platformNote": "Available on iOS · macOS coming soon",
     "eyebrow": "LISTEN TO IT. READ IT.",
     "title": "Audio in playback,<br><em>captions you can read.</em>",
-    "description": "Bomal recognizes speech from video and audio playing in another app, then translates it into your chosen language. Follow along in the app or a floating PiP caption window.",
+    "description": "Bomal takes its name from the Korean phrase for “visible words.” It translates speech from video and audio playing in other apps into captions, shown in the app or a floating PiP window.",
     "privacyLink": "Privacy policy ↗",
     "metaPlatformLabel": "Platform",
     "metaPlatform": "iPhone · iPad",
