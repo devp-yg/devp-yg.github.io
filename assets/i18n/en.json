@@ -704,6 +704,7 @@
     ]
   },
   "bomal": {
+    "platformNote": "Available on iOS · macOS coming soon",
     "eyebrow": "LISTEN TO IT. READ IT.",
     "title": "Audio in playback,<br><em>captions you can read.</em>",
     "description": "Bomal recognizes speech from video and audio playing in another app, then translates it into your chosen language. Follow along in the app or a floating PiP caption window.",
