@@ -193,6 +193,7 @@
   portfolio_order: 10
   name: 보말 - 실시간 번역 자막
   launched_at: 2026-12-02
+  macos_launched_at: 2026-12-07
   version: 1.0.1
   minimum_ios: "26"
   minimum_macos: "26"
