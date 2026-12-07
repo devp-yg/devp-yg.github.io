@@ -217,7 +217,7 @@
     margin-top: 28px;
 }
 
-.movlog-meta span + span {
+.movlog-meta > span + span {
     border-left: 1px solid var(--movlog-line);
     padding-left: 18px;
 }
@@ -306,6 +306,116 @@
     right: 0;
     top: 104px;
     transform: rotate(9deg);
+}
+
+.movlog-highlights {
+    background: #fffdf7;
+    border-block: 1px solid var(--movlog-line);
+    padding: clamp(64px, 8vw, 112px) clamp(20px, 3vw, 32px);
+    scroll-margin-top: 76px;
+}
+
+.movlog-highlights h2 {
+    font-size: clamp(2.2rem, 4.6vw, 4rem);
+    margin: 0 auto clamp(32px, 5vw, 58px);
+    max-width: 840px;
+    text-align: center;
+    text-wrap: balance;
+}
+
+.movlog-highlights:lang(ko) {
+    word-break: keep-all;
+}
+
+.movlog-highlight-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.movlog-highlight {
+    border: 1px solid var(--movlog-line);
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.movlog-highlight-visits {
+    background: #eef4dc;
+}
+
+.movlog-highlight-replay {
+    background: #fae9d5;
+}
+
+.movlog-highlight-copy {
+    flex: 1;
+    padding: clamp(23px, 4vw, 42px);
+}
+
+.movlog-highlight-copy .movlog-kicker {
+    color: #5e4c3e;
+    margin-bottom: 12px;
+}
+
+.movlog-highlight-copy h3 {
+    color: var(--movlog-ink);
+    font-size: clamp(1.65rem, 2.8vw, 2.65rem);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.22;
+    margin: 0 0 14px;
+    text-wrap: balance;
+}
+
+.movlog-highlight-copy > p:not(.movlog-kicker) {
+    color: #5e4c3e;
+    line-height: 1.72;
+    margin: 0;
+}
+
+.movlog-highlight-copy .movlog-checks {
+    margin-top: 24px;
+}
+
+.movlog-highlight-copy .movlog-checks li {
+    padding-block: 12px;
+}
+
+.movlog-highlight-copy .movlog-checks li::before {
+    color: #527025;
+}
+
+.movlog-highlight-media {
+    align-items: center;
+    background: radial-gradient(ellipse at 50% 100%, rgba(255, 253, 247, 0.94), transparent 74%);
+    display: flex;
+    gap: clamp(10px, 2vw, 20px);
+    justify-content: center;
+    padding: 0 clamp(16px, 3vw, 32px) clamp(24px, 5vw, 48px);
+}
+
+.movlog-highlight-media img {
+    background: var(--movlog-card);
+    border: 5px solid #2c211c;
+    border-radius: clamp(20px, 3vw, 32px);
+    box-shadow: 0 15px 30px rgba(63, 43, 32, 0.19);
+    display: block;
+    height: auto;
+    width: min(46%, 217px);
+}
+
+.movlog-highlight-replay img {
+    width: min(64%, 217px);
+}
+
+@media screen and (max-width: 760px) {
+    .movlog-highlight-grid {
+        grid-template-columns: minmax(0, 1fr);
+        margin: 0 auto;
+        max-width: 560px;
+    }
 }
 
 .movlog-intro {
@@ -647,6 +757,19 @@
 .movlog-moment-parking {
     background: #d9eafa;
     grid-column: span 7;
+}
+
+.movlog-moment-snapshot,
+.movlog-moment-trash {
+    grid-column: span 6;
+}
+
+.movlog-moment-snapshot {
+    background: #f2e6ff;
+}
+
+.movlog-moment-trash {
+    background: #f5e7d6;
 }
 
 .movlog-discovery {
@@ -1164,11 +1287,7 @@
         grid-template-columns: 1fr;
     }
 
-    .movlog-moment-card,
-    .movlog-moment-visit,
-    .movlog-moment-weather,
-    .movlog-moment-photo,
-    .movlog-moment-parking {
+    .movlog-moment-card {
         grid-column: auto;
         min-height: 280px;
     }
