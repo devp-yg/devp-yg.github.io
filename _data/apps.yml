@@ -184,6 +184,7 @@
   store_url: https://apps.apple.com/kr/app/id6822787818
 
 - id: bomal
+  platforms: [iOS, macOS]
   short_name: 보말
   home_screenshot: /assets/images/apps/bomal/screenshots/bomal-captions.png
   intro_url: /bomal/
@@ -192,9 +193,10 @@
   portfolio_order: 10
   name: 보말 - 실시간 번역 자막
   launched_at: 2026-12-02
-  version: 1.0.0
+  version: 1.0.1
   minimum_ios: "26"
-  description: iPhone·iPad에서 재생 중인 영상과 오디오의 음성을 인식해 선택한 언어의 번역 자막으로 보여줍니다. 앱 창이나 PiP 자막 창에서 원문과 번역을 확인하세요.
+  minimum_macos: "26"
+  description: iPhone·iPad와 Mac에서 재생 중인 영상과 오디오의 음성을 선택한 언어의 번역 자막으로 보여줍니다.
   image: /assets/images/apps/bomal/bomal-icon.png
   image_alt: 보말 앱 아이콘
   store_url: https://apps.apple.com/kr/app/id6841945365
