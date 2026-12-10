@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - uses: ruby/setup-ruby@v1
@@ -38,7 +38,7 @@ jobs:
       - name: Validate data and compile with GitHub Pages Jekyll
         run: |
           python3 scripts/security-archive/validate.py
-          gem install jekyll --version 3.10.0 --no-document
+          gem install jekyll:3.10.0 kramdown-parser-gfm:1.1.0 --no-document
           jekyll _3.10.0_ build --safe --destination "$RUNNER_TEMP/archive-root"
           python3 scripts/security-archive/validate.py --build "$RUNNER_TEMP/archive-root"
           jekyll _3.10.0_ build --safe --baseurl /pages-preview --destination "$RUNNER_TEMP/archive-preview"
@@ -50,7 +50,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Collect candidate metadata
@@ -60,7 +60,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/security-archive"
           python3 scripts/security-archive/check_links.py --output "$RUNNER_TEMP/security-archive/links.json"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: security-archive-review
@@ -76,8 +76,8 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
         with:
           name: security-archive-review
           path: ${{ runner.temp }}/security-archive/
