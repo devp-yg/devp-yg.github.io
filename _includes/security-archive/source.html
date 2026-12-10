@@ -1,0 +1,22 @@
+{% assign document = include.source %}
+<article class="sa-card sa-source" id="source-{{ document.id }}">
+    <div class="sa-meta">{{ document.publisher | escape }} · <time datetime="{{ document.publishedAt }}">{{ document.publishedAt }}</time> · {{ site.data.security_archive.taxonomy.sourceTypes[document.sourceType] }}</div>
+    <h3><a href="{{ '/security-archive/sources/' | append: document.id | append: '/' | relative_url }}">{{ document.title | escape }}</a></h3>
+    <p>{{ document.summary | escape }}</p>
+    <ul>{% for finding in document.keyFindings %}<li>{{ finding | escape }}</li>{% endfor %}</ul>
+    <p class="sa-source-links">
+        <a href="{{ document.originalUrl | escape }}" rel="noopener noreferrer">원문 보기 ↗</a>
+        {% if document.alternateUrl %}<a href="{{ document.alternateUrl | escape }}" rel="noopener noreferrer">관련 문서 ↗</a>{% endif %}
+        {% if document.archivedFile %}<a href="{{ document.archivedFile | relative_url }}">보존 파일</a>{% endif %}
+        {% if document.archivedUrl %}<a href="{{ document.archivedUrl | escape }}" rel="noopener noreferrer">보존 자료 ↗</a>{% endif %}
+        {% if document.linkStatus != 'available' %}<span class="sa-meta">원문 상태: {{ document.linkStatus | replace: 'unavailable', '접근 불가' | replace: 'restricted', '접근 제한' | replace: 'unchecked', '재확인 필요' }}</span>{% endif %}
+    </p>
+    {% if include.connections %}
+    <ul class="sa-connected">
+        {% for id in document.incidentIds %}
+            {% assign incident = site.data.security_archive.incidents | where: 'id', id | first %}
+            <li><a href="{{ '/security-archive/incidents/' | append: incident.slug | append: '/' | relative_url }}">{{ incident.title | escape }}</a></li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+</article>

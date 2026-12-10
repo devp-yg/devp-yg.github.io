@@ -1,0 +1,10 @@
+{%- assign sa_parts = include.value | append: '' | split: '.' -%}
+{%- assign sa_digits = sa_parts[0] | remove: '-' | split: '' -%}
+{%- assign sa_first = sa_parts[0] | slice: 0 -%}
+{%- if sa_first == '-' -%}−{%- endif -%}
+{%- for sa_digit in sa_digits -%}
+    {{- sa_digit -}}
+    {%- assign sa_remainder = forloop.rindex0 | modulo: 3 -%}
+    {%- unless forloop.last -%}{%- if sa_remainder == 0 -%},{%- endif -%}{%- endunless -%}
+{%- endfor -%}
+{%- if sa_parts[1] -%}.{{- sa_parts[1] -}}{%- endif -%}

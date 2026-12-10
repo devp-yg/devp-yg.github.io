@@ -1,0 +1,798 @@
+{
+  "lgu-plus-2023": [
+    {
+      "id": "lgu-plus-2023-01",
+      "date": "2023-01-10",
+      "title": "초기 유출 공개",
+      "description": "회사가 고객 약 18만 명의 유출을 파악했다고 설명했습니다.",
+      "sourceIds": [
+        "lgu-early"
+      ]
+    },
+    {
+      "id": "lgu-plus-2023-02",
+      "date": "2023-07-12",
+      "title": "조사 결과와 처분",
+      "description": "당국이 유출 추정 시점과 중복 제거 레코드 수를 발표했습니다.",
+      "sourceIds": [
+        "lgu-pipc"
+      ]
+    }
+  ],
+  "kakao-openchat-2023": [
+    {
+      "id": "kakao-openchat-2023-01",
+      "date": "2023-03-13",
+      "title": "거래 정황 공개",
+      "description": "언론이 개인정보 불법 거래 정황과 기업 설명을 보도했습니다.",
+      "sourceIds": [
+        "kakao-first"
+      ]
+    },
+    {
+      "id": "kakao-openchat-2023-02",
+      "date": "2024-05-22",
+      "title": "개인정보위 제재 의결",
+      "description": "안전조치 및 통지 의무 위반을 판단했습니다.",
+      "sourceIds": [
+        "kakao-pipc"
+      ]
+    },
+    {
+      "id": "kakao-openchat-2023-03",
+      "date": "2026-01-15",
+      "title": "처분 취소 소송 1심 선고",
+      "description": "보도에 따르면 서울행정법원은 카카오의 청구를 기각했습니다.",
+      "sourceIds": [
+        "kakao-court-news"
+      ]
+    }
+  ],
+  "golfzon-2023": [
+    {
+      "id": "golfzon-2023-01",
+      "date": "2023-11-22",
+      "title": "업무망 접근과 자료 유출",
+      "description": "당국이 업무 파일 서버 접근과 외부 유출을 확인했습니다.",
+      "sourceIds": [
+        "golfzon-pipc"
+      ]
+    },
+    {
+      "id": "golfzon-2023-02",
+      "date": "2023-11-24",
+      "title": "장애 원인 공개",
+      "description": "회사가 랜섬웨어 공격이라고 발표했습니다.",
+      "sourceIds": [
+        "golfzon-first"
+      ]
+    },
+    {
+      "id": "golfzon-2023-03",
+      "date": "2023-12-14",
+      "title": "일부 고객에게 유출 안내",
+      "description": "회사가 정보 유출을 통지했습니다.",
+      "sourceIds": [
+        "golfzon-notify"
+      ]
+    },
+    {
+      "id": "golfzon-2023-04",
+      "date": "2024-05-08",
+      "title": "개인정보위 제재 의결",
+      "description": "이용자와 임직원 피해 및 안전조치 위반을 확인했습니다.",
+      "sourceIds": [
+        "golfzon-pipc"
+      ]
+    }
+  ],
+  "court-network-2024": [
+    {
+      "id": "court-network-2024-04",
+      "date": "2023-11-30",
+      "title": "악성코드 감염 공개",
+      "description": "법원행정처가 악성코드 감염과 자료 유출 정황을 설명했습니다.",
+      "sourceIds": [
+        "court-first"
+      ]
+    },
+    {
+      "id": "court-network-2024-05",
+      "date": "2023-12-07",
+      "title": "개인정보 유출 신고",
+      "description": "법원행정처가 개인정보 유출을 신고하고 홈페이지에 안내문을 올렸습니다.",
+      "sourceIds": [
+        "court-pipc"
+      ]
+    },
+    {
+      "id": "court-network-2024-03",
+      "date": "2024-03-04",
+      "title": "법원행정처의 유출 공개",
+      "description": "법원행정처가 개인정보 유출 사실을 인정했습니다.",
+      "sourceIds": [
+        "court-disclosure"
+      ]
+    },
+    {
+      "id": "court-network-2024-01",
+      "date": "2024-05-11",
+      "title": "관계기관 수사 결과 보도",
+      "description": "수사 결과에서 전산망 자료 반출이 알려졌습니다.",
+      "sourceIds": [
+        "court-police-news"
+      ]
+    },
+    {
+      "id": "court-network-2024-02",
+      "date": "2025-01-08",
+      "title": "개인정보위 제재 의결",
+      "description": "복원 자료에 포함된 개인정보 및 위반 사항을 발표했습니다.",
+      "sourceIds": [
+        "court-pipc",
+        "court-news"
+      ]
+    }
+  ],
+  "skt-usim-2025": [
+    {
+      "id": "skt-usim-2025-01",
+      "date": "2025-04-18",
+      "title": "가입자 데이터 유출",
+      "description": "이동통신 가입자 정보가 외부로 유출됐습니다. 앞선 내부망 침해는 2021년 8월로 조사됐습니다.",
+      "sourceIds": [
+        "skt-pipc"
+      ]
+    },
+    {
+      "id": "skt-usim-2025-02",
+      "date": "2025-04-19",
+      "title": "이상 징후 인지",
+      "description": "비정상 전송 정황을 파악했습니다.",
+      "sourceIds": [
+        "skt-first"
+      ]
+    },
+    {
+      "id": "skt-usim-2025-03",
+      "date": "2025-04-22",
+      "title": "고객 공지",
+      "description": "유심 정보 유출 의심 정황을 공개했습니다.",
+      "sourceIds": [
+        "skt-first"
+      ]
+    },
+    {
+      "id": "skt-usim-2025-04",
+      "date": "2025-07-04",
+      "title": "과기정통부 최종 조사 발표",
+      "description": "합동조사 결과와 보안 개선 방안을 발표했습니다.",
+      "sourceIds": [
+        "skt-msit"
+      ]
+    },
+    {
+      "id": "skt-usim-2025-05",
+      "date": "2025-08-27",
+      "title": "개인정보위 제재 의결",
+      "description": "중복을 제거한 피해 인원과 제재 내용을 공개했습니다.",
+      "sourceIds": [
+        "skt-pipc"
+      ]
+    }
+  ],
+  "lotte-card-2025": [
+    {
+      "id": "lotte-card-2025-01",
+      "date": "2025-09-01",
+      "title": "침해 신고와 최초 공개",
+      "description": "온라인 결제 서버의 침해가 알려졌습니다.",
+      "sourceIds": [
+        "lotte-first"
+      ]
+    },
+    {
+      "id": "lotte-card-2025-02",
+      "date": "2025-09-18",
+      "title": "고객 유출 규모 공개",
+      "description": "회사는 약 297만 명의 고객정보가 유출됐다고 발표했습니다.",
+      "sourceIds": [
+        "lotte-scope"
+      ]
+    },
+    {
+      "id": "lotte-card-2025-03",
+      "date": "2026-03-11",
+      "title": "개인정보위 제재 의결",
+      "description": "안전조치 관련 제재를 의결했습니다.",
+      "sourceIds": [
+        "lotte-pipc"
+      ]
+    },
+    {
+      "id": "lotte-card-2025-04",
+      "date": "2026-07-31",
+      "title": "금융위 업무정지와 과징금 의결",
+      "description": "금융당국이 신용정보 유출과 관련해 별도 제재를 의결했습니다.",
+      "sourceIds": [
+        "lotte-fsc"
+      ]
+    },
+    {
+      "id": "lotte-card-2025-05",
+      "date": "2026-11-23",
+      "title": "공시 관련 별도 제재 보도",
+      "description": "회사채 발행 과정의 공시 문제에 대해 추가 의결됐다고 보도됐습니다.",
+      "sourceIds": [
+        "lotte-bonds"
+      ]
+    }
+  ],
+  "kt-femtocell-2025": [
+    {
+      "id": "kt-femtocell-2025-06",
+      "date": "2025-09-04",
+      "title": "무단 소액결제 피해 보도",
+      "description": "광명 일대 피해 신고와 경찰 수사 소식이 공개됐습니다.",
+      "sourceIds": [
+        "kt-disclosure"
+      ]
+    },
+    {
+      "id": "kt-femtocell-2025-01",
+      "date": "2025-09-08",
+      "title": "침해사고 신고",
+      "description": "KT가 불법 소형 기지국 접속을 확인하고 신고했습니다.",
+      "sourceIds": [
+        "kt-msit"
+      ]
+    },
+    {
+      "id": "kt-femtocell-2025-02",
+      "date": "2025-09-10",
+      "title": "초기 피해 통계 공개",
+      "description": "초기 확인한 무단 소액결제 건수와 금액이 보도됐습니다.",
+      "sourceIds": [
+        "kt-first"
+      ]
+    },
+    {
+      "id": "kt-femtocell-2025-03",
+      "date": "2025-10-17",
+      "title": "무단 결제 피해 규모 갱신",
+      "description": "KT가 무단 결제로 피해를 본 이용자를 368명으로 발표했습니다.",
+      "sourceIds": [
+        "kt-review"
+      ]
+    },
+    {
+      "id": "kt-femtocell-2025-04",
+      "date": "2025-12-29",
+      "title": "과기정통부 최종 조사 발표",
+      "description": "장비 접속 인증을 포함한 보안관리 실패를 확인했습니다.",
+      "sourceIds": [
+        "kt-msit"
+      ]
+    },
+    {
+      "id": "kt-femtocell-2025-05",
+      "date": "2026-07-30",
+      "title": "개인정보위 조사와 제재 공개",
+      "description": "개인정보 유출 기준으로 16,647명을 확인했습니다.",
+      "sourceIds": [
+        "kt-pipc"
+      ]
+    }
+  ],
+  "netmarble-2025": [
+    {
+      "id": "netmarble-2025-01",
+      "date": "2025-11-22",
+      "title": "유출 정황 확인",
+      "description": "넷마블이 외부 침해로 인한 유출 정황을 파악했습니다.",
+      "sourceIds": [
+        "netmarble-first"
+      ]
+    },
+    {
+      "id": "netmarble-2025-02",
+      "date": "2025-11-26",
+      "title": "유출 공개",
+      "description": "넷마블이 홈페이지에 공지했습니다.",
+      "sourceIds": [
+        "netmarble-first"
+      ]
+    },
+    {
+      "id": "netmarble-2025-03",
+      "date": "2025-11-27",
+      "title": "회사 후속 규모 공개",
+      "description": "회원 약 611만 명의 정보 유출이 보도됐습니다.",
+      "sourceIds": [
+        "netmarble-scope"
+      ]
+    }
+  ],
+  "coupang-2025": [
+    {
+      "id": "coupang-2025-01",
+      "date": "2025-11-19",
+      "title": "한국인터넷진흥원에 신고",
+      "description": "회사 초기 신고에서 유출된 것으로 파악한 계정은 4,536개였습니다.",
+      "sourceIds": [
+        "coupang-msit"
+      ]
+    },
+    {
+      "id": "coupang-2025-06",
+      "date": "2025-11-20",
+      "title": "고객 첫 안내",
+      "description": "초기 대상 계정의 고객에게 유출 사실을 안내했습니다.",
+      "sourceIds": [
+        "coupang-disclosure"
+      ]
+    },
+    {
+      "id": "coupang-2025-02",
+      "date": "2025-11-29",
+      "title": "대규모 유출 공개",
+      "description": "회사 후속 공지에서 무단 접근한 계정을 약 3,370만 개로 발표했습니다.",
+      "sourceIds": [
+        "coupang-first"
+      ]
+    },
+    {
+      "id": "coupang-2025-03",
+      "date": "2025-12-29",
+      "title": "구매이용권 지급 계획 발표",
+      "description": "회사가 통지 대상 고객을 위한 구제안을 공지했습니다.",
+      "sourceIds": [
+        "coupang-comp"
+      ]
+    },
+    {
+      "id": "coupang-2025-04",
+      "date": "2026-02-11",
+      "title": "과기정통부 조사 결과 발표",
+      "description": "서명키 관리 등 기술적 원인과 재발 방지책을 설명했습니다.",
+      "sourceIds": [
+        "coupang-msit"
+      ]
+    },
+    {
+      "id": "coupang-2025-05",
+      "date": "2026-06-10",
+      "title": "개인정보위 처분 의결",
+      "description": "비회원 등을 포함한 유출 범위와 서비스 사업자 제재를 의결했습니다.",
+      "sourceIds": [
+        "coupang-pipc"
+      ]
+    }
+  ],
+  "shinhan-card-2025": [
+    {
+      "id": "shinhan-card-2025-01",
+      "date": "2025-12-24",
+      "title": "조사 착수 공개",
+      "description": "공익신고를 계기로 가맹점주 정보 유출 정황을 조사 중이라고 발표했습니다.",
+      "sourceIds": [
+        "shinhan-pipc"
+      ]
+    },
+    {
+      "id": "shinhan-card-2025-02",
+      "date": "2025-12-24",
+      "title": "금융당국 대책회의",
+      "description": "금융위가 회사 점검치를 공개하고 현장검사 계획을 밝혔습니다.",
+      "sourceIds": [
+        "shinhan-fsc"
+      ]
+    }
+  ],
+  "kyowon-2026": [
+    {
+      "id": "kyowon-2026-01",
+      "date": "2026-01-10",
+      "title": "침해 발생",
+      "description": "그룹이 랜섬웨어 공격을 확인했습니다.",
+      "sourceIds": [
+        "kyowon-notice"
+      ]
+    },
+    {
+      "id": "kyowon-2026-02",
+      "date": "2026-01-12",
+      "title": "침해 정황 공개",
+      "description": "공격 및 비상 대응이 알려졌습니다.",
+      "sourceIds": [
+        "kyowon-first"
+      ]
+    },
+    {
+      "id": "kyowon-2026-03",
+      "date": "2026-01-14",
+      "title": "고객 안내 공개",
+      "description": "그룹은 12일 유출 정황 확인 이후 고객 안내를 시작했다고 밝혔습니다.",
+      "sourceIds": [
+        "kyowon-notice"
+      ]
+    }
+  ],
+  "tving-2026": [
+    {
+      "id": "tving-2026-01",
+      "date": "2026-05-30",
+      "title": "DB 작업량 이상 인지",
+      "description": "티빙이 서버 과부하를 확인했습니다.",
+      "sourceIds": [
+        "tving-msit"
+      ]
+    },
+    {
+      "id": "tving-2026-02",
+      "date": "2026-06-03",
+      "title": "회원정보 유출 공개",
+      "description": "티빙이 회원 정보 유출을 공개했습니다.",
+      "sourceIds": [
+        "tving-first"
+      ]
+    },
+    {
+      "id": "tving-2026-03",
+      "date": "2026-09-04",
+      "title": "합동조사 결과 발표",
+      "description": "전체 유출 계정 수와 개발 프로젝트 피해를 공개했습니다.",
+      "sourceIds": [
+        "tving-msit"
+      ]
+    }
+  ],
+  "fsec-2026": [
+    {
+      "id": "fsec-2026-01",
+      "date": "2026-11-09",
+      "title": "유출 확인 및 신고",
+      "description": "금융보안원이 이상 접근을 확인하고 시스템을 차단했습니다.",
+      "sourceIds": [
+        "fsec-first"
+      ]
+    },
+    {
+      "id": "fsec-2026-02",
+      "date": "2026-11-16",
+      "title": "감독기관 경과 점검",
+      "description": "금융위원회가 조사 및 재발 방지 조치를 점검했습니다.",
+      "sourceIds": [
+        "fsec-fsc"
+      ]
+    },
+    {
+      "id": "fsec-2026-03",
+      "date": "2026-11-17",
+      "title": "개인정보 유출 통지",
+      "description": "증빙자료에 포함된 일부 개인정보 유출을 공개했습니다.",
+      "sourceIds": [
+        "fsec-notice"
+      ]
+    }
+  ],
+  "kepco-2026": [
+    {
+      "id": "kepco-2026-01",
+      "date": "2026-11-19",
+      "title": "탈취 주장 인지",
+      "description": "한전이 정보 탈취를 주장하는 이메일을 받은 뒤 관련 사실을 확인했습니다.",
+      "sourceIds": [
+        "kepco-pipc"
+      ]
+    },
+    {
+      "id": "kepco-2026-02",
+      "date": "2026-11-22",
+      "title": "한전 유출 신고",
+      "description": "한전이 두 시스템 관련 유출 사실을 신고했습니다.",
+      "sourceIds": [
+        "kepco-pipc"
+      ]
+    },
+    {
+      "id": "kepco-2026-03",
+      "date": "2026-11-23",
+      "title": "개인정보위 조사 착수",
+      "description": "감독기관이 현장 점검을 진행한다고 밝혔습니다.",
+      "sourceIds": [
+        "kepco-pipc"
+      ]
+    }
+  ],
+  "hanwha-life-2026": [
+    {
+      "id": "hanwha-life-2026-01",
+      "date": "2026-12-01",
+      "title": "사건 공개",
+      "description": "언론이 확인된 정보 유출과 홈페이지 중단을 보도했습니다.",
+      "sourceIds": [
+        "hanwha-life-news"
+      ]
+    }
+  ],
+  "11st-2026": [
+    {
+      "id": "11st-2026-01",
+      "date": "2026-12-03",
+      "title": "외부 접근 인지 및 차단",
+      "description": "11번가가 비정상 접근 경로를 막았습니다.",
+      "sourceIds": [
+        "11st-newsis"
+      ]
+    },
+    {
+      "id": "11st-2026-02",
+      "date": "2026-12-04",
+      "title": "유출 신고",
+      "description": "개인정보위와 한국인터넷진흥원에 신고했습니다.",
+      "sourceIds": [
+        "11st-newsis"
+      ]
+    },
+    {
+      "id": "11st-2026-03",
+      "date": "2026-12-05",
+      "title": "피해 범위 공개와 통지",
+      "description": "회사가 확인한 인원과 개별 통지 절차를 안내했습니다.",
+      "sourceIds": [
+        "11st-newsis"
+      ]
+    }
+  ],
+  "nhn-payco-2026": [
+    {
+      "id": "nhn-payco-2026-01",
+      "date": "2026-12-05",
+      "title": "외부 침해 발생",
+      "description": "회사 공지는 이날 비인가 접근과 악성코드 침해가 발생했다고 설명했습니다.",
+      "sourceIds": [
+        "payco-biz"
+      ]
+    },
+    {
+      "id": "nhn-payco-2026-02",
+      "date": "2026-12-06",
+      "title": "유출 사실 확인",
+      "description": "회사가 개인정보 유출을 확인했습니다.",
+      "sourceIds": [
+        "payco-official"
+      ]
+    },
+    {
+      "id": "nhn-payco-2026-03",
+      "date": "2026-12-08",
+      "title": "피해 규모 공개 및 수사 착수",
+      "description": "회사가 고객군별 규모를 공개했고 경찰이 수사에 착수했습니다.",
+      "sourceIds": [
+        "payco-first",
+        "payco-police"
+      ]
+    },
+    {
+      "id": "nhn-payco-2026-04",
+      "date": "2026-12-09",
+      "title": "탈퇴회원 추가 통지",
+      "description": "탈퇴회원이 통지 대상에 포함됐다는 후속 보도가 나왔습니다.",
+      "sourceIds": [
+        "payco-after"
+      ]
+    }
+  ],
+  "lgu-plus-appm-2025": [
+    {
+      "id": "lgu-plus-appm-2025-01",
+      "date": "2025-10-22",
+      "title": "계정 관리시스템 침해 정황 공개",
+      "description": "국회 국정감사에서 관련 정황이 공개됐습니다.",
+      "sourceIds": [
+        "lgu-appm-news"
+      ]
+    },
+    {
+      "id": "lgu-plus-appm-2025-02",
+      "date": "2025-12-29",
+      "title": "과기정통부 조사 결과 발표",
+      "description": "조사 범위에 한계가 있어 침해 경위 등을 확정하지 못했습니다.",
+      "sourceIds": [
+        "kt-msit"
+      ]
+    },
+    {
+      "id": "lgu-plus-appm-2025-03",
+      "date": "2026-07-30",
+      "title": "개인정보위 추가 조사 발표",
+      "description": "공개된 파일과 당사 시스템의 정보가 일치한다고 밝혔습니다.",
+      "sourceIds": [
+        "kt-pipc"
+      ]
+    }
+  ],
+  "icecream-media-2026": [
+    {
+      "id": "icecream-media-2026-01",
+      "date": "2026-03-08",
+      "title": "유출 확인",
+      "description": "관계기관 통보를 계기로 회사가 유출 사실을 확인했습니다.",
+      "sourceIds": [
+        "icecream-notice",
+        "icecream-pipc"
+      ]
+    },
+    {
+      "id": "icecream-media-2026-02",
+      "date": "2026-03-11",
+      "title": "회원 안내",
+      "description": "회사가 유출 사실과 초기 조치를 알렸습니다.",
+      "sourceIds": [
+        "icecream-notice"
+      ]
+    },
+    {
+      "id": "icecream-media-2026-03",
+      "date": "2026-12-09",
+      "title": "제재 의결",
+      "description": "감독기관이 과징금 및 시정명령을 의결했습니다.",
+      "sourceIds": [
+        "icecream-pipc"
+      ]
+    }
+  ],
+  "amadeus-korean-carriers-2026": [
+    {
+      "id": "amadeus-korean-carriers-2026-01",
+      "date": "2026-10-20",
+      "title": "수탁사에서 유출 정황 통보",
+      "description": "두 항공사가 아마데우스의 통지를 받았습니다.",
+      "sourceIds": [
+        "amadeus-yna",
+        "amadeus-mbc"
+      ]
+    },
+    {
+      "id": "amadeus-korean-carriers-2026-02",
+      "date": "2026-10-23",
+      "title": "항공사 고객 통지",
+      "description": "두 항공사가 고객에게 메일로 안내했습니다.",
+      "sourceIds": [
+        "amadeus-yna",
+        "amadeus-mbc"
+      ]
+    }
+  ],
+  "hyundai-card-2026": [
+    {
+      "id": "hyundai-card-2026-01",
+      "date": "2026-12-06",
+      "title": "이상 징후 발견",
+      "description": "회사에서 비정상적인 조회 활동을 발견했습니다.",
+      "sourceIds": [
+        "hyundai-card-hani"
+      ]
+    },
+    {
+      "id": "hyundai-card-2026-02",
+      "date": "2026-12-08",
+      "title": "당국 신고 및 공개",
+      "description": "회사가 파악한 규모를 밝히고 당국에 신고했습니다.",
+      "sourceIds": [
+        "hyundai-card-yna",
+        "hyundai-card-hani"
+      ]
+    }
+  ],
+  "ksd-2026": [
+    {
+      "id": "ksd-2026-01",
+      "date": "2026-12-08",
+      "title": "침해 인지 및 홈페이지 차단",
+      "description": "예탁결제원이 비정상 접근을 파악하고 증권대행 홈페이지 접속을 차단했습니다.",
+      "sourceIds": [
+        "ksd-yna",
+        "ksd-newsis"
+      ]
+    }
+  ],
+  "jbnu-2024": [
+    {
+      "id": "jbnu-2024-01",
+      "date": "2024-07-28",
+      "title": "학사행정 시스템 침해",
+      "description": "외부 공격으로 학사행정 시스템 정보가 유출됐습니다.",
+      "sourceIds": [
+        "jbnu-first",
+        "jbnu-pipc"
+      ]
+    },
+    {
+      "id": "jbnu-2024-02",
+      "date": "2024-08-01",
+      "title": "학교 공지",
+      "description": "대학이 재학생과 졸업생 등에게 피해를 공개했습니다.",
+      "sourceIds": [
+        "jbnu-first"
+      ]
+    },
+    {
+      "id": "jbnu-2024-03",
+      "date": "2025-06-11",
+      "title": "개인정보위 제재 의결",
+      "description": "안전조치 의무 등 위반에 대한 제재를 의결했습니다.",
+      "sourceIds": [
+        "jbnu-pipc"
+      ]
+    }
+  ],
+  "kdb-2026": [
+    {
+      "id": "kdb-2026-01",
+      "date": "2026-12-03",
+      "title": "침해 발생 및 인지",
+      "description": "산업은행이 일부 고객의 개인신용정보 유출을 확인했습니다.",
+      "sourceIds": [
+        "kdb-notice"
+      ]
+    },
+    {
+      "id": "kdb-2026-02",
+      "date": "2026-12-04",
+      "title": "침해 정황 보도",
+      "description": "퇴직연금 및 뱅킹 관련 사고가 공개됐습니다.",
+      "sourceIds": [
+        "kdb-first"
+      ]
+    },
+    {
+      "id": "kdb-2026-03",
+      "date": "2026-12-07",
+      "title": "고객 공지 보도",
+      "description": "은행이 유출 항목과 개인 통지 사실을 안내했습니다.",
+      "sourceIds": [
+        "kdb-notice"
+      ]
+    },
+    {
+      "id": "kdb-2026-04",
+      "date": "2026-12-10",
+      "title": "국회 제출 수치 보도",
+      "description": "피해 고객 집계와 감독기관의 점검을 보도했습니다.",
+      "sourceIds": [
+        "kdb-follow-up"
+      ]
+    }
+  ],
+  "lg-energy-solution-2026": [
+    {
+      "id": "lg-energy-solution-2026-01",
+      "date": "2026-12-06",
+      "title": "침해 확인 및 사업장 가동 중단",
+      "description": "회사 공시에 따라 예방적으로 생산시설을 일시 중단했습니다.",
+      "sourceIds": [
+        "lges-first"
+      ]
+    },
+    {
+      "id": "lg-energy-solution-2026-02",
+      "date": "2026-12-09",
+      "title": "전체 생산시설 가동 재개",
+      "description": "15개 생산시설이 시스템 복구 후 다시 가동됐습니다.",
+      "sourceIds": [
+        "lges-recovery"
+      ]
+    },
+    {
+      "id": "lg-energy-solution-2026-03",
+      "date": "2026-12-10",
+      "title": "합동조사 착수 발표",
+      "description": "과기정통부가 LG 계열사 침해사고의 피해와 원인에 대한 조사 계획을 발표했습니다.",
+      "sourceIds": [
+        "lges-msit"
+      ]
+    }
+  ]
+}

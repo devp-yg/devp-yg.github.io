@@ -1,0 +1,4 @@
+{% for id in include.ids -%}
+    {% assign evidence = site.data.security_archive.sources | where: 'id', id | first -%}
+    <a class="sa-cite" href="#source-{{ id }}" title="{{ evidence.title | escape }}">근거 {{ evidence.publisher | escape }} · {{ evidence.publishedAt }}</a>
+{% endfor -%}

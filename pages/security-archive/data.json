@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /security-archive/data.json
+---
+{{- site.data.security_archive | jsonify -}}

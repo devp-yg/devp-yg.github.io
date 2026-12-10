@@ -1,0 +1,7 @@
+{%- assign reports = include.incident.impactReports | where: 'key', include.incident.primaryImpact | sort: 'date' -%}
+{%- assign impact = reports | last -%}
+{%- if impact -%}
+    {% if impact.approximate %}약 {% endif %}{% include security-archive/number.html value=impact.value %}{{ site.data.security_archive.taxonomy.units[impact.unit] }} · {{ impact.scope | escape }}{% if impact.certainty == 'provisional' %} · 잠정{% endif %}
+{%- else -%}
+    미확인
+{%- endif -%}

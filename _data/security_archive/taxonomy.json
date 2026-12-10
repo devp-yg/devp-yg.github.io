@@ -1,0 +1,11 @@
+{
+  "industries": {"telecom":"통신","finance":"금융","payments":"카드 및 결제","commerce":"전자상거래","platform":"인터넷 플랫폼","gaming":"게임","healthcare":"의료","education":"교육","public":"공공기관","government":"국가기관","manufacturing":"제조업","transport":"교통 및 항공","infrastructure":"클라우드 및 IT 인프라","other":"기타"},
+  "types": {"privacy":"개인정보 유출","credit":"금융·신용정보 유출","intrusion":"시스템 침해","ransomware":"랜섬웨어","malware":"악성코드","apt":"APT 공격","supply-chain":"공급망 공격","cloud":"클라우드 인프라 침해","credential":"인증정보·키 유출","insider":"내부자 유출","network":"네트워크 침해","ddos":"DDoS 및 서비스 마비","web":"웹 취약점 악용","access":"접근제어 실패","configuration":"설정 오류","negligence":"업무상 과실","other":"기타"},
+  "statuses": {"investigating":"조사 중","responding":"대응 중","reviewed":"조사 결과 발표","sanctioned":"행정처분 발표","closed":"종결 확인","unknown":"후속 상태 미확인"},
+  "verification": {"official":"관계기관 확인","organization":"당사자 확인","corroborated":"복수 보도로 확인"},
+  "sourceTypes": {"decision":"행정처분","report":"공식 조사 결과","release":"기관 발표","notice":"당사자 공지","news":"언론 보도","analysis":"전문 분석"},
+  "units": {"people":"명","accounts":"계정","records":"건","files":"파일","GB":"GB","KRW":"원","projects":"프로젝트","members":"회원"},
+  "certainty": {"confirmed":"확정","provisional":"잠정"},
+  "sections": {"overview":"개요","incidents":"사건 목록","timeline":"타임라인","sources":"증빙자료","analytics":"통계·분석","about":"방법론"},
+  "facts": {"occurredAt":"발생일","detectedAt":"인지일","disclosedAt":"최초 공개일","resolvedAt":"복구·완료일","attackVector":"침투 경로","attackMethod":"공격 방식","rootCause":"근본 원인","affectedSystems":"침해 시스템","vulnerabilities":"관련 취약점","threatActor":"공격 주체","exposedDataTypes":"유출 정보","financialDamage":"금전 피해","serviceDisruption":"서비스 장애","secondaryImpact":"후속 피해","responses":"대응","remediation":"재발 방지","penalties":"행정처분"}
+}

@@ -21,3 +21,15 @@ exclude:
   - .jekyll-cache
   - README.md
   - LICENSE
+  - scripts/security-archive
+  - docs/security-archive
+
+defaults:
+  - scope:
+      path: pages/security-archive
+    values:
+      i18n_key: securityArchive
+      styles:
+        - /assets/css/pages/security-archive.css
+      scripts:
+        - /assets/js/security-archive.js

@@ -1,0 +1,34 @@
+---
+layout: security-archive
+permalink: /security-archive/timeline/
+archive_section: timeline
+heading: 사건 타임라인
+title: 사건 타임라인 | 대한민국 사이버 보안 사고 아카이브
+description: 국내 사이버 보안 사고를 최초 공개 월별로 탐색하고 발생일과 피해 현황을 확인합니다.
+intro: 최초 공개 월을 기준으로 묶었습니다. 확인된 발생일은 각 사건에 별도로 표시합니다.
+---
+{% assign incidents = site.data.security_archive.incidents | sort: 'disclosedAt' | reverse %}
+{% assign years = incidents | group_by_exp: 'incident', "incident.disclosedAt | slice: 0, 4" %}
+<nav class="sa-year-nav" aria-label="공개 연도 바로가기">
+    {% for year in years %}<a href="#year-{{ year.name }}">{{ year.name }}년</a>{% endfor %}
+</nav>
+{% for year in years %}
+<section class="sa-timeline-year" id="year-{{ year.name }}">
+    <h2>{{ year.name }}년</h2>
+    {% assign months = year.items | group_by_exp: 'incident', "incident.disclosedAt | slice: 5, 2" %}
+    {% for month in months %}
+        <h3>{{ month.name | plus: 0 }}월</h3>
+        <ol class="sa-timeline">
+            {% for incident in month.items %}
+            <li class="sa-card">
+                <div class="sa-meta">공개 {{ incident.disclosedAt }} · 발생 {{ incident.occurredAt | default: '날짜 미확인' }} · {{ incident.organization | escape }}</div>
+                <h4><a href="{{ '/security-archive/incidents/' | append: incident.slug | append: '/' | relative_url }}">{{ incident.title | escape }}</a></h4>
+                <p>{{ incident.summary | escape }}</p>
+                <div class="sa-impact">{% include security-archive/impact.html incident=incident %}</div>
+                <div class="sa-tags">{% include security-archive/tags.html incident=incident %}</div>
+            </li>
+            {% endfor %}
+        </ol>
+    {% endfor %}
+</section>
+{% endfor %}
