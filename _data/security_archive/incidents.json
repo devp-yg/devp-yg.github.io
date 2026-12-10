@@ -2722,5 +2722,764 @@
     "exposedDataTypes": [],
     "summary": "LG에너지솔루션은 외부 사이버 공격이 확인되자 추가 피해를 막기 위해 네트워크를 차단하고 국내외 생산시설을 일시 중단했습니다.",
     "lessons": "제조업의 침해 대응에는 시스템 격리뿐 아니라 사업장별 복구 기준, 승인 절차, 생산 재개 순서가 필요합니다."
+  },
+  {
+    "id": "milli-2022",
+    "slug": "milli-2022",
+    "title": "밀리의 서재 회원 개인정보 유출",
+    "organization": "밀리의 서재",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "access"
+    ],
+    "status": "sanctioned",
+    "verificationStatus": "official",
+    "severity": {
+      "level": "높음",
+      "reason": "구독 서비스 회원 정보 유출과 상담 게시판 접근통제 실패가 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "밀리의서재",
+      "전자책",
+      "구독"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "occurredAt": [
+        "milli-2022-notice-news"
+      ],
+      "disclosedAt": [
+        "milli-2022-notice-news"
+      ],
+      "exposedDataTypes": [
+        "milli-2022-notice-news"
+      ],
+      "summary": [
+        "milli-2022-pipc"
+      ],
+      "affectedSystems": [
+        "milli-2022-pipc"
+      ],
+      "rootCause": [
+        "milli-2022-pipc"
+      ],
+      "penalties": [
+        "milli-2022-pipc"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "june-incident-people",
+        "date": "2022-06-04",
+        "publisher": "밀리의 서재",
+        "value": 13182,
+        "unit": "people",
+        "scope": "6월 해킹 당시 당사자 초기 집계",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "milli-2022-notice-news",
+        "difference": null
+      },
+      {
+        "key": "combined-people",
+        "date": "2023-04-12",
+        "publisher": "개인정보보호위원회",
+        "value": 13393,
+        "unit": "people",
+        "scope": "6월 해킹과 문의 게시판 노출 합계",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "milli-2022-pipc",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "june-incident-people",
+    "penaltyReports": [
+      {
+        "sourceId": "milli-2022-pipc",
+        "date": "2023-04-12",
+        "amount": 684960000,
+        "publisher": "개인정보보호위원회",
+        "scope": "두 차례 유출 및 개인정보 보관 위반 포함"
+      }
+    ],
+    "timeline": "milli-2022",
+    "sourceIds": [
+      "milli-2022-notice-news",
+      "milli-2022-pipc",
+      "milli-2022-sanction-news"
+    ],
+    "occurredAt": "2022-06-03",
+    "detectedAt": null,
+    "disclosedAt": "2022-06-04",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": "웹 방화벽과 접속 제한이 미흡했고 문의 게시판에 적절한 접근통제가 없었습니다.",
+    "affectedSystems": "웹사이트 개인정보처리시스템과 일대일 문의 게시판",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": "두 차례 유출과 개인정보 보관 의무 위반에 대해 과징금 6억 8,496만 원 및 과태료 2,040만 원을 의결했습니다.",
+    "vectorCategory": null,
+    "causeCategory": "접근제어 미흡",
+    "affectedPeople": 13182,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "이메일",
+      "암호화된 전화번호",
+      "암호화된 비밀번호"
+    ],
+    "summary": "2022년 6월 해킹으로 회원 정보가 유출됐습니다. 개인정보위는 별도로 문의 게시판에서 정보가 노출된 사실도 확인했으며, 13,393명은 두 사건의 합계입니다.",
+    "lessons": "고객 상담 데이터는 외부에서 조회할 수 있는 범위와 직원 권한을 주기적으로 점검해야 합니다."
+  },
+  {
+    "id": "lg-hellovision-2022",
+    "slug": "lg-hellovision-2022",
+    "title": "LG헬로비전 알뜰폰 상담 시스템 개인정보 유출",
+    "organization": "LG헬로비전",
+    "industry": "telecom",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "web",
+      "access"
+    ],
+    "status": "sanctioned",
+    "verificationStatus": "official",
+    "severity": {
+      "level": "높음",
+      "reason": "알뜰폰 상담 웹사이트에 저장된 개인정보가 대규모로 유출됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "엘지헬로비전",
+      "헬로모바일",
+      "알뜰폰"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "hello-2022-news"
+      ],
+      "detectedAt": [
+        "hello-2025-filing"
+      ],
+      "exposedDataTypes": [
+        "hello-2025-filing"
+      ],
+      "responses": [
+        "hello-2025-filing"
+      ],
+      "summary": [
+        "hello-2023-pipc"
+      ],
+      "affectedSystems": [
+        "hello-2023-pipc"
+      ],
+      "rootCause": [
+        "hello-2023-pipc"
+      ],
+      "penalties": [
+        "hello-2023-pipc"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2023-06-28",
+        "publisher": "개인정보보호위원회",
+        "value": 46134,
+        "unit": "people",
+        "scope": "알뜰폰 관련 사이트 피해자",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "hello-2023-pipc",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [
+      {
+        "sourceId": "hello-2023-pipc",
+        "date": "2023-06-28",
+        "amount": 1131790000,
+        "publisher": "개인정보보호위원회",
+        "scope": "개인정보 안전조치 의무 위반"
+      }
+    ],
+    "timeline": "lg-hellovision-2022",
+    "sourceIds": [
+      "hello-2022-news",
+      "hello-2023-pipc",
+      "hello-2025-filing"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2022-05-31",
+    "disclosedAt": "2022-06-16",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": "침입차단·탐지 운영과 웹 취약점 조치가 미흡했습니다.",
+    "affectedSystems": "알뜰폰 고객 상담 웹사이트",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "유출 경로를 차단하고 한국인터넷진흥원에 신고했습니다.",
+    "remediation": null,
+    "penalties": "과징금 11억 3,179만 원을 의결했습니다. 위원회는 별도 홈페이지 유출 건도 함께 심의했습니다.",
+    "vectorCategory": null,
+    "causeCategory": "보안 운영 미흡",
+    "affectedPeople": 46134,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "전화번호",
+      "이메일"
+    ],
+    "summary": "LG헬로비전 알뜰폰 상담 사이트에서 고객 정보가 유출됐습니다. 개인정보위는 46,134명을 확인했습니다.",
+    "lessons": "고객 문의 페이지와 운영자 인터페이스의 권한을 분리하고 웹 방어 조치가 실제로 작동하는지 점검해야 합니다."
+  },
+  {
+    "id": "government-youtube-2022",
+    "slug": "government-youtube-2022",
+    "title": "대한민국 정부 공식 유튜브 채널 탈취",
+    "organization": "문화체육관광부",
+    "industry": "government",
+    "country": "대한민국",
+    "incidentTypes": [
+      "intrusion",
+      "credential"
+    ],
+    "status": "reviewed",
+    "verificationStatus": "official",
+    "severity": {
+      "level": "주의",
+      "reason": "정부 홍보 채널의 통제권이 일시적으로 탈취됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "문체부",
+      "대한민국정부",
+      "유튜브",
+      "Youtube"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "occurredAt": [
+        "government-youtube-mcst"
+      ],
+      "detectedAt": [
+        "government-youtube-mcst"
+      ],
+      "disclosedAt": [
+        "government-youtube-mcst"
+      ],
+      "resolvedAt": [
+        "government-youtube-mcst"
+      ],
+      "summary": [
+        "government-youtube-mcst"
+      ],
+      "affectedSystems": [
+        "government-youtube-mcst"
+      ],
+      "responses": [
+        "government-youtube-mcst"
+      ],
+      "remediation": [
+        "government-youtube-followup"
+      ]
+    },
+    "impactReports": [],
+    "primaryImpact": null,
+    "penaltyReports": [],
+    "timeline": "government-youtube-2022",
+    "sourceIds": [
+      "government-youtube-mcst",
+      "government-youtube-yna",
+      "government-youtube-followup"
+    ],
+    "occurredAt": "2022-09-03",
+    "detectedAt": "2022-09-03",
+    "disclosedAt": "2022-09-03",
+    "resolvedAt": "2022-09-03",
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "대한민국 정부 공식 유튜브 채널",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "채널 통제권을 회복하고 계정 보안을 강화했습니다.",
+    "remediation": "문체부가 소관 채널 관리 현황과 보안 강화책을 점검했습니다.",
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [],
+    "summary": "문화체육관광부가 관리하는 대한민국 정부 공식 유튜브 채널이 탈취됐고 당일 복구됐습니다.",
+    "lessons": "공식 채널의 보안을 위해 개인별 관리자 권한을 관리하고 계정을 잃었을 때의 복구 절차를 마련해야 합니다."
+  },
+  {
+    "id": "2k-games-2022",
+    "slug": "2k-games-2022",
+    "title": "2K Games 고객지원 헬프데스크 개인정보 유출",
+    "organization": "2K Games",
+    "industry": "gaming",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "credential",
+      "supply-chain"
+    ],
+    "status": "sanctioned",
+    "verificationStatus": "official",
+    "severity": {
+      "level": "높음",
+      "reason": "해외 고객지원 플랫폼 침해가 국내 이용자에게도 영향을 줬습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "2K",
+      "게임즈",
+      "테이크투",
+      "헬프데스크"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "2k-2022-filing"
+      ],
+      "summary": [
+        "2k-2025-pipc",
+        "2k-2025-news"
+      ],
+      "detectedAt": [
+        "2k-2025-pipc",
+        "2k-2025-news"
+      ],
+      "affectedSystems": [
+        "2k-2025-pipc",
+        "2k-2025-news"
+      ],
+      "attackVector": [
+        "2k-2025-pipc",
+        "2k-2025-news"
+      ],
+      "rootCause": [
+        "2k-2025-pipc",
+        "2k-2025-news"
+      ],
+      "exposedDataTypes": [
+        "2k-2025-pipc",
+        "2k-2025-news"
+      ],
+      "penalties": [
+        "2k-2025-pipc",
+        "2k-2025-news"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "korean-people",
+        "date": "2025-12-11",
+        "publisher": "개인정보보호위원회",
+        "value": 12906,
+        "unit": "people",
+        "scope": "국내 헬프데스크 이용자",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "2k-2025-pipc",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "korean-people",
+    "penaltyReports": [
+      {
+        "sourceId": "2k-2025-news",
+        "date": "2025-12-10",
+        "amount": 194510000,
+        "publisher": "개인정보보호위원회",
+        "scope": "안전조치 의무 위반"
+      }
+    ],
+    "timeline": "2k-games-2022",
+    "sourceIds": [
+      "2k-2022-filing",
+      "2k-2025-pipc",
+      "2k-2025-news"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2022-09-28",
+    "disclosedAt": "2022-09-20",
+    "resolvedAt": null,
+    "attackVector": "고객지원 관리자 계정의 자격증명 악용",
+    "attackMethod": null,
+    "rootCause": "관리자 계정에 대한 추가 인증과 접근통제가 충분하지 않았습니다.",
+    "affectedSystems": "게임 고객지원 헬프데스크",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": "과징금 1억 9,451만 원 및 과태료 720만 원을 의결했습니다.",
+    "vectorCategory": "외부 수탁사 계정",
+    "causeCategory": "접근제어 미흡",
+    "affectedPeople": 12906,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "이메일",
+      "IP 주소",
+      "게임 이용 정보",
+      "고객 문의 내용"
+    ],
+    "summary": "2K Games의 고객지원 시스템이 침해돼 국내 이용자 약 12,906명의 정보가 유출됐습니다. 9월 20일에는 침해 사실이 공개됐고 회사는 9월 28일 국내 이용자 정보 유출을 인지했습니다.",
+    "lessons": "외부 고객지원 서비스를 이용할 때도 관리자 인증, 접근권한 회수, 침해 통지 책임을 계약과 운영 절차에서 확인해야 합니다."
+  },
+  {
+    "id": "barogo-2022",
+    "slug": "barogo-2022",
+    "title": "바로고 디도스 공격 및 배달 서비스 장애",
+    "organization": "바로고",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "ddos"
+    ],
+    "status": "reviewed",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "높음",
+      "reason": "배달 중개 시스템 접속이 막혀 가맹점과 배달원이 실제 운영 차질을 겪었습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "Barogo",
+      "배달",
+      "디도스",
+      "DDoS"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "occurredAt": [
+        "barogo-2022-yna",
+        "barogo-2022-sbs"
+      ],
+      "disclosedAt": [
+        "barogo-2022-yna",
+        "barogo-2022-sbs"
+      ],
+      "summary": [
+        "barogo-2022-yna",
+        "barogo-2022-sbs"
+      ],
+      "attackMethod": [
+        "barogo-2022-yna",
+        "barogo-2022-sbs"
+      ],
+      "affectedSystems": [
+        "barogo-2022-yna",
+        "barogo-2022-sbs"
+      ],
+      "serviceDisruption": [
+        "barogo-2022-yna",
+        "barogo-2022-sbs"
+      ],
+      "responses": [
+        "barogo-2022-comp"
+      ]
+    },
+    "impactReports": [],
+    "primaryImpact": null,
+    "penaltyReports": [],
+    "timeline": "barogo-2022",
+    "sourceIds": [
+      "barogo-2022-yna",
+      "barogo-2022-sbs",
+      "barogo-2022-comp"
+    ],
+    "occurredAt": "2022-10-20",
+    "detectedAt": null,
+    "disclosedAt": "2022-10-21",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": "분산서비스거부(DDoS)",
+    "rootCause": null,
+    "affectedSystems": "배달대행 서비스 서버",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": "배달 신청과 배차에 차질이 발생했습니다.",
+    "secondaryImpact": null,
+    "responses": "회사는 접속 장애 관련 보상금을 지급했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [],
+    "summary": "배달대행 플랫폼 바로고가 분산서비스거부 공격을 받아 서비스 접속과 주문 처리가 지연돼 가맹점 및 배달원이 영향을 받았습니다.",
+    "lessons": "배달 중개처럼 시간에 민감한 서비스는 트래픽 방어와 함께 장애 시 가맹점 통지 및 대체 접수 절차가 필요합니다."
+  },
+  {
+    "id": "knu-universities-2022",
+    "slug": "knu-universities-2022",
+    "title": "경북대 등 대학·단체 전산망 개인정보 유출",
+    "organization": "경북대학교 등 6개 대학·단체",
+    "industry": "education",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "web",
+      "access"
+    ],
+    "status": "sanctioned",
+    "verificationStatus": "official",
+    "severity": {
+      "level": "높음",
+      "reason": "복수 대학과 관련 단체에서 주민등록번호를 포함한 정보가 유출됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "경북대",
+      "숙명여대",
+      "구미대",
+      "대구가톨릭대",
+      "대구한의대"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "detectedAt": [
+        "knu-2022-first"
+      ],
+      "disclosedAt": [
+        "knu-2022-first"
+      ],
+      "summary": [
+        "knu-2023-pipc"
+      ],
+      "affectedSystems": [
+        "knu-2023-pipc"
+      ],
+      "rootCause": [
+        "knu-2023-pipc"
+      ],
+      "exposedDataTypes": [
+        "knu-2023-pipc"
+      ],
+      "penalties": [
+        "knu-2023-pipc"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "regulated-records",
+        "date": "2023-10-12",
+        "publisher": "개인정보보호위원회",
+        "value": 810000,
+        "unit": "records",
+        "scope": "개인정보위 조사 대상 6곳",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "knu-2023-pipc",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "regulated-records",
+    "penaltyReports": [
+      {
+        "sourceId": "knu-2023-pipc",
+        "date": "2023-10-11",
+        "amount": 95000000,
+        "publisher": "개인정보보호위원회",
+        "scope": "경북대·숙명여대 과징금 합계"
+      }
+    ],
+    "timeline": "knu-universities-2022",
+    "sourceIds": [
+      "knu-2022-first",
+      "knu-2023-police-news",
+      "knu-2023-pipc"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2022-11-03",
+    "disclosedAt": "2022-11-17",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": "대상 시스템의 접근 권한 관리와 접근통제 미비가 확인됐습니다.",
+    "affectedSystems": "경북대 등 대학과 학교 관련 단체의 정보시스템",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": "경북대 5,750만 원과 숙명여대 3,750만 원의 과징금 및 6개 대학·단체 과태료를 의결했습니다.",
+    "vectorCategory": null,
+    "causeCategory": "접근제어 미흡",
+    "affectedPeople": null,
+    "affectedRecords": 810000,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "학번",
+      "연락처",
+      "주민등록번호"
+    ],
+    "summary": "경북대에서 2022년 11월 공개한 침해가 다수 대학과 관련 단체에 영향을 준 것으로 조사됐습니다. 개인정보위가 조사한 6개 대학·단체에서는 개인정보 약 81만 건이 유출됐습니다.",
+    "lessons": "학사·연구·동문 시스템의 운영 주체가 다르더라도 접근 권한과 조회 이력을 함께 점검해야 합니다."
+  },
+  {
+    "id": "diplomacy-phishing-2022",
+    "slug": "diplomacy-phishing-2022",
+    "title": "외교·안보 전문가 사칭 이메일 공격과 국내 업체 랜섬웨어 피해",
+    "organization": "외교·안보 분야 전문가 및 국내 업체",
+    "industry": "other",
+    "country": "대한민국",
+    "incidentTypes": [
+      "apt",
+      "credential",
+      "intrusion",
+      "ransomware"
+    ],
+    "status": "reviewed",
+    "verificationStatus": "official",
+    "severity": {
+      "level": "높음",
+      "reason": "외교·안보 분야 전문가 이메일이 침해됐고 국내 업체 서버에도 피해가 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "북한",
+      "김수키",
+      "스피어피싱",
+      "외교",
+      "안보"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "diplomacy-2022-mbc"
+      ],
+      "summary": [
+        "diplomacy-2022-police",
+        "diplomacy-2022-mbc"
+      ],
+      "attackVector": [
+        "diplomacy-2022-police",
+        "diplomacy-2022-mbc"
+      ],
+      "attackMethod": [
+        "diplomacy-2022-police",
+        "diplomacy-2022-mbc"
+      ],
+      "affectedSystems": [
+        "diplomacy-2022-police",
+        "diplomacy-2022-mbc"
+      ],
+      "threatActor": [
+        "diplomacy-2022-police",
+        "diplomacy-2022-mbc"
+      ],
+      "exposedDataTypes": [
+        "diplomacy-2022-police",
+        "diplomacy-2022-mbc"
+      ],
+      "responses": [
+        "diplomacy-2022-police",
+        "diplomacy-2022-mbc"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "account-victims",
+        "date": "2022-12-26",
+        "publisher": "경찰청",
+        "value": 49,
+        "unit": "people",
+        "scope": "이메일 계정 피해가 확인된 전문가",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "diplomacy-2022-police",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "account-victims",
+    "penaltyReports": [],
+    "timeline": "diplomacy-phishing-2022",
+    "sourceIds": [
+      "diplomacy-2022-police",
+      "diplomacy-2022-mbc"
+    ],
+    "occurredAt": null,
+    "detectedAt": null,
+    "disclosedAt": "2022-12-25",
+    "resolvedAt": null,
+    "attackVector": "기자와 공공기관 등을 사칭한 표적 이메일",
+    "attackMethod": "계정 자격증명 탈취와 별도 업체 서버 랜섬웨어 감염",
+    "rootCause": null,
+    "affectedSystems": "피해자 이메일 계정과 국내 업체 서버",
+    "vulnerabilities": null,
+    "threatActor": "경찰청은 북한 해킹조직 소행으로 판단했습니다.",
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "경찰은 피해자와 소속 기업에 피해 사실을 통보했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": "표적 피싱",
+    "causeCategory": null,
+    "affectedPeople": 49,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "이메일 계정 정보",
+      "이메일 첨부 문서",
+      "주소록"
+    ],
+    "summary": "경찰은 2022년 4월부터 이어진 외교·안보 분야 표적 사칭 이메일 공격을 북한 해킹조직 소행으로 판단했습니다. 같은 수사에서 국내 업체 서버에 대한 랜섬웨어 유포도 확인했습니다.",
+    "lessons": "공공기관을 사칭한 연락도 기존에 확인된 별도 채널을 통해 요청을 재확인하고 이메일에는 피싱에 강한 인증을 적용할 필요가 있습니다."
   }
 ]

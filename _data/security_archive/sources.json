@@ -2175,5 +2175,620 @@
     "license": "원문 페이지의 이용·재배포 조건 참조",
     "linkStatus": "available",
     "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "milli-2022-notice-news",
+    "incidentIds": [
+      "milli-2022"
+    ],
+    "title": "밀리의서재, 1만3000여명 개인정보 유출...IPO 암초 되나",
+    "publisher": "디지털투데이",
+    "author": null,
+    "publishedAt": "2022-06-07",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=448350",
+    "canonicalUrl": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=448350",
+    "sourceType": "news",
+    "summary": "회사 공지에 실린 6월 사건의 시점과 초기 집계를 보도했습니다.",
+    "keyFindings": [
+      "6월 3일 유출 발생",
+      "6월 4일 회사 공지",
+      "초기 13,182명"
+    ],
+    "evidence": [
+      "6월 3일 유출 발생",
+      "6월 4일 회사 공지",
+      "초기 13,182명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "milli-2022-pipc",
+    "incidentIds": [
+      "milli-2022"
+    ],
+    "title": "개인정보위, 안전조치의무 및 법정대리인 동의 의무 위반 사업자 제재",
+    "publisher": "개인정보보호위원회",
+    "author": null,
+    "publishedAt": "2023-04-12",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=8776",
+    "canonicalUrl": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=8776",
+    "sourceType": "decision",
+    "summary": "위원회는 두 차례 유출과 개인정보 보관 조치를 조사하고 제재를 의결했습니다.",
+    "keyFindings": [
+      "두 차례 합계 13,393명",
+      "과징금 6억 8,496만 원, 과태료 2,040만 원"
+    ],
+    "evidence": [
+      "두 차례 합계 13,393명",
+      "과징금 6억 8,496만 원, 과태료 2,040만 원"
+    ],
+    "reliability": "감독당국 1차 자료 · 의결 당시 조사 결과",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "restricted",
+    "verifiedAt": "2026-12-10",
+    "alternateUrl": "https://www.yna.co.kr/view/AKR20230412151100530"
+  },
+  {
+    "id": "milli-2022-sanction-news",
+    "incidentIds": [
+      "milli-2022"
+    ],
+    "title": "밀리의서재 1만3천명 개인정보 유출…6억8천만원 과징금",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2023-04-12",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20230412151100530",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20230412151100530",
+    "sourceType": "news",
+    "summary": "개인정보위의 조사 결과와 제재 내용을 보도했습니다.",
+    "keyFindings": [
+      "초기 해킹과 별개로 문의 게시판 노출 확인"
+    ],
+    "evidence": [
+      "초기 해킹과 별개로 문의 게시판 노출 확인"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "hello-2022-news",
+    "incidentIds": [
+      "lg-hellovision-2022"
+    ],
+    "title": "LG헬로비전 알뜰폰 가입자 개인정보 유출…\"피해 규모 파악 중\"",
+    "publisher": "뉴스1",
+    "author": null,
+    "publishedAt": "2022-06-16",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.news1.kr/it-science/cc-newmedia/4713459",
+    "canonicalUrl": "https://www.news1.kr/it-science/cc-newmedia/4713459",
+    "sourceType": "news",
+    "summary": "회사가 알뜰폰 관련 개인정보 유출 정황을 확인하고 피해 범위를 조사 중이라고 보도했습니다.",
+    "keyFindings": [
+      "알뜰폰 고객 정보 피해"
+    ],
+    "evidence": [
+      "알뜰폰 고객 정보 피해"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "hello-2023-pipc",
+    "incidentIds": [
+      "lg-hellovision-2022"
+    ],
+    "title": "개인정보위 제11회 전체회의 결과",
+    "publisher": "개인정보보호위원회",
+    "author": null,
+    "publishedAt": "2023-06-28",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156577556",
+    "canonicalUrl": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156577556",
+    "sourceType": "decision",
+    "summary": "감독기관이 알뜰폰 웹사이트 피해 인원과 안전조치 위반을 발표했습니다.",
+    "keyFindings": [
+      "알뜰폰 웹사이트 유출 46,134명",
+      "사업자 과징금 11억 3,179만 원"
+    ],
+    "evidence": [
+      "알뜰폰 웹사이트 유출 46,134명",
+      "사업자 과징금 11억 3,179만 원"
+    ],
+    "reliability": "감독당국 1차 자료 · 의결 당시 조사 결과",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "hello-2025-filing",
+    "incidentIds": [
+      "lg-hellovision-2022"
+    ],
+    "title": "투자설명서",
+    "publisher": "LG헬로비전",
+    "author": null,
+    "publishedAt": "2025-01-17",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://kind.krx.co.kr/external/2025/01/17/000018/20250117000034/10601.htm",
+    "canonicalUrl": "https://kind.krx.co.kr/external/2025/01/17/000018/20250117000034/10601.htm",
+    "sourceType": "notice",
+    "summary": "한국거래소 공시에서 회사가 침해 정황을 파악한 시점과 관계기관 신고·차단 경과를 확인할 수 있습니다.",
+    "keyFindings": [
+      "2022년 5월 31일 유출 정황 파악",
+      "6월 10일 한국인터넷진흥원 신고"
+    ],
+    "evidence": [
+      "2022년 5월 31일 유출 정황 파악",
+      "6월 10일 한국인터넷진흥원 신고"
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "government-youtube-mcst",
+    "incidentIds": [
+      "government-youtube-2022"
+    ],
+    "title": "대한민국 정부 유튜브 채널 해킹 신속한 복구 및 보안 강화 완료",
+    "publisher": "문화체육관광부",
+    "author": null,
+    "publishedAt": "2022-09-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=19682",
+    "canonicalUrl": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=19682",
+    "sourceType": "release",
+    "summary": "문화체육관광부가 공식 채널 탈취와 복구 조치를 발표했습니다.",
+    "keyFindings": [
+      "9월 3일 공식 채널 해킹 확인",
+      "당일 채널 복구"
+    ],
+    "evidence": [
+      "9월 3일 공식 채널 해킹 확인",
+      "당일 채널 복구"
+    ],
+    "reliability": "관계기관 1차 자료 · 공개 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "government-youtube-yna",
+    "incidentIds": [
+      "government-youtube-2022"
+    ],
+    "title": "문체부 관련 유튜브채널, 해킹으로 잇단 계정탈취 피해후 복구(종합3보)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2022-09-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20220903022153005",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20220903022153005",
+    "sourceType": "news",
+    "summary": "정부 공식 채널과 별도로 문체부 소속·산하 기관에서 발생한 채널 탈취 피해를 보도했습니다.",
+    "keyFindings": [
+      "정부 공식 채널 계정 탈취와 복구",
+      "같은 시기 관련 기관 채널의 별도 피해"
+    ],
+    "evidence": [
+      "정부 공식 채널 계정 탈취와 복구",
+      "같은 시기 관련 기관 채널의 별도 피해"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "government-youtube-followup",
+    "incidentIds": [
+      "government-youtube-2022"
+    ],
+    "title": "문체부, 소관 유튜브 채널 해킹 대책회의…“보안 강화”",
+    "publisher": "문화체육관광부",
+    "author": null,
+    "publishedAt": "2022-09-05",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=148905569",
+    "canonicalUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=148905569",
+    "sourceType": "release",
+    "summary": "문체부가 소관 채널의 피해를 점검하고 보안 조치를 논의했습니다.",
+    "keyFindings": [
+      "공식 채널과 관계기관 채널의 보안 강화 점검"
+    ],
+    "evidence": [
+      "공식 채널과 관계기관 채널의 보안 강화 점검"
+    ],
+    "reliability": "관계기관 1차 자료 · 공개 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "2k-2022-filing",
+    "incidentIds": [
+      "2k-games-2022"
+    ],
+    "title": "Form 8-K",
+    "publisher": "Take-Two Interactive Software",
+    "author": null,
+    "publishedAt": "2022-09-20",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://taketwointeractivesoftwareinc.gcs-web.com/static-files/8c8162ae-abd0-42a4-9b22-e1eb123f6697",
+    "canonicalUrl": "https://taketwointeractivesoftwareinc.gcs-web.com/static-files/8c8162ae-abd0-42a4-9b22-e1eb123f6697",
+    "sourceType": "notice",
+    "summary": "모회사가 고객지원 플랫폼 침해와 일부 이용자에게 전달된 악성 메시지를 공시했습니다.",
+    "keyFindings": [
+      "9월 20일 침해 공개",
+      "외부 고객지원 플랫폼 관련 계정 자격증명 악용"
+    ],
+    "evidence": [
+      "9월 20일 침해 공개",
+      "외부 고객지원 플랫폼 관련 계정 자격증명 악용"
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "restricted",
+    "verifiedAt": "2026-12-10",
+    "alternateUrl": "https://www.bleepingcomputer.com/news/security/2k-games-says-hacked-help-desk-targeted-players-with-malware/"
+  },
+  {
+    "id": "2k-2025-pipc",
+    "incidentIds": [
+      "2k-games-2022"
+    ],
+    "title": "개인정보위, 개인정보 보호 법규 위반 2개 사업자 제재",
+    "publisher": "개인정보보호위원회",
+    "author": null,
+    "publishedAt": "2025-12-11",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11672",
+    "canonicalUrl": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11672",
+    "sourceType": "decision",
+    "summary": "감독기관이 국내 고객지원 이용자 피해와 안전조치·통지 의무 위반을 설명했습니다.",
+    "keyFindings": [
+      "국내 이용자 약 12,906명",
+      "위원회 제재 의결"
+    ],
+    "evidence": [
+      "국내 이용자 약 12,906명",
+      "위원회 제재 의결"
+    ],
+    "reliability": "감독당국 1차 자료 · 의결 당시 조사 결과",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "restricted",
+    "verifiedAt": "2026-12-10",
+    "alternateUrl": "https://zdnet.co.kr/view/?no=20251212144500"
+  },
+  {
+    "id": "2k-2025-news",
+    "incidentIds": [
+      "2k-games-2022"
+    ],
+    "title": "개인정보보호위원회, 2K게임즈에 과징금-과태료 2억171만원 부과",
+    "publisher": "ZDNet Korea",
+    "author": null,
+    "publishedAt": "2025-12-12",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://zdnet.co.kr/view/?no=20251212144500",
+    "canonicalUrl": "https://zdnet.co.kr/view/?no=20251212144500",
+    "sourceType": "news",
+    "summary": "위원회가 확인한 유출 확인일, 국내 피해 규모와 통지 경과를 보도했습니다.",
+    "keyFindings": [
+      "회사의 유출 인지일은 9월 28일",
+      "10월 6일 통지 및 10월 8일 신고"
+    ],
+    "evidence": [
+      "회사의 유출 인지일은 9월 28일",
+      "10월 6일 통지 및 10월 8일 신고"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "barogo-2022-yna",
+    "incidentIds": [
+      "barogo-2022"
+    ],
+    "title": "배달대행 플랫폼 바로고, 디도스 공격으로 오류(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2022-10-21",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20221021057151003",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20221021057151003",
+    "sourceType": "news",
+    "summary": "바로고가 분산서비스거부 공격과 서비스 장애, 복구 대응을 발표했다고 보도했습니다.",
+    "keyFindings": [
+      "10월 20일 저녁부터 서비스 장애",
+      "배달 접수 및 배차 차질"
+    ],
+    "evidence": [
+      "10월 20일 저녁부터 서비스 장애",
+      "배달 접수 및 배차 차질"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "barogo-2022-sbs",
+    "incidentIds": [
+      "barogo-2022"
+    ],
+    "title": "배달대행 ‘바로고’ 먹통…“원인은 디도스 공격”",
+    "publisher": "SBS",
+    "author": null,
+    "publishedAt": "2022-10-21",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1006941643",
+    "canonicalUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1006941643",
+    "sourceType": "news",
+    "summary": "사고로 인한 배달 접수 장애와 현장 영향을 보도했습니다.",
+    "keyFindings": [
+      "가맹점과 배달 종사자 업무 차질"
+    ],
+    "evidence": [
+      "가맹점과 배달 종사자 업무 차질"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "barogo-2022-comp",
+    "incidentIds": [
+      "barogo-2022"
+    ],
+    "title": "바로고, 서비스 접속 장애 보상금 지급",
+    "publisher": "ZDNet Korea",
+    "author": null,
+    "publishedAt": "2022-12-20",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://zdnet.co.kr/view/?no=20221220151400",
+    "canonicalUrl": "https://zdnet.co.kr/view/?no=20221220151400",
+    "sourceType": "news",
+    "summary": "10월 디도스 관련 장애와 별도 장애의 보상 경과를 보도했습니다.",
+    "keyFindings": [
+      "10월 장애 관련 보상금 지급 보도"
+    ],
+    "evidence": [
+      "10월 장애 관련 보상금 지급 보도"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "knu-2022-first",
+    "incidentIds": [
+      "knu-universities-2022"
+    ],
+    "title": "[심층] 경북대 수시 지원자 정보도 유출",
+    "publisher": "대구MBC",
+    "author": null,
+    "publishedAt": "2022-11-22",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://dgmbc.com/NewsArticle/597597",
+    "canonicalUrl": "https://dgmbc.com/NewsArticle/597597",
+    "sourceType": "news",
+    "summary": "경북대의 초기 공지 날짜와 유출 범위 추가 확인을 보도했습니다.",
+    "keyFindings": [
+      "11월 3일 유출 인지",
+      "11월 17일 홈페이지 공지"
+    ],
+    "evidence": [
+      "11월 3일 유출 인지",
+      "11월 17일 홈페이지 공지"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "knu-2023-police-news",
+    "incidentIds": [
+      "knu-universities-2022"
+    ],
+    "title": "경북대 등 15개 기관 81만명 개인정보 유출 대학생 구속",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2023-07-27",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20230726169700053",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20230726169700053",
+    "sourceType": "news",
+    "summary": "경찰이 15개 기관을 대상으로 수사한 범위와 별도의 피해 집계를 보도했습니다.",
+    "keyFindings": [
+      "수사는 15개 기관을 포함",
+      "2021년 8월~2022년 11월의 침해 혐의"
+    ],
+    "evidence": [
+      "수사는 15개 기관을 포함",
+      "2021년 8월~2022년 11월의 침해 혐의"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "knu-2023-pipc",
+    "incidentIds": [
+      "knu-universities-2022"
+    ],
+    "title": "개인정보위 제16회 전체회의 결과",
+    "publisher": "개인정보보호위원회",
+    "author": null,
+    "publishedAt": "2023-10-12",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=156594028",
+    "canonicalUrl": "https://www.korea.kr/news/policyNewsView.do?newsId=156594028",
+    "sourceType": "decision",
+    "summary": "개인정보위의 6개 대학·단체 대상 조사와 제재 결과입니다.",
+    "keyFindings": [
+      "6곳 합계 약 81만 건",
+      "경북대와 숙명여대에 합계 9,500만 원 과징금"
+    ],
+    "evidence": [
+      "6곳 합계 약 81만 건",
+      "경북대와 숙명여대에 합계 9,500만 원 과징금"
+    ],
+    "reliability": "감독당국 1차 자료 · 의결 당시 조사 결과",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "diplomacy-2022-police",
+    "incidentIds": [
+      "diplomacy-phishing-2022"
+    ],
+    "title": "기자·국회의원실등 사칭 전자우편 발송사건, 북 해킹조직 소행으로 확인",
+    "publisher": "경찰청",
+    "author": null,
+    "publishedAt": "2022-12-26",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156544515",
+    "canonicalUrl": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156544515",
+    "sourceType": "report",
+    "summary": "경찰청이 사칭 이메일을 통한 계정 침해와 국내 업체 랜섬웨어 피해 수사 결과를 공개했습니다.",
+    "keyFindings": [
+      "계정 피해 전문가 49명",
+      "국내 업체 13곳 서버 19대에서 랜섬웨어 유포 확인"
+    ],
+    "evidence": [
+      "계정 피해 전문가 49명",
+      "국내 업체 13곳 서버 19대에서 랜섬웨어 유포 확인"
+    ],
+    "reliability": "관계기관 1차 자료 · 발표된 조사 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "diplomacy-2022-mbc",
+    "incidentIds": [
+      "diplomacy-phishing-2022"
+    ],
+    "title": "北 해킹조직, 인수위 출입기자·의원실 등 사칭해 피싱 메일",
+    "publisher": "MBC",
+    "author": null,
+    "publishedAt": "2022-12-25",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://imnews.imbc.com/news/2022/society/article/6439248_35673.html",
+    "canonicalUrl": "https://imnews.imbc.com/news/2022/society/article/6439248_35673.html",
+    "sourceType": "news",
+    "summary": "경찰 수사 결과를 바탕으로 계정 피해와 랜섬웨어 피해를 보도했습니다.",
+    "keyFindings": [
+      "전문가 이메일 및 첨부 문서 침해",
+      "국내 업체 서버 피해"
+    ],
+    "evidence": [
+      "전문가 이메일 및 첨부 문서 침해",
+      "국내 업체 서버 피해"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
   }
 ]
