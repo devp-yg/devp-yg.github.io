@@ -1,5 +1,19 @@
 <header class="site-header" data-site-header>
     <div class="site-shell site-header-inner">
+        {% if page.i18n_key == 'securityArchive' %}
+        <a class="site-brand archive-site-brand" href="{{ '/security-archive/' | relative_url }}" aria-label="Security Archive 홈">
+            <span class="site-brand-mark archive-brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Security Archive</span>
+        </a>
+        <nav class="archive-site-navigation" aria-label="사이트 이동">
+            <a href="{{ '/' | relative_url }}"><span aria-hidden="true">↗</span> 개발자 페이지</a>
+            <div class="archive-language-switcher" aria-label="언어 선택" data-i18n-aria-label="common.languageLabel">
+                <button type="button" class="language-button" data-language="ko" aria-pressed="true">KO</button>
+                <span aria-hidden="true">/</span>
+                <button type="button" class="language-button" data-language="en" aria-pressed="false">EN</button>
+            </div>
+        </nav>
+        {% else %}
         <a class="site-brand" href="{{ '/' | relative_url }}" aria-label="Devp-YG 홈" data-i18n-aria-label="common.brandHome">
             <span class="site-brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>Devp-YG</span>
@@ -65,5 +79,6 @@
                 </li>
             </ul>
         </nav>
+        {% endif %}
     </div>
 </header>

@@ -13,6 +13,85 @@
     word-break: keep-all;
 }
 
+/* Give the archive its own identity while keeping the shared site shell. */
+.is-security-archive .site-header {
+    background: #252525;
+    border-bottom: 1px solid #383838;
+    color: #f8fafc;
+}
+.is-security-archive .site-header-inner { min-height: 76px; }
+.is-security-archive .archive-site-brand {
+    color: #f8fafc;
+    font-size: 1.08rem;
+    gap: 12px;
+    letter-spacing: -.02em;
+}
+.is-security-archive .archive-brand-mark {
+    align-items: center;
+    background: #eef2f7;
+    border-radius: 50%;
+    gap: 3px;
+    height: 34px;
+    padding: 8px;
+    width: 34px;
+}
+.is-security-archive .archive-brand-mark i,
+.is-security-archive .archive-brand-mark i:nth-child(2),
+.is-security-archive .archive-brand-mark i:nth-child(3) {
+    background: #252525;
+    height: 12px;
+    width: 3px;
+}
+.is-security-archive .archive-brand-mark i:nth-child(2) { height: 17px; }
+.is-security-archive .archive-brand-mark i:nth-child(3) { height: 9px; }
+.archive-site-navigation a {
+    align-items: center;
+    background: #eef2f7;
+    border-radius: 999px;
+    color: #111827;
+    display: inline-flex;
+    font-size: .9rem;
+    font-weight: 700;
+    gap: 8px;
+    min-height: 44px;
+    padding: 9px 17px;
+    transition: background 180ms ease, transform 180ms ease;
+}
+.archive-site-navigation a:hover { background: #fff; transform: translateY(-1px); }
+.archive-site-navigation a:focus-visible { outline-color: #fff; }
+.archive-site-navigation { align-items: center; display: flex; gap: 14px; }
+.archive-language-switcher {
+    align-items: center;
+    color: #c7cdd6;
+    display: inline-flex;
+    font-size: .78rem;
+    gap: 3px;
+}
+.is-security-archive .archive-language-switcher .language-button {
+    background: transparent;
+    border: 0;
+    border-radius: 999px;
+    color: #c7cdd6;
+    cursor: pointer;
+    font: inherit;
+    letter-spacing: .04em;
+    padding: 8px 6px;
+}
+.is-security-archive .archive-language-switcher .language-button:hover,
+.is-security-archive .archive-language-switcher .language-button.is-active {
+    background: #3a3a3a;
+    color: #fff;
+}
+.archive-language-switcher :focus-visible { outline-color: #fff; }
+
+@media (max-width: 560px) {
+    .is-security-archive .site-header-inner { min-height: 68px; }
+    .is-security-archive .archive-site-brand { font-size: 1rem; }
+    .archive-site-navigation { gap: 8px; }
+    .archive-site-navigation a { font-size: .82rem; min-height: 40px; padding: 8px 12px; }
+    .archive-language-switcher { gap: 0; }
+}
+
 @media (prefers-color-scheme: dark) {
     .security-archive {
         --sa-paper: #201e1c;
