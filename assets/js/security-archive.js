@@ -680,6 +680,7 @@
     function setupAnalyticsExplorer({ incidents, taxonomy }) {
         const root = page.querySelector('[data-sa-chart-menu]');
         const viewer = page.querySelector('[data-sa-chart-viewer]');
+        const timeline = page.querySelector('[data-sa-type-timeline]');
         if (!root || !viewer) return;
         const incidentBase = new URL('incidents/', new URL('.', new URL(page.dataset.url, location.href)));
         const linkFor = (incident) => new URL(incident.slug + '/', incidentBase).href;
@@ -742,7 +743,7 @@
         const industryTop = industries.slice(0, 5);
         if (industries.length > 5) industryTop.push(['그 외 산업', industries.slice(5).reduce((sum, [, count]) => sum + count, 0)]);
         const chartItems = [
-            { title: '분기별 사고 유형 히트맵', render: () => page.querySelector('[data-sa-type-timeline]') },
+            { title: '분기별 사고 유형 히트맵', render: () => timeline },
             { title: '월별 최초 공개 추이', render: () => lineChart('월별 최초 공개 추이', monthly, '건') },
             { title: '연도별 유형 누적 막대', render: () => stackedChart('연도별 사고 유형 누적 건수', yearSet, typeSeries) },
             { title: '산업별 사고 분포', render: () => barChart('산업별 사고 분포', groupedRows(incidents.map(({ industry }) => industry), taxonomy.industries)) },
@@ -768,7 +769,7 @@
             button.addEventListener('click', () => {
                 for (const choice of root.querySelectorAll('button')) choice.setAttribute('aria-pressed', String(choice === button));
                 const view = item.render();
-                viewer.replaceChildren(view);
+                if (view) viewer.replaceChildren(view);
             });
             root.append(button);
         });
