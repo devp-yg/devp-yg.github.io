@@ -335,3 +335,31 @@
 @media (max-width: 360px) {
     .sa-nav { display: grid; grid-template-columns: repeat(3, 1fr); justify-items: start; }
 }
+.sa-type-timeline { margin: 24px 0 36px; }
+.sa-timeline-controls { display: flex; align-items: end; flex-wrap: wrap; gap: 10px 16px; margin: 14px 0 8px; }
+.sa-timeline-controls label { display: grid; gap: 4px; color: var(--sa-muted); font-size: .9rem; font-weight: 600; }
+.sa-timeline-controls select, .sa-timeline-controls button {
+    min-height: 40px;
+    padding: 5px 10px;
+    border: 1px solid var(--sa-control);
+    border-radius: 3px;
+    background: var(--sa-paper);
+    color: var(--sa-text);
+    font: inherit;
+}
+.sa-timeline-controls button { color: var(--sa-accent); cursor: pointer; font-weight: 600; }
+.sa-timeline-controls button[aria-pressed="true"] { background: var(--sa-tint); }
+.sa-heatmap-wrap { overflow: auto; }
+.sa-type-heatmap { border-spacing: 2px; min-width: 720px; }
+.sa-type-heatmap th, .sa-type-heatmap td { padding: 6px 4px; text-align: center; white-space: nowrap; }
+.sa-type-heatmap th { font-size: .88rem; font-weight: 600; }
+.sa-type-heatmap td { min-width: 34px; font-variant-numeric: tabular-nums; }
+.sa-type-heatmap thead th { border-bottom: 1px solid var(--sa-border); }
+.sa-type-heatmap [data-row-label] { position: sticky; left: 0; z-index: 1; background: var(--sa-paper); text-align: left; }
+.sa-type-heatmap [data-year-start] { border-left: 1px solid var(--sa-border); }
+.sa-type-heatmap td[data-band="zero"] { background: var(--sa-tint); color: var(--sa-muted); }
+.sa-type-heatmap td[data-band="one"] { background: color-mix(in srgb, var(--sa-accent) 12%, var(--sa-paper)); }
+.sa-type-heatmap td[data-band="some"] { background: color-mix(in srgb, var(--sa-accent) 23%, var(--sa-paper)); }
+.sa-type-heatmap td[data-band="several"] { background: color-mix(in srgb, var(--sa-accent) 36%, var(--sa-paper)); }
+.sa-type-heatmap td[data-band="many"] { background: color-mix(in srgb, var(--sa-accent) 50%, var(--sa-paper)); }
+.sa-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

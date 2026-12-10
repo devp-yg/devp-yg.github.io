@@ -208,6 +208,138 @@
             : b[1] - a[1] || order.compare(a[0], b[0])).map(([value, count]) => [labels[value] ?? value, count]);
     }
 
+    function setupTypeTimeline(incidents, taxonomy) {
+        const root = page.querySelector('[data-sa-type-timeline]');
+        if (!root) return;
+
+        const dateField = root.querySelector('[data-sa-date-field]');
+        const periodToggle = root.querySelector('[data-sa-period-toggle]');
+        const status = root.querySelector('[data-sa-timeline-status]');
+        const table = root.querySelector('[data-sa-heatmap]');
+        const start = '2022-05-10';
+        const lastDate = incidents.reduce((latest, incident) =>
+            incident.disclosedAt > latest ? incident.disclosedAt : latest, start);
+        const firstYear = Number(start.slice(0, 4));
+        const lastYear = Number(lastDate.slice(0, 4));
+        const periods = [];
+
+        for (let year = firstYear; year <= lastYear; year += 1) {
+            for (let quarter = 1; quarter <= 4; quarter += 1) {
+                const firstQuarter = year === firstYear ? 2 : 1;
+                const lastQuarter = year === lastYear ? Math.ceil(Number(lastDate.slice(5, 7)) / 3) : 4;
+                if (quarter < firstQuarter || quarter > lastQuarter) continue;
+                periods.push({
+                    year,
+                    quarter,
+                    key: year + '-Q' + quarter,
+                    start: year + '-' + String((quarter - 1) * 3 + 1).padStart(2, '0'),
+                });
+            }
+        }
+
+        function buildTable() {
+            const annual = periodToggle.getAttribute('aria-pressed') === 'true';
+            const field = dateField.value;
+            const totals = new Map();
+            const typeCounts = new Map();
+            for (const period of periods) totals.set(period.key, 0);
+
+            for (const incident of incidents) {
+                const date = incident[field];
+                if (!date || date < start) continue;
+                const year = Number(date.slice(0, 4));
+                const quarter = Math.ceil(Number(date.slice(5, 7)) / 3);
+                const key = year + '-Q' + quarter;
+                if (!totals.has(key)) continue;
+                totals.set(key, totals.get(key) + 1);
+                for (const type of new Set(incident.incidentTypes)) {
+                    const counts = typeCounts.get(type) ?? new Map();
+                    counts.set(key, (counts.get(key) ?? 0) + 1);
+                    typeCounts.set(type, counts);
+                }
+            }
+
+            const visiblePeriods = annual
+                ? [...new Map(periods.map(period => [period.year, { year: period.year }])).values()]
+                : periods;
+            const valuesFor = (type) => visiblePeriods.map(period => {
+                if (annual) {
+                    return periods.filter(item => item.year === period.year)
+                        .reduce((sum, item) => sum + (typeCounts.get(type)?.get(item.key) ?? 0), 0);
+                }
+                return typeCounts.get(type)?.get(period.key) ?? 0;
+            });
+            const types = [...typeCounts.keys()].sort((a, b) =>
+                (taxonomy.types[b] ? countType(b) : 0) - (taxonomy.types[a] ? countType(a) : 0)
+                || order.compare(taxonomy.types[a] ?? a, taxonomy.types[b] ?? b));
+
+            function countType(type) {
+                return [...typeCounts.get(type).values()].reduce((sum, count) => sum + count, 0);
+            }
+
+            const header = document.createElement('thead');
+            const yearRow = header.insertRow();
+            const typeHeading = document.createElement('th');
+            typeHeading.scope = 'col';
+            typeHeading.rowSpan = annual ? 1 : 2;
+            typeHeading.dataset.rowLabel = '';
+            typeHeading.textContent = '사고 유형';
+            yearRow.append(typeHeading);
+            for (const group of new Map(visiblePeriods.map(period => [period.year, visiblePeriods.filter(item => item.year === period.year)]))) {
+                const heading = document.createElement('th');
+                heading.scope = annual ? 'col' : 'colgroup';
+                heading.colSpan = group[1].length;
+                heading.textContent = group[0] + '년';
+                yearRow.append(heading);
+            }
+            if (!annual) {
+                const quarterRow = header.insertRow();
+                for (const period of visiblePeriods) {
+                    const heading = document.createElement('th');
+                    heading.scope = 'col';
+                    heading.textContent = period.quarter + '분기';
+                    if (period.quarter === 1) heading.dataset.yearStart = '';
+                    quarterRow.append(heading);
+                }
+            }
+
+            const body = document.createElement('tbody');
+            for (const type of types) {
+                const row = body.insertRow();
+                const heading = document.createElement('th');
+                heading.scope = 'row';
+                heading.dataset.rowLabel = '';
+                heading.textContent = taxonomy.types[type] ?? type;
+                row.append(heading);
+                for (const [index, count] of valuesFor(type).entries()) {
+                    const cell = row.insertCell();
+                    if (!annual && visiblePeriods[index].quarter === 1) cell.dataset.yearStart = '';
+                    cell.dataset.band = count === 0 ? 'zero' : count === 1 ? 'one'
+                        : count < 5 ? 'some' : count < 10 ? 'several' : 'many';
+                    cell.textContent = count === 0 ? '·' : number.format(count);
+                }
+            }
+
+            table.replaceChildren(header, body);
+            table.querySelector('caption').textContent = annual
+                ? '가로축은 시간순 연도, 세로축은 사고 유형이며 칸의 숫자는 사건 수입니다.'
+                : '가로축은 시간순 연도와 분기, 세로축은 사고 유형이며 칸의 숫자는 사건 수입니다.';
+            periodToggle.textContent = annual ? '분기별 보기' : '연도별 보기';
+            status.textContent = field === 'occurredAt'
+                ? '발생일 확인 ' + number.format(incidents.filter(incident => incident.occurredAt).length)
+                    + '건 / 수록 사건 ' + number.format(incidents.length) + '건'
+                : '최초 공개일 기준 · 수록 사건 ' + number.format(incidents.length) + '건';
+        }
+
+        dateField.addEventListener('change', buildTable);
+        periodToggle.addEventListener('click', () => {
+            const annual = periodToggle.getAttribute('aria-pressed') !== 'true';
+            periodToggle.setAttribute('aria-pressed', String(annual));
+            buildTable();
+        });
+        buildTable();
+    }
+
     function showCharts({ incidents, taxonomy }) {
         const overview = page.hasAttribute('data-sa-overview');
         const full = page.querySelector('[data-charts]');
@@ -220,6 +352,7 @@
                 + (report.certainty === 'provisional' ? ' · 잠정' : '');
             return [incident.title + ' (' + report.scope + ')', report.value, new URL(incident.slug + '/', incidentBase), label];
         });
+        setupTypeTimeline(incidents, taxonomy);
         const byMonth = (field) => grouped(incidents.map((incident) => incident[field]?.slice(0, 7)), {}, true);
         full.append(
             chart('연도별 최초 공개', grouped(incidents.map(({ disclosedAt }) => disclosedAt.slice(0, 4)), {}, true)),
