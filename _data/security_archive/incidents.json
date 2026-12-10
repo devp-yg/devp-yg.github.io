@@ -1291,7 +1291,9 @@
         "kyowon-notice"
       ],
       "summary": [
-        "kyowon-notice"
+        "kyowon-notice",
+        "kyowon-2026-pipc",
+        "kyowon-news"
       ],
       "attackMethod": [
         "kyowon-notice"
@@ -1307,7 +1309,8 @@
     "sourceIds": [
       "kyowon-first",
       "kyowon-notice",
-      "kyowon-news"
+      "kyowon-news",
+      "kyowon-2026-pipc"
     ],
     "occurredAt": "2026-01-10",
     "detectedAt": null,
@@ -1332,7 +1335,7 @@
     "affectedRecords": null,
     "leakedDataSize": null,
     "exposedDataTypes": [],
-    "summary": "교원그룹이 랜섬웨어 공격을 받았습니다. 그룹은 데이터 외부 유출 정황을 신고하고 고객 안내를 시작했습니다.",
+    "summary": "교원그룹이 랜섬웨어 공격을 받아 데이터 유출 정황을 신고했고 개인정보위가 조사에 착수했습니다. 약 960만은 사고 영향권으로 추산된 이용자 규모이며, 개인정보 유출 인원은 공개 자료에서 확인되지 않았습니다.",
     "lessons": "복구 범위, 서비스 영향권, 외부 반출 확인 범위를 각기 추적해야 대응 상황을 정확히 설명할 수 있습니다."
   },
   {
@@ -1425,6 +1428,18 @@
         "approximate": false,
         "sourceId": "tving-msit",
         "difference": null
+      },
+      {
+        "key": "deduplicated-ci",
+        "date": "2026-09-03",
+        "publisher": "과학기술정보통신부 민관합동조사단",
+        "value": 13240000,
+        "unit": "records",
+        "scope": "중복 제거한 연계정보(CI) 개수",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "tving-2026-dedup",
+        "difference": null
       }
     ],
     "primaryImpact": "accounts",
@@ -1433,7 +1448,9 @@
     "sourceIds": [
       "tving-first",
       "tving-scope",
-      "tving-msit"
+      "tving-msit",
+      "tving-2026-dedup",
+      "tving-2026-pipc-progress"
     ],
     "occurredAt": null,
     "detectedAt": "2026-05-30",
@@ -1514,14 +1531,28 @@
         "fsec-notice"
       ]
     },
-    "impactReports": [],
-    "primaryImpact": null,
+    "impactReports": [
+      {
+        "key": "files",
+        "date": "2026-11-11",
+        "publisher": "머니투데이",
+        "value": 130,
+        "unit": "files",
+        "scope": "보도 당시 48개 금융회사 제출 파일",
+        "certainty": "provisional",
+        "approximate": true,
+        "sourceId": "fsec-2026-file-scope",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "files",
     "penaltyReports": [],
     "timeline": "fsec-2026",
     "sourceIds": [
       "fsec-first",
       "fsec-fsc",
-      "fsec-notice"
+      "fsec-notice",
+      "fsec-2026-file-scope"
     ],
     "occurredAt": null,
     "detectedAt": "2026-11-09",
@@ -1588,7 +1619,8 @@
         "kepco-pipc"
       ],
       "summary": [
-        "kepco-pipc"
+        "kepco-pipc",
+        "kepco-2026-exact"
       ],
       "affectedSystems": [
         "kepco-pipc"
@@ -1602,35 +1634,36 @@
     },
     "impactReports": [
       {
-        "key": "srm",
+        "key": "on",
         "date": "2026-11-23",
-        "publisher": "개인정보보호위원회",
-        "value": 870000,
+        "publisher": "한국전력공사",
+        "value": 650487,
         "unit": "people",
-        "scope": "전자조달시스템 이용자만",
-        "certainty": "provisional",
-        "approximate": true,
-        "sourceId": "kepco-pipc",
+        "scope": "한전ON 고객",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "kepco-2026-exact",
         "difference": null
       },
       {
-        "key": "on",
+        "key": "srm",
         "date": "2026-11-23",
-        "publisher": "개인정보보호위원회",
-        "value": 650000,
+        "publisher": "한국전력공사",
+        "value": 869761,
         "unit": "people",
-        "scope": "한전ON 고객만",
-        "certainty": "provisional",
-        "approximate": true,
-        "sourceId": "kepco-pipc",
+        "scope": "전자조달시스템 이용자",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "kepco-2026-exact",
         "difference": null
       }
     ],
-    "primaryImpact": "srm",
+    "primaryImpact": null,
     "penaltyReports": [],
     "timeline": "kepco-2026",
     "sourceIds": [
-      "kepco-pipc"
+      "kepco-pipc",
+      "kepco-2026-exact"
     ],
     "occurredAt": null,
     "detectedAt": "2026-11-19",
@@ -1651,7 +1684,7 @@
     "penalties": null,
     "vectorCategory": null,
     "causeCategory": null,
-    "affectedPeople": 870000,
+    "affectedPeople": null,
     "affectedRecords": null,
     "leakedDataSize": null,
     "exposedDataTypes": [
@@ -1662,7 +1695,7 @@
       "카드 정보",
       "이메일"
     ],
-    "summary": "한전이 한전ON 고객과 전자조달시스템 이용자의 정보 유출을 신고했습니다. 개인정보위가 현장 조사에 착수했습니다.",
+    "summary": "한전은 한전ON 고객 650,487명과 전자조달시스템 이용자 869,761명의 정보 유출을 밝혔습니다. 두 시스템별 발표 수치의 합계는 1,520,248명분이며, 시스템 간 중복 여부는 확인되지 않았습니다.",
     "lessons": "여러 업무 시스템이 같은 사고에 포함되면 사용자 중복과 시스템별 노출 항목을 별도로 분석할 필요가 있습니다."
   },
   {
@@ -2195,15 +2228,32 @@
       "responses": [
         "amadeus-yna",
         "amadeus-mbc"
+      ],
+      "exposedDataTypes": [
+        "amadeus-korean-carriers-2026-pnr"
       ]
     },
-    "impactReports": [],
-    "primaryImpact": null,
+    "impactReports": [
+      {
+        "key": "records",
+        "date": "2026-11-11",
+        "publisher": "개인정보보호위원회",
+        "value": 106661,
+        "unit": "records",
+        "scope": "대한항공 예약정보(PNR) 자료",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "amadeus-korean-carriers-2026-pnr",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "records",
     "penaltyReports": [],
     "timeline": "amadeus-korean-carriers-2026",
     "sourceIds": [
       "amadeus-yna",
-      "amadeus-mbc"
+      "amadeus-mbc",
+      "amadeus-korean-carriers-2026-pnr"
     ],
     "occurredAt": null,
     "detectedAt": "2026-10-20",
@@ -2227,7 +2277,9 @@
     "affectedPeople": null,
     "affectedRecords": null,
     "leakedDataSize": null,
-    "exposedDataTypes": [],
+    "exposedDataTypes": [
+      "대한항공 예약정보(PNR)"
+    ],
     "summary": "글로벌 발권 시스템 운영사 아마데우스의 유출로 대한항공 및 아시아나 고객 정보가 영향을 받았습니다.",
     "lessons": "공통 수탁사의 사고는 여러 서비스에 동시에 영향을 주므로 위탁 계약에 조사 협조와 통지 책임을 명시해야 합니다."
   },
@@ -2267,8 +2319,7 @@
         "hyundai-card-hani"
       ],
       "summary": [
-        "hyundai-card-yna",
-        "hyundai-card-hani"
+        "hyundai-card-yna"
       ],
       "affectedSystems": [
         "hyundai-card-yna",
@@ -2323,7 +2374,7 @@
     "affectedRecords": 800000,
     "leakedDataSize": null,
     "exposedDataTypes": [],
-    "summary": "현대카드의 가맹점 조회 서비스에서 이상 접근이 발생했고 회사는 가맹점주 개인정보의 외부 유출 정황을 발표했습니다.",
+    "summary": "현대카드는 가맹점 조회 서비스에서 이상 접근과 가맹점주 정보 약 80만 건의 유출 정황을 확인했습니다. 성명, 연락처, 주소, 이메일 및 암호화된 계좌번호 등의 유출 여부를 조사 중이라고 밝혔습니다.",
     "lessons": "부가 서비스의 대량 조회와 개인정보 접근도 핵심 결제시스템과 함께 보안 모니터링 범위에 포함해야 합니다."
   },
   {
@@ -3481,5 +3532,4139 @@
     ],
     "summary": "경찰은 2022년 4월부터 이어진 외교·안보 분야 표적 사칭 이메일 공격을 북한 해킹조직 소행으로 판단했습니다. 같은 수사에서 국내 업체 서버에 대한 랜섬웨어 유포도 확인했습니다.",
     "lessons": "공공기관을 사칭한 연락도 기존에 확인된 별도 채널을 통해 요청을 재확인하고 이메일에는 피싱에 강한 인증을 적용할 필요가 있습니다."
+  },
+  {
+    "id": "soop-2026",
+    "slug": "soop-2026",
+    "title": "SOOP 숲토어 연동 이용자 정보 유출",
+    "organization": "SOOP",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "credential"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "숲",
+      "SOOP",
+      "숲토어"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "soop-2026-public"
+      ],
+      "summary": [
+        "soop-2026-public"
+      ],
+      "occurredAt": [
+        "soop-2026-public"
+      ],
+      "exposedDataTypes": [
+        "soop-2026-public"
+      ],
+      "affectedSystems": [
+        "soop-2026-public"
+      ],
+      "responses": [
+        "soop-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-12-09",
+        "publisher": "SOOP",
+        "value": 668,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "soop-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "soop-2026",
+    "sourceIds": [
+      "soop-2026-public"
+    ],
+    "occurredAt": "2026-12-06",
+    "detectedAt": null,
+    "disclosedAt": "2026-12-09",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "SOOP 및 숲토어 연동 시스템",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "연동용 토큰을 무효화하고 유출 대상에게 개별 통지했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "이용자 아이디",
+      "숲토어 주문 정보",
+      "연동용 토큰"
+    ],
+    "summary": "SOOP은 외부 침해로 일부 이용자의 계정과 숲토어 주문 관련 정보가 유출됐다고 밝혔습니다.",
+    "lessons": "계정 연동에 쓰이는 토큰과 이용자 정보의 보관 범위를 줄이고, 유출 시 신속하게 무효화할 수 있어야 합니다."
+  },
+  {
+    "id": "samsung-securities-2026",
+    "slug": "samsung-securities-2026",
+    "title": "삼성증권 고객의 소리 시스템 개인정보 유출",
+    "organization": "삼성증권",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "삼성증권",
+      "VOC",
+      "보이스피싱"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "samsung-securities-2026-public"
+      ],
+      "summary": [
+        "samsung-securities-2026-update"
+      ],
+      "affectedSystems": [
+        "samsung-securities-2026-public"
+      ],
+      "responses": [
+        "samsung-securities-2026-update"
+      ],
+      "detectedAt": [
+        "samsung-securities-2026-first"
+      ],
+      "exposedDataTypes": [
+        "samsung-securities-2026-first"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-23",
+        "publisher": "삼성증권",
+        "value": 8241,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "samsung-securities-2026-first",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-11-30",
+        "publisher": "삼성증권",
+        "value": 12168,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "samsung-securities-2026-expanded",
+        "difference": 3927
+      },
+      {
+        "key": "people",
+        "date": "2026-12-04",
+        "publisher": "삼성증권",
+        "value": 13895,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "samsung-securities-2026-update",
+        "difference": 1727.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "samsung-securities-2026",
+    "sourceIds": [
+      "samsung-securities-2026-public",
+      "samsung-securities-2026-expanded",
+      "samsung-securities-2026-update",
+      "samsung-securities-2026-first"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-11-21",
+    "disclosedAt": "2026-11-23",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "홈페이지 고객의 소리(VOC)",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "피해 고객에게 3만 원을 지급하고 보이스피싱 보상보험 가입을 지원한다고 밝혔습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "계좌번호",
+      "주소",
+      "연락처",
+      "운전면허번호"
+    ],
+    "summary": "삼성증권 홈페이지의 고객 상담 시스템이 침해됐습니다. 회사는 피해 범위를 재점검한 뒤 13,895명으로 집계했습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "nh-investment-2026",
+    "slug": "nh-investment-2026",
+    "title": "NH투자증권 고객·임직원 개인신용정보 유출",
+    "organization": "NH투자증권",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "NH증권",
+      "나무",
+      "계좌번호"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "nh-investment-2026-public"
+      ],
+      "summary": [
+        "nh-investment-2026-public"
+      ],
+      "exposedDataTypes": [
+        "nh-investment-2026-public",
+        "nh-investment-2026-update"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-12-01",
+        "publisher": "NH투자증권",
+        "value": 5102,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "nh-investment-2026-public",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-12-04",
+        "publisher": "NH투자증권",
+        "value": 7961,
+        "unit": "people",
+        "scope": "고객·임직원·협력사 직원 포함",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "nh-investment-2026-update",
+        "difference": 2859.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "nh-investment-2026",
+    "sourceIds": [
+      "nh-investment-2026-public",
+      "nh-investment-2026-update"
+    ],
+    "occurredAt": null,
+    "detectedAt": null,
+    "disclosedAt": "2026-12-01",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "계좌번호",
+      "계좌 종류",
+      "사번",
+      "부서명"
+    ],
+    "summary": "NH투자증권은 외부 해킹으로 고객과 임직원 등의 정보가 유출됐다고 밝혔습니다. 후속 점검에서 고객 정보가 추가로 확인됐습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "lf-mall-2026",
+    "slug": "lf-mall-2026",
+    "title": "LF몰 회원 개인정보 유출",
+    "organization": "LF",
+    "industry": "commerce",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "LF몰",
+      "엘에프",
+      "패션"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "lf-mall-2026-public"
+      ],
+      "summary": [
+        "lf-mall-2026-public"
+      ],
+      "occurredAt": [
+        "lf-mall-2026-public"
+      ],
+      "exposedDataTypes": [
+        "lf-mall-2026-public"
+      ],
+      "affectedSystems": [
+        "lf-mall-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-12-07",
+        "publisher": "LF",
+        "value": 153376,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "lf-mall-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "lf-mall-2026",
+    "sourceIds": [
+      "lf-mall-2026-public"
+    ],
+    "occurredAt": "2026-12-04",
+    "detectedAt": null,
+    "disclosedAt": "2026-12-07",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "LF몰 개인정보처리시스템",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "아이디",
+      "암호화된 비밀번호",
+      "성명",
+      "생년월일",
+      "성별",
+      "휴대전화번호",
+      "이메일"
+    ],
+    "summary": "LF는 LF몰 개인정보처리시스템에 외부 비인가 접근이 발생해 회원 정보가 유출됐다고 밝혔습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "epost-2026",
+    "slug": "epost-2026",
+    "title": "인터넷우체국 배달장소 변경 서비스 개인정보 유출",
+    "organization": "우정사업본부",
+    "industry": "public",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "우체국",
+      "우편",
+      "등기",
+      "배송"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "epost-2026-public"
+      ],
+      "summary": [
+        "epost-2026-public"
+      ],
+      "occurredAt": [
+        "epost-2026-public"
+      ],
+      "detectedAt": [
+        "epost-2026-public"
+      ],
+      "exposedDataTypes": [
+        "epost-2026-public"
+      ],
+      "affectedSystems": [
+        "epost-2026-public"
+      ],
+      "responses": [
+        "epost-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-28",
+        "publisher": "우정사업본부",
+        "value": 113000,
+        "unit": "people",
+        "scope": "초기 하루치 집계",
+        "certainty": "provisional",
+        "approximate": true,
+        "sourceId": "epost-2026-public",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-11-30",
+        "publisher": "우정사업본부",
+        "value": 730000,
+        "unit": "people",
+        "scope": "11월 17일부터 24일까지 확대 집계",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "epost-2026-public",
+        "difference": 617000.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "epost-2026",
+    "sourceIds": [
+      "epost-2026-public"
+    ],
+    "occurredAt": "2026-11-17",
+    "detectedAt": "2026-11-25",
+    "disclosedAt": "2026-11-28",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "인터넷우체국 수취인 배달장소 변경서비스",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "개인정보보호위원회에 유출을 신고하고 경찰에 수사를 의뢰했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "주소",
+      "전화번호"
+    ],
+    "summary": "인터넷우체국 수취인 배달장소 변경 서비스에서 배송 관련 개인정보가 유출됐습니다. 우정사업본부는 집계 기간을 확대해 피해 규모를 다시 발표했습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "lezhin-2026",
+    "slug": "lezhin-2026",
+    "title": "레진코믹스 과거 고객 데이터 유출",
+    "organization": "레진엔터테인먼트",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "레진코믹스",
+      "웹툰"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "lezhin-2026-public"
+      ],
+      "summary": [
+        "lezhin-2026-public"
+      ],
+      "detectedAt": [
+        "lezhin-2026-public"
+      ],
+      "exposedDataTypes": [
+        "lezhin-2026-public"
+      ],
+      "responses": [
+        "lezhin-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "records",
+        "date": "2026-12-03",
+        "publisher": "레진엔터테인먼트",
+        "value": 3240000,
+        "unit": "records",
+        "scope": "생년월일과 이메일이 포함된 자료",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "lezhin-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "records",
+    "penaltyReports": [],
+    "timeline": "lezhin-2026",
+    "sourceIds": [
+      "lezhin-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-11-30",
+    "disclosedAt": "2026-12-03",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "개인정보보호위원회에 자진 신고했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "아이디",
+      "생년월일",
+      "이메일",
+      "고객 문의 이력"
+    ],
+    "summary": "레진엔터테인먼트는 시스템 이전에 사용했던 과거 저장 데이터에서 레진코믹스 고객 정보가 유출됐다고 밝혔습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "hollys-2026",
+    "slug": "hollys-2026",
+    "title": "할리스 멤버십 임시 파일 개인정보 유출",
+    "organization": "할리스",
+    "industry": "other",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "cloud"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "커피",
+      "멤버십",
+      "KG할리스"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "hollys-2026-public"
+      ],
+      "summary": [
+        "hollys-2026-public"
+      ],
+      "detectedAt": [
+        "hollys-2026-public"
+      ],
+      "exposedDataTypes": [
+        "hollys-2026-public"
+      ],
+      "affectedSystems": [
+        "hollys-2026-public"
+      ],
+      "responses": [
+        "hollys-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "records",
+        "date": "2026-10-19",
+        "publisher": "할리스",
+        "value": 2760000,
+        "unit": "records",
+        "scope": "중복 회원 자료를 포함한 임시 파일",
+        "certainty": "provisional",
+        "approximate": true,
+        "sourceId": "hollys-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "records",
+    "penaltyReports": [],
+    "timeline": "hollys-2026",
+    "sourceIds": [
+      "hollys-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-10-16",
+    "disclosedAt": "2026-10-16",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "클라우드에 보관된 멤버십 개편용 임시 파일",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "회원에게 비밀번호 변경을 안내하고 한국인터넷진흥원에 사고를 신고했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "회원 식별정보",
+      "주소",
+      "비밀번호"
+    ],
+    "summary": "할리스 멤버십 개편에 쓰인 과거 데이터 파일이 유출됐습니다. 약 276만 건에는 중복 회원 자료가 포함됩니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "olive-young-2026",
+    "slug": "olive-young-2026",
+    "title": "CJ올리브영 업무시스템 개인정보 유출",
+    "organization": "CJ올리브영",
+    "industry": "commerce",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "올리브영",
+      "뷰티",
+      "CJ"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "olive-young-2026-public"
+      ],
+      "summary": [
+        "olive-young-2026-public"
+      ],
+      "exposedDataTypes": [
+        "olive-young-2026-public"
+      ],
+      "affectedSystems": [
+        "olive-young-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-26",
+        "publisher": "CJ올리브영",
+        "value": 790,
+        "unit": "people",
+        "scope": "개별 확인된 임직원·협력사 관계자·일반 고객",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "olive-young-2026-public",
+        "difference": null
+      },
+      {
+        "key": "records",
+        "date": "2026-11-27",
+        "publisher": "CJ올리브영",
+        "value": 2406338,
+        "unit": "records",
+        "scope": "회원번호만 담긴 자료와 접속 IP가 함께 담긴 자료의 합계",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "olive-young-2026-records",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "olive-young-2026",
+    "sourceIds": [
+      "olive-young-2026-public",
+      "olive-young-2026-records"
+    ],
+    "occurredAt": null,
+    "detectedAt": null,
+    "disclosedAt": "2026-11-26",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "내부 업무시스템",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "회원번호",
+      "회원 아이디",
+      "성명",
+      "IP 주소",
+      "전화번호",
+      "생년월일",
+      "이메일"
+    ],
+    "summary": "CJ올리브영 업무시스템에 외부 비인가 접근이 발생했습니다. 유출 범위는 개인별 확인 인원과 회원번호 자료 건수로 구분됩니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "gmarket-2026",
+    "slug": "gmarket-2026",
+    "title": "G마켓 개인정보 유출 및 e쿠폰 무단 사용",
+    "organization": "G마켓",
+    "industry": "commerce",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "지마켓",
+      "스마일캐시",
+      "e쿠폰"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "gmarket-2026-initial"
+      ],
+      "summary": [
+        "gmarket-2026-public"
+      ],
+      "occurredAt": [
+        "gmarket-2026-public"
+      ],
+      "detectedAt": [
+        "gmarket-2026-public"
+      ],
+      "responses": [
+        "gmarket-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-02",
+        "publisher": "G마켓",
+        "value": 900000,
+        "unit": "people",
+        "scope": "관계기관에 신고한 규모",
+        "certainty": "provisional",
+        "approximate": true,
+        "sourceId": "gmarket-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "gmarket-2026",
+    "sourceIds": [
+      "gmarket-2026-public",
+      "gmarket-2026-initial"
+    ],
+    "occurredAt": "2026-10-28",
+    "detectedAt": "2026-10-30",
+    "disclosedAt": "2026-10-30",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "유출 대상 고객에게 안내하고 e쿠폰 피해액을 보상했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [],
+    "summary": "G마켓은 무단 접근으로 개인정보가 유출됐으며, 일부 고객의 e쿠폰이 제3자에 의해 사용됐다고 밝혔습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "yellow-umbrella-2026",
+    "slug": "yellow-umbrella-2026",
+    "title": "노란우산 가입자 개인정보 유출",
+    "organization": "중소기업중앙회",
+    "industry": "other",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "노란우산공제",
+      "중기중앙회"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "yellow-umbrella-2026-public"
+      ],
+      "summary": [
+        "yellow-umbrella-2026-public"
+      ],
+      "occurredAt": [
+        "yellow-umbrella-2026-public"
+      ],
+      "detectedAt": [
+        "yellow-umbrella-2026-public"
+      ],
+      "exposedDataTypes": [
+        "yellow-umbrella-2026-public"
+      ],
+      "affectedSystems": [
+        "yellow-umbrella-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-14",
+        "publisher": "중소기업중앙회",
+        "value": 205000,
+        "unit": "people",
+        "scope": "개인정보위 초기 신고",
+        "certainty": "provisional",
+        "approximate": true,
+        "sourceId": "yellow-umbrella-2026-public",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-11-18",
+        "publisher": "중소기업중앙회",
+        "value": 362000,
+        "unit": "people",
+        "scope": "외부 전문업체 조사 후 공개 수치",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "yellow-umbrella-2026-public",
+        "difference": 157000.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "yellow-umbrella-2026",
+    "sourceIds": [
+      "yellow-umbrella-2026-public"
+    ],
+    "occurredAt": "2026-11-11",
+    "detectedAt": "2026-11-11",
+    "disclosedAt": "2026-11-14",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "노란우산 홈페이지",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "주소",
+      "연락처"
+    ],
+    "summary": "중소기업중앙회가 운영하는 노란우산 홈페이지에서 가입자 정보가 유출됐습니다. 외부 전문업체 조사에서 기존 신고보다 피해 범위가 늘었습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "sema-2026",
+    "slug": "sema-2026",
+    "title": "과학기술인공제회 회원 개인정보 유출",
+    "organization": "과학기술인공제회",
+    "industry": "other",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "과기공제회",
+      "SEMA"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "sema-2026-public"
+      ],
+      "summary": [
+        "sema-2026-public"
+      ],
+      "occurredAt": [
+        "sema-2026-public"
+      ],
+      "detectedAt": [
+        "sema-2026-public"
+      ],
+      "exposedDataTypes": [
+        "sema-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "records",
+        "date": "2026-11-27",
+        "publisher": "과학기술인공제회",
+        "value": 210000,
+        "unit": "records",
+        "scope": "현·탈퇴 회원 정보 자료",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "sema-2026-records",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "records",
+    "penaltyReports": [],
+    "timeline": "sema-2026",
+    "sourceIds": [
+      "sema-2026-public",
+      "sema-2026-records"
+    ],
+    "occurredAt": "2026-11-08",
+    "detectedAt": "2026-11-08",
+    "disclosedAt": "2026-11-26",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "주민등록번호",
+      "암호화된 비밀번호",
+      "연락처"
+    ],
+    "summary": "과학기술인공제회가 서버 침해로 회원 개인정보가 유출됐다고 밝혔습니다. 자료 건수는 현재 회원 수와 집계 범위가 다릅니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "snuh-email-2026",
+    "slug": "snuh-email-2026",
+    "title": "서울대학교병원 산모 진료정보 이메일 오발송",
+    "organization": "서울대학교병원",
+    "industry": "healthcare",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "negligence"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "서울대병원",
+      "산부인과",
+      "산모",
+      "오발송"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "snuh-email-2026-public"
+      ],
+      "summary": [
+        "snuh-email-2026-public",
+        "snuh-email-2026-scope"
+      ],
+      "occurredAt": [
+        "snuh-email-2026-public"
+      ],
+      "exposedDataTypes": [
+        "snuh-email-2026-public"
+      ],
+      "responses": [
+        "snuh-email-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "misaddressed-people",
+        "date": "2026-03-19",
+        "publisher": "서울대학교병원",
+        "value": 16000,
+        "unit": "people",
+        "scope": "오발송 파일 수록 환자 수, 병원은 메일 미수신 확인",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "snuh-email-2026-scope",
+        "difference": null
+      }
+    ],
+    "primaryImpact": null,
+    "penaltyReports": [],
+    "timeline": "snuh-email-2026",
+    "sourceIds": [
+      "snuh-email-2026-public",
+      "snuh-email-2026-scope"
+    ],
+    "occurredAt": "2026-03-14",
+    "detectedAt": null,
+    "disclosedAt": "2026-03-19",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "메일 삭제를 요청하고 개인정보보호위원회와 교육부에 신고했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "환자 식별정보",
+      "분만 정보",
+      "산모 질환 및 합병증 정보"
+    ],
+    "summary": "서울대학교병원 직원이 이메일 수신 주소를 잘못 입력해 산모 진료정보를 잘못 발송했습니다. 병원은 이후 해당 메일이 수신되지 않았다고 설명했습니다.",
+    "lessons": "외부 공유 시스템이나 이메일로 개인정보를 보내기 전에 수신 권한과 첨부 자료의 범위를 확인해야 합니다."
+  },
+  {
+    "id": "korea-investment-savings-2026",
+    "slug": "korea-investment-savings-2026",
+    "title": "한국투자저축은행 모바일 홈페이지 고객정보 유출",
+    "organization": "한국투자저축은행",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "한국투자저축은행"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "korea-investment-savings-2026-public"
+      ],
+      "summary": [
+        "korea-investment-savings-2026-public"
+      ],
+      "occurredAt": [
+        "korea-investment-savings-2026-public"
+      ],
+      "detectedAt": [
+        "korea-investment-savings-2026-public"
+      ],
+      "exposedDataTypes": [
+        "korea-investment-savings-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-24",
+        "publisher": "한국투자저축은행",
+        "value": 86433,
+        "unit": "people",
+        "scope": "연합뉴스 보도에 인용된 초기 집계",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "korea-investment-savings-2026-public",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-11-25",
+        "publisher": "한국투자저축은행",
+        "value": 86611,
+        "unit": "people",
+        "scope": "두 차례 유출을 합산한 회사 공개 수치",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "korea-investment-savings-2026-update",
+        "difference": 178.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "korea-investment-savings-2026",
+    "sourceIds": [
+      "korea-investment-savings-2026-public",
+      "korea-investment-savings-2026-update"
+    ],
+    "occurredAt": "2026-11-22",
+    "detectedAt": "2026-11-23",
+    "disclosedAt": "2026-11-24",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "생년월일",
+      "휴대전화번호",
+      "연계정보"
+    ],
+    "summary": "모바일 홈페이지에서 비정상 접근이 발생해 고객 정보가 유출됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "goodoc-2026",
+    "slug": "goodoc-2026",
+    "title": "굿닥 병원 예약관리 서비스 개인정보 유출",
+    "organization": "굿닥",
+    "industry": "healthcare",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "굿닥"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "goodoc-2026-public"
+      ],
+      "summary": [
+        "goodoc-2026-public"
+      ],
+      "occurredAt": [
+        "goodoc-2026-public"
+      ],
+      "exposedDataTypes": [
+        "goodoc-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-12-03",
+        "publisher": "굿닥",
+        "value": 93332,
+        "unit": "people",
+        "scope": "12월 3일 보도에서 확인된 공개 집계",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "goodoc-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "goodoc-2026",
+    "sourceIds": [
+      "goodoc-2026-public",
+      "goodoc-2026-scope"
+    ],
+    "occurredAt": "2026-11-27",
+    "detectedAt": null,
+    "disclosedAt": "2026-11-30",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "연락처",
+      "병원 접수 내역",
+      "법정대리인 정보"
+    ],
+    "summary": "굿닥의 병원 예약관리 서비스에 비인가 접근이 발생해 예약 고객의 정보가 유출됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "kt-skylife-2026",
+    "slug": "kt-skylife-2026",
+    "title": "KT스카이라이프 고객관리 정보 유출",
+    "organization": "KT스카이라이프",
+    "industry": "telecom",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "KT스카이라이프"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "kt-skylife-2026-public"
+      ],
+      "summary": [
+        "kt-skylife-2026-public"
+      ],
+      "detectedAt": [
+        "kt-skylife-2026-public"
+      ],
+      "exposedDataTypes": [
+        "kt-skylife-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "records",
+        "date": "2026-11-30",
+        "publisher": "KT스카이라이프",
+        "value": 70000,
+        "unit": "records",
+        "scope": "고객관리번호와 휴대전화번호 등의 자료",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "kt-skylife-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "records",
+    "penaltyReports": [],
+    "timeline": "kt-skylife-2026",
+    "sourceIds": [
+      "kt-skylife-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-11-27",
+    "disclosedAt": "2026-11-30",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "고객관리번호",
+      "휴대전화번호",
+      "일부 마스킹된 성명과 주소"
+    ],
+    "summary": "KT스카이라이프에서 고객관리번호와 휴대전화번호를 중심으로 고객 정보가 유출됐습니다. 일부 자료에는 마스킹된 이름과 주소가 포함됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "freet-2026",
+    "slug": "freet-2026",
+    "title": "프리티 알뜰폰 고객정보 유출",
+    "organization": "프리텔레콤",
+    "industry": "telecom",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "프리티",
+      "freeT",
+      "알뜰폰"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "freet-2026-public"
+      ],
+      "summary": [
+        "freet-2026-public"
+      ],
+      "occurredAt": [
+        "freet-2026-public"
+      ],
+      "detectedAt": [
+        "freet-2026-public"
+      ],
+      "exposedDataTypes": [
+        "freet-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-12-05",
+        "publisher": "프리텔레콤",
+        "value": 57731,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "freet-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "freet-2026",
+    "sourceIds": [
+      "freet-2026-public"
+    ],
+    "occurredAt": "2026-11-30",
+    "detectedAt": "2026-12-01",
+    "disclosedAt": "2026-12-04",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "아이디",
+      "성명",
+      "주소",
+      "연계정보",
+      "중복가입확인정보",
+      "일부 암호화된 고유식별·결제 정보"
+    ],
+    "summary": "프리텔레콤 업무시스템에 비인가 접근이 발생해 프리티 회원·요금납부·셀프개통 관련 정보가 유출됐습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "29cm-2026",
+    "slug": "29cm-2026",
+    "title": "29CM 주문내역 개인정보 유출",
+    "organization": "무신사 29CM",
+    "industry": "commerce",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "이십구센티미터",
+      "무신사"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "29cm-2026-public"
+      ],
+      "summary": [
+        "29cm-2026-public"
+      ],
+      "exposedDataTypes": [
+        "29cm-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "records",
+        "date": "2026-08-30",
+        "publisher": "무신사 29CM",
+        "value": 159000,
+        "unit": "records",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "29cm-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "records",
+    "penaltyReports": [],
+    "timeline": "29cm-2026",
+    "sourceIds": [
+      "29cm-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": null,
+    "disclosedAt": "2026-08-30",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "휴대전화번호",
+      "배송정보"
+    ],
+    "summary": "29CM 주문내역 조회 기능에 외부 비인가 접근이 발생해 고객의 주문·배송 관련 개인정보가 유출됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "woori-bank-2026",
+    "slug": "woori-bank-2026",
+    "title": "우리은행 NFT 서비스 위탁개발 자료 유출",
+    "organization": "우리은행",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "supply-chain",
+      "negligence"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "우리은행"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "woori-bank-2026-public"
+      ],
+      "summary": [
+        "woori-bank-2026-public"
+      ],
+      "detectedAt": [
+        "woori-bank-2026-public"
+      ],
+      "exposedDataTypes": [
+        "woori-bank-2026-public"
+      ],
+      "responses": [
+        "woori-bank-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "records",
+        "date": "2026-07-03",
+        "publisher": "우리은행",
+        "value": 17551,
+        "unit": "records",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "woori-bank-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "records",
+    "penaltyReports": [],
+    "timeline": "woori-bank-2026",
+    "sourceIds": [
+      "woori-bank-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-06-30",
+    "disclosedAt": "2026-07-03",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "은행은 접근을 차단하고 개인정보보호위원회에 신고했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "닉네임",
+      "연계정보"
+    ],
+    "summary": "위탁개발사 직원이 프로젝트 종료 후 보관하던 고객 연계정보와 서비스 별칭을 개발자 플랫폼에 공유해 유출됐습니다.",
+    "lessons": "외부 공유 시스템이나 이메일로 개인정보를 보내기 전에 수신 권한과 첨부 자료의 범위를 확인해야 합니다."
+  },
+  {
+    "id": "shinhan-bank-loans-2026",
+    "slug": "shinhan-bank-loans-2026",
+    "title": "신한은행 대출신청 고객 개인신용정보 유출",
+    "organization": "신한은행",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "investigating",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "신한은행"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "shinhan-bank-loans-2026-public"
+      ],
+      "summary": [
+        "shinhan-bank-loans-2026-public"
+      ],
+      "detectedAt": [
+        "shinhan-bank-loans-2026-public"
+      ],
+      "exposedDataTypes": [
+        "shinhan-bank-loans-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-01",
+        "publisher": "신한은행",
+        "value": 25000,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "provisional",
+        "approximate": true,
+        "sourceId": "shinhan-bank-loans-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "shinhan-bank-loans-2026",
+    "sourceIds": [
+      "shinhan-bank-loans-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-09-30",
+    "disclosedAt": "2026-10-01",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "전화번호",
+      "연계정보",
+      "연소득",
+      "대출 산출 한도"
+    ],
+    "summary": "신한은행이 비인가 접근으로 대출 관련 고객 정보가 유출됐다고 밝혔습니다. 금융당국은 현장조사에 착수했습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "yegaram-savings-2026",
+    "slug": "yegaram-savings-2026",
+    "title": "예가람저축은행 고객정보 서버 침해",
+    "organization": "예가람저축은행",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "예가람저축은행"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "yegaram-savings-2026-public"
+      ],
+      "summary": [
+        "yegaram-savings-2026-public"
+      ],
+      "detectedAt": [
+        "yegaram-savings-2026-public"
+      ],
+      "exposedDataTypes": [
+        "yegaram-savings-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-03",
+        "publisher": "연합뉴스",
+        "value": 40000,
+        "unit": "people",
+        "scope": "초기 보도 추산",
+        "certainty": "provisional",
+        "approximate": true,
+        "sourceId": "yegaram-savings-2026-estimate",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-10-16",
+        "publisher": "예가람저축은행",
+        "value": 43246,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "yegaram-savings-2026-final",
+        "difference": 3246.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "yegaram-savings-2026",
+    "sourceIds": [
+      "yegaram-savings-2026-public",
+      "yegaram-savings-2026-estimate",
+      "yegaram-savings-2026-final"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-09-30",
+    "disclosedAt": "2026-10-02",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "생년월일",
+      "연락처",
+      "계좌번호",
+      "거래내역",
+      "주민등록번호",
+      "주소",
+      "직장 정보"
+    ],
+    "summary": "은행은 고객 개인정보가 저장된 서버에 비인가 접근과 개인정보 유출 정황을 확인하고 공지했습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "kb-kookmin-bank-2026",
+    "slug": "kb-kookmin-bank-2026",
+    "title": "KB국민은행 모바일 업무지원시스템 개인정보 유출",
+    "organization": "KB국민은행",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "KB국민은행"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "kb-kookmin-bank-2026-public"
+      ],
+      "summary": [
+        "kb-kookmin-bank-2026-public"
+      ],
+      "occurredAt": [
+        "kb-kookmin-bank-2026-update"
+      ],
+      "exposedDataTypes": [
+        "kb-kookmin-bank-2026-update"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-02",
+        "publisher": "KB국민은행",
+        "value": 119,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "kb-kookmin-bank-2026-public",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-10-26",
+        "publisher": "KB국민은행",
+        "value": 2210,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "kb-kookmin-bank-2026-update",
+        "difference": 2091.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "kb-kookmin-bank-2026",
+    "sourceIds": [
+      "kb-kookmin-bank-2026-public",
+      "kb-kookmin-bank-2026-update"
+    ],
+    "occurredAt": "2026-09-30",
+    "detectedAt": null,
+    "disclosedAt": "2026-10-02",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "전화번호",
+      "주소",
+      "암호화된 주민등록번호"
+    ],
+    "summary": "직원용 모바일 업무지원시스템이 침해됐습니다. 감독당국과 관계기관의 분석으로 유출 범위가 추가 확인됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "danal-aurora-2026",
+    "slug": "danal-aurora-2026",
+    "title": "다날엔터테인먼트 오로라 회원정보 유출",
+    "organization": "다날엔터테인먼트",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "Danal",
+      "AURORA",
+      "음원"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "danal-aurora-2026-public"
+      ],
+      "summary": [
+        "danal-aurora-2026-public"
+      ],
+      "occurredAt": [
+        "danal-aurora-2026-public"
+      ],
+      "detectedAt": [
+        "danal-aurora-2026-public"
+      ],
+      "exposedDataTypes": [
+        "danal-aurora-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-12-05",
+        "publisher": "다날엔터테인먼트",
+        "value": 2625,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "danal-aurora-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "danal-aurora-2026",
+    "sourceIds": [
+      "danal-aurora-2026-public"
+    ],
+    "occurredAt": "2026-11-29",
+    "detectedAt": "2026-11-30",
+    "disclosedAt": "2026-12-03",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "주민등록번호",
+      "이메일",
+      "주소",
+      "전화번호",
+      "계좌번호",
+      "일부 사업자 정보"
+    ],
+    "summary": "다날엔터테인먼트 음원 유통 플랫폼 오로라에서 외부 비인가 접근으로 회원정보가 유출됐습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "mirae-asset-securities-2026",
+    "slug": "mirae-asset-securities-2026",
+    "title": "미래에셋증권 고객·임직원 정보 유출",
+    "organization": "미래에셋증권",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "미래에셋증권"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "mirae-asset-securities-2026-public"
+      ],
+      "summary": [
+        "mirae-asset-securities-2026-public"
+      ],
+      "occurredAt": [
+        "mirae-asset-securities-2026-public"
+      ],
+      "exposedDataTypes": [
+        "mirae-asset-securities-2026-public"
+      ],
+      "affectedSystems": [
+        "mirae-asset-securities-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-07",
+        "publisher": "미래에셋증권",
+        "value": 35255,
+        "unit": "people",
+        "scope": "퇴직자 및 외주직원을 포함한 임직원",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "mirae-asset-securities-2026-public",
+        "difference": null
+      },
+      {
+        "key": "customers",
+        "date": "2026-11-07",
+        "publisher": "미래에셋증권",
+        "value": 3800,
+        "unit": "people",
+        "scope": "계좌번호가 유출된 고객",
+        "certainty": "confirmed",
+        "approximate": true,
+        "sourceId": "mirae-asset-securities-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "mirae-asset-securities-2026",
+    "sourceIds": [
+      "mirae-asset-securities-2026-public"
+    ],
+    "occurredAt": "2026-11-04",
+    "detectedAt": null,
+    "disclosedAt": "2026-11-07",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "모바일웹 휴대폰 인증 로그인 서비스와 그룹웨어",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "고객 계좌번호",
+      "임직원 식별정보"
+    ],
+    "summary": "미래에셋증권이 모바일웹 로그인 서비스와 그룹웨어에서 하루 간격으로 발생한 침해 및 고객·임직원 정보 유출을 함께 공개했습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "mirae-asset-life-2026",
+    "slug": "mirae-asset-life-2026",
+    "title": "미래에셋생명 고객 개인신용정보 유출",
+    "organization": "미래에셋생명",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "미래에셋생명"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "mirae-asset-life-2026-public"
+      ],
+      "summary": [
+        "mirae-asset-life-2026-public"
+      ],
+      "occurredAt": [
+        "mirae-asset-life-2026-public"
+      ],
+      "exposedDataTypes": [
+        "mirae-asset-life-2026-scope"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-27",
+        "publisher": "한국일보",
+        "value": 6800,
+        "unit": "people",
+        "scope": "후속 보도가 인용한 초기 추산",
+        "certainty": "provisional",
+        "approximate": true,
+        "sourceId": "mirae-asset-life-2026-early",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-11-18",
+        "publisher": "금융위원회",
+        "value": 10418,
+        "unit": "people",
+        "scope": "11월 5일 기준 국회 제출 자료",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "mirae-asset-life-2026-scope",
+        "difference": 3618.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "mirae-asset-life-2026",
+    "sourceIds": [
+      "mirae-asset-life-2026-public",
+      "mirae-asset-life-2026-scope",
+      "mirae-asset-life-2026-early"
+    ],
+    "occurredAt": "2026-10-24",
+    "detectedAt": null,
+    "disclosedAt": "2026-10-26",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "주민등록번호",
+      "생년월일",
+      "전화번호",
+      "이메일",
+      "주소",
+      "연계정보",
+      "마스킹된 계좌번호"
+    ],
+    "summary": "미래에셋생명에서 외부 침해로 고객의 식별정보와 거래 관련 자료가 유출됐습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "daishin-securities-2026",
+    "slug": "daishin-securities-2026",
+    "title": "대신증권 비대면 계좌 개설 연계 서버 개인정보 유출",
+    "organization": "대신증권",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "대신증권"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "daishin-securities-2026-public"
+      ],
+      "summary": [
+        "daishin-securities-2026-public"
+      ],
+      "detectedAt": [
+        "daishin-securities-2026-public"
+      ],
+      "exposedDataTypes": [
+        "daishin-securities-2026-public"
+      ],
+      "responses": [
+        "daishin-securities-2026-response"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-28",
+        "publisher": "대신증권",
+        "value": 38490,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "daishin-securities-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "daishin-securities-2026",
+    "sourceIds": [
+      "daishin-securities-2026-public",
+      "daishin-securities-2026-response"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-10-17",
+    "disclosedAt": "2026-10-28",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "대신증권이 정보 유출 고객에게 보상보험 가입 등 지원 방안을 발표했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "이메일",
+      "주소",
+      "통신 아이디",
+      "은행명",
+      "계좌번호",
+      "휴대전화번호"
+    ],
+    "summary": "비대면 증권계좌 개설 연계 서버에서 비정상 접근이 발생했습니다. 대신증권과 금융보안원은 정밀 점검에서 고객 정보 유출을 확인했습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "hana-bank-2026",
+    "slug": "hana-bank-2026",
+    "title": "하나은행 영업지원시스템 개인정보 유출",
+    "organization": "하나은행",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "하나은행"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "hana-bank-2026-public"
+      ],
+      "summary": [
+        "hana-bank-2026-public"
+      ],
+      "occurredAt": [
+        "hana-bank-2026-public"
+      ],
+      "detectedAt": [
+        "hana-bank-2026-public"
+      ],
+      "exposedDataTypes": [
+        "hana-bank-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-02",
+        "publisher": "하나은행",
+        "value": 89,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "hana-bank-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "hana-bank-2026",
+    "sourceIds": [
+      "hana-bank-2026-public",
+      "hana-bank-2026-media"
+    ],
+    "occurredAt": "2026-09-30",
+    "detectedAt": "2026-10-02",
+    "disclosedAt": "2026-10-02",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "주민등록번호",
+      "성명",
+      "주소",
+      "이메일",
+      "전화번호",
+      "직장명"
+    ],
+    "summary": "하나은행은 영업지원시스템에 외부 침입이 발생한 뒤 고객 정보 유출 정황을 확인하고 대상 고객에게 개별 안내했습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "suhyup-bank-2026",
+    "slug": "suhyup-bank-2026",
+    "title": "Sh수협은행 고객 대출·신용정보 유출",
+    "organization": "Sh수협은행",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "investigating",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "Sh수협은행"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "suhyup-bank-2026-public"
+      ],
+      "summary": [
+        "suhyup-bank-2026-public"
+      ],
+      "detectedAt": [
+        "suhyup-bank-2026-public"
+      ],
+      "exposedDataTypes": [
+        "suhyup-bank-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-27",
+        "publisher": "Sh수협은행",
+        "value": 54,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "suhyup-bank-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "suhyup-bank-2026",
+    "sourceIds": [
+      "suhyup-bank-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-11-26",
+    "disclosedAt": "2026-11-27",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "대출 정보",
+      "신용정보",
+      "주소"
+    ],
+    "summary": "수협은행은 외부 침해로 고객의 대출·신용정보 등이 유출됐다고 금융감독원에 보고했습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "ok-savings-2026",
+    "slug": "ok-savings-2026",
+    "title": "OK저축은행 대출·수신 서비스 고객정보 유출",
+    "organization": "OK저축은행",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "OK저축은행"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "ok-savings-2026-public"
+      ],
+      "summary": [
+        "ok-savings-2026-public"
+      ],
+      "detectedAt": [
+        "ok-savings-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-15",
+        "publisher": "OK저축은행",
+        "value": 250,
+        "unit": "people",
+        "scope": "초기 대출신청 페이지 관련 집계",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "ok-savings-2026-public",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-10-16",
+        "publisher": "OK저축은행",
+        "value": 518,
+        "unit": "people",
+        "scope": "대출신청 페이지 250명과 모바일 수신 서비스 268명 합계",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "ok-savings-2026-public",
+        "difference": 268.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "ok-savings-2026",
+    "sourceIds": [
+      "ok-savings-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-10-12",
+    "disclosedAt": "2026-10-15",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [],
+    "summary": "OK저축은행이 대출신청 페이지와 모바일 수신 서비스에서 각각 비정상 접근을 확인했습니다. 회사는 두 피해를 합산해 518명으로 공개했습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "hyundai-capital-2026",
+    "slug": "hyundai-capital-2026",
+    "title": "현대캐피탈 주택대출 모집인 개인정보 유출",
+    "organization": "현대캐피탈",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "현대캐피탈"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "hyundai-capital-2026-public"
+      ],
+      "summary": [
+        "hyundai-capital-2026-public"
+      ],
+      "occurredAt": [
+        "hyundai-capital-2026-public"
+      ],
+      "exposedDataTypes": [
+        "hyundai-capital-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-03",
+        "publisher": "현대캐피탈",
+        "value": 146,
+        "unit": "people",
+        "scope": "주택대출 모집인",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "hyundai-capital-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "hyundai-capital-2026",
+    "sourceIds": [
+      "hyundai-capital-2026-public"
+    ],
+    "occurredAt": "2026-09-27",
+    "detectedAt": null,
+    "disclosedAt": "2026-10-03",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "휴대전화번호",
+      "이메일",
+      "주민등록번호"
+    ],
+    "summary": "현대캐피탈 주택대출 모집인 조회 페이지가 공격받아 모집인 정보가 유출됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "kb-capital-2026",
+    "slug": "kb-capital-2026",
+    "title": "KB캐피탈 자동차임대자산관리시스템 개인정보 유출",
+    "organization": "KB캐피탈",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "KB캐피탈"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "kb-capital-2026-public"
+      ],
+      "summary": [
+        "kb-capital-2026-public"
+      ],
+      "detectedAt": [
+        "kb-capital-2026-public"
+      ],
+      "exposedDataTypes": [
+        "kb-capital-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-13",
+        "publisher": "KB캐피탈",
+        "value": 1811,
+        "unit": "people",
+        "scope": "고객 20명과 협력업체 직원·임직원 1,791명",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "kb-capital-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "kb-capital-2026",
+    "sourceIds": [
+      "kb-capital-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-11-10",
+    "disclosedAt": "2026-11-13",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "생년월일",
+      "연락처",
+      "주소",
+      "차량번호",
+      "회사명",
+      "직위"
+    ],
+    "summary": "KB캐피탈의 자동차임대자산관리시스템에서 비정상 조회가 탐지됐고, 고객과 협력업체·임직원 정보가 유출됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "kdb-capital-2026",
+    "slug": "kdb-capital-2026",
+    "title": "산은캐피탈 고객 개인정보 유출",
+    "organization": "산은캐피탈",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "access"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "산은캐피탈"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "kdb-capital-2026-public"
+      ],
+      "summary": [
+        "kdb-capital-2026-public"
+      ],
+      "occurredAt": [
+        "kdb-capital-2026-public"
+      ],
+      "detectedAt": [
+        "kdb-capital-2026-public"
+      ],
+      "exposedDataTypes": [
+        "kdb-capital-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "records",
+        "date": "2026-10-15",
+        "publisher": "산은캐피탈",
+        "value": 848,
+        "unit": "records",
+        "scope": "개인 221건·개인사업자 343건·법인대표 284건",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "kdb-capital-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "records",
+    "penaltyReports": [],
+    "timeline": "kdb-capital-2026",
+    "sourceIds": [
+      "kdb-capital-2026-public"
+    ],
+    "occurredAt": "2026-10-08",
+    "detectedAt": "2026-10-12",
+    "disclosedAt": "2026-10-14",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "주민등록번호",
+      "생년월일"
+    ],
+    "summary": "산은캐피탈에서 개발용 페이지를 통한 비인가 접근으로 개인·개인사업자·법인대표 등의 고객정보가 유출됐습니다.",
+    "lessons": "민감정보를 조회하거나 표시할 때 요청자가 해당 자료에 접근할 권한이 있는지 검증해야 합니다."
+  },
+  {
+    "id": "gopax-2026",
+    "slug": "gopax-2026",
+    "title": "고팍스 9월 침해 관련 개인정보 유출",
+    "organization": "스트리미(고팍스)",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "스트리미(고팍스)"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "gopax-2026-first"
+      ],
+      "summary": [
+        "gopax-2026-public"
+      ],
+      "exposedDataTypes": [
+        "gopax-2026-first"
+      ],
+      "occurredAt": [
+        "gopax-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-16",
+        "publisher": "스트리미(고팍스)",
+        "value": 9,
+        "unit": "people",
+        "scope": "운영사 초기 공지",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "gopax-2026-first",
+        "difference": null
+      },
+      {
+        "key": "people",
+        "date": "2026-11-18",
+        "publisher": "금융감독원",
+        "value": 2009,
+        "unit": "people",
+        "scope": "11월 5일 기준 국회 제출 자료",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "gopax-2026-public",
+        "difference": 2000.0
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "gopax-2026",
+    "sourceIds": [
+      "gopax-2026-public",
+      "gopax-2026-first"
+    ],
+    "occurredAt": "2026-09-08",
+    "detectedAt": null,
+    "disclosedAt": "2026-10-16",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "닉네임",
+      "로그인 이력"
+    ],
+    "summary": "고팍스 운영사가 9월 침해에서 고객과 전·현직 임직원 정보가 유출됐다고 공지했습니다. 금융당국 자료에서 유출 규모가 당초 공지보다 늘어난 것으로 확인됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "bithumb-groupware-2026",
+    "slug": "bithumb-groupware-2026",
+    "title": "빗썸 그룹웨어 개인정보 유출",
+    "organization": "빗썸",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "빗썸"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "bithumb-groupware-2026-notice"
+      ],
+      "summary": [
+        "bithumb-groupware-2026-public"
+      ],
+      "occurredAt": [
+        "bithumb-groupware-2026-public"
+      ],
+      "detectedAt": [
+        "bithumb-groupware-2026-public"
+      ],
+      "exposedDataTypes": [
+        "bithumb-groupware-2026-public"
+      ],
+      "responses": [
+        "bithumb-groupware-2026-public",
+        "bithumb-groupware-2026-notice"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-18",
+        "publisher": "금융위원회",
+        "value": 7159,
+        "unit": "people",
+        "scope": "공개된 중간 집계이며 이후 추가 인원은 비공개",
+        "certainty": "provisional",
+        "approximate": false,
+        "sourceId": "mirae-asset-life-2026-scope",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "bithumb-groupware-2026",
+    "sourceIds": [
+      "bithumb-groupware-2026-public",
+      "mirae-asset-life-2026-scope",
+      "bithumb-groupware-2026-notice"
+    ],
+    "occurredAt": "2026-10-12",
+    "detectedAt": "2026-10-27",
+    "disclosedAt": "2026-10-29",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "추가 유출 대상에게 이메일과 문자메시지로 개별 안내한다고 밝혔습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "휴대전화번호",
+      "주민등록번호",
+      "여권번호",
+      "계좌번호",
+      "신분증 사본",
+      "거래내역",
+      "가상자산 지갑 주소"
+    ],
+    "summary": "빗썸 그룹웨어에서 고객과 임직원 정보가 유출됐습니다. 후속 점검에서 고객과 협력업체 직원의 피해가 추가 확인됐으며 추가 인원은 공개되지 않았습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "bgf-cu-parcel-2026",
+    "slug": "bgf-cu-parcel-2026",
+    "title": "CU 편의점택배 고객 개인정보 유출",
+    "organization": "BGF네트웍스",
+    "industry": "transport",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "investigating",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "CU",
+      "POST",
+      "포스트",
+      "편의점택배"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "bgf-cu-parcel-2026-public"
+      ],
+      "summary": [
+        "bgf-cu-parcel-2026-public"
+      ],
+      "detectedAt": [
+        "bgf-cu-parcel-2026-public"
+      ],
+      "exposedDataTypes": [
+        "bgf-cu-parcel-2026-public"
+      ]
+    },
+    "impactReports": [],
+    "primaryImpact": null,
+    "penaltyReports": [],
+    "timeline": "bgf-cu-parcel-2026",
+    "sourceIds": [
+      "bgf-cu-parcel-2026-public",
+      "bgf-cu-parcel-2026-regulator"
+    ],
+    "occurredAt": null,
+    "detectedAt": "2026-06-04",
+    "disclosedAt": "2026-06-05",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "회원 아이디",
+      "성명",
+      "주소",
+      "연락처"
+    ],
+    "summary": "CU 편의점택배 운영사 BGF네트웍스는 외부 침해로 고객 정보가 유출된 사실을 공지했습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "kurly-2026",
+    "slug": "kurly-2026",
+    "title": "컬리 큐레이터 프로그램 개인정보 유출",
+    "organization": "컬리",
+    "industry": "commerce",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "credit",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "마켓컬리",
+      "큐레이터",
+      "제휴",
+      "마케팅"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "kurly-2026-public"
+      ],
+      "summary": [
+        "kurly-2026-public"
+      ],
+      "occurredAt": [
+        "kurly-2026-public"
+      ],
+      "exposedDataTypes": [
+        "kurly-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-20",
+        "publisher": "컬리",
+        "value": 10701,
+        "unit": "people",
+        "scope": "큐레이터 10,699명 및 일반 고객 2명",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "kurly-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "kurly-2026",
+    "sourceIds": [
+      "kurly-2026-public"
+    ],
+    "occurredAt": "2026-11-17",
+    "detectedAt": null,
+    "disclosedAt": "2026-11-20",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "주민등록번호",
+      "계좌번호",
+      "회원번호"
+    ],
+    "summary": "컬리의 제휴 마케팅 프로그램에서 큐레이터와 일부 일반 고객의 개인정보가 유출됐습니다.",
+    "lessons": "고객 식별정보와 신용정보의 접근 권한을 최소화하고, 비정상 조회를 조사할 수 있도록 이력을 남겨야 합니다."
+  },
+  {
+    "id": "myrealtrip-october-2026",
+    "slug": "myrealtrip-october-2026",
+    "title": "마이리얼트립 10월 여행자 개인정보 유출",
+    "organization": "마이리얼트립",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "마이리얼트립"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "myrealtrip-october-2026-public"
+      ],
+      "summary": [
+        "myrealtrip-october-2026-public"
+      ],
+      "occurredAt": [
+        "myrealtrip-october-2026-public"
+      ],
+      "exposedDataTypes": [
+        "myrealtrip-october-2026-public"
+      ]
+    },
+    "impactReports": [],
+    "primaryImpact": null,
+    "penaltyReports": [],
+    "timeline": "myrealtrip-october-2026",
+    "sourceIds": [
+      "myrealtrip-october-2026-public",
+      "myrealtrip-october-2026-media"
+    ],
+    "occurredAt": "2026-10-25",
+    "detectedAt": null,
+    "disclosedAt": "2026-10-28",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "이메일",
+      "휴대전화번호",
+      "생년월일",
+      "성별",
+      "암호화된 비밀번호",
+      "여권번호와 만료일"
+    ],
+    "summary": "10월 25일께 비인가 접근으로 여행자 정보가 유출됐습니다. 회사는 여권 정보와 암호화된 비밀번호가 포함됐다고 안내했습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "myrealtrip-november-2026",
+    "slug": "myrealtrip-november-2026",
+    "title": "마이리얼트립 11월 예약자·동행자 정보 유출",
+    "organization": "마이리얼트립",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "마이리얼트립"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "myrealtrip-november-2026-notice"
+      ],
+      "summary": [
+        "myrealtrip-november-2026-public"
+      ],
+      "occurredAt": [
+        "myrealtrip-november-2026-public"
+      ],
+      "exposedDataTypes": [
+        "myrealtrip-november-2026-public"
+      ]
+    },
+    "impactReports": [],
+    "primaryImpact": null,
+    "penaltyReports": [],
+    "timeline": "myrealtrip-november-2026",
+    "sourceIds": [
+      "myrealtrip-november-2026-public",
+      "myrealtrip-november-2026-notice"
+    ],
+    "occurredAt": "2026-11-09",
+    "detectedAt": null,
+    "disclosedAt": "2026-11-12",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "예약자 성명",
+      "이메일",
+      "휴대전화번호",
+      "여권 정보",
+      "동행자 정보"
+    ],
+    "summary": "11월 9일 별도 침해로 예약자와 동행자의 정보가 유출됐습니다. 회사는 관계기관 조사 중이어서 피해 인원은 공개하지 않았습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "jin-air-2026",
+    "slug": "jin-air-2026",
+    "title": "진에어 회원 개인정보 유출",
+    "organization": "진에어",
+    "industry": "transport",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "진에어"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "jin-air-2026-public"
+      ],
+      "summary": [
+        "jin-air-2026-public"
+      ],
+      "exposedDataTypes": [
+        "jin-air-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-29",
+        "publisher": "진에어",
+        "value": 1454,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "jin-air-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "jin-air-2026",
+    "sourceIds": [
+      "jin-air-2026-public"
+    ],
+    "occurredAt": null,
+    "detectedAt": null,
+    "disclosedAt": "2026-10-29",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "생년월일",
+      "휴대전화번호"
+    ],
+    "summary": "진에어는 외부 공격으로 회원 개인정보가 유출됐다고 밝혔습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "remember-2026",
+    "slug": "remember-2026",
+    "title": "리멤버 명함첩 시스템 장애에 따른 명함정보 노출",
+    "organization": "리멤버앤컴퍼니",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "access"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "리멤버앤컴퍼니"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "remember-2026-public"
+      ],
+      "summary": [
+        "remember-2026-public"
+      ],
+      "occurredAt": [
+        "remember-2026-public"
+      ],
+      "exposedDataTypes": [
+        "remember-2026-public"
+      ],
+      "responses": [
+        "remember-2026-public"
+      ]
+    },
+    "impactReports": [],
+    "primaryImpact": null,
+    "penaltyReports": [],
+    "timeline": "remember-2026",
+    "sourceIds": [
+      "remember-2026-public"
+    ],
+    "occurredAt": "2026-10-12",
+    "detectedAt": null,
+    "disclosedAt": "2026-10-20",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "회사 측은 잘못 표시된 명함을 삭제하고 오류가 발생한 기능을 중단한 뒤 수정했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "회사명",
+      "부서",
+      "직급",
+      "주소",
+      "전화번호",
+      "이메일"
+    ],
+    "summary": "명함 자동입력 기능의 장애를 처리하던 중 일부 이용자의 명함이 다른 회원의 명함첩에 표시됐습니다.",
+    "lessons": "민감정보를 조회하거나 표시할 때 요청자가 해당 자료에 접근할 권한이 있는지 검증해야 합니다."
+  },
+  {
+    "id": "kakaowork-2026",
+    "slug": "kakaowork-2026",
+    "title": "카카오워크 업무 메신저 개인정보 유출",
+    "organization": "디케이테크인",
+    "industry": "platform",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "카카오워크",
+      "KakaoWork",
+      "협업",
+      "메신저"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "kakaowork-2026-public"
+      ],
+      "summary": [
+        "kakaowork-2026-public"
+      ],
+      "occurredAt": [
+        "kakaowork-2026-public"
+      ],
+      "exposedDataTypes": [
+        "kakaowork-2026-public"
+      ],
+      "responses": [
+        "kakaowork-2026-public"
+      ]
+    },
+    "impactReports": [],
+    "primaryImpact": null,
+    "penaltyReports": [],
+    "timeline": "kakaowork-2026",
+    "sourceIds": [
+      "kakaowork-2026-public"
+    ],
+    "occurredAt": "2026-11-09",
+    "detectedAt": null,
+    "disclosedAt": "2026-11-12",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": "운영사는 외부 접근 경로를 차단하고 시스템 전반을 점검했습니다.",
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "연락처",
+      "이메일"
+    ],
+    "summary": "카카오워크 운영사 디케이테크인이 외부의 비인가 접근으로 일부 이용자 정보가 유출됐다고 밝혔습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "komsco-chak-2026",
+    "slug": "komsco-chak-2026",
+    "title": "한국조폐공사 지역사랑상품권 플랫폼 착 개인정보 유출",
+    "organization": "한국조폐공사",
+    "industry": "public",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "access"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "착",
+      "chak",
+      "지역화폐",
+      "지역사랑상품권"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "komsco-chak-2026-public"
+      ],
+      "summary": [
+        "komsco-chak-2026-public"
+      ],
+      "occurredAt": [
+        "komsco-chak-2026-public"
+      ],
+      "detectedAt": [
+        "komsco-chak-2026-public"
+      ],
+      "exposedDataTypes": [
+        "komsco-chak-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-16",
+        "publisher": "한국조폐공사",
+        "value": 3083,
+        "unit": "people",
+        "scope": "공개된 유출 규모",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "komsco-chak-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "komsco-chak-2026",
+    "sourceIds": [
+      "komsco-chak-2026-public"
+    ],
+    "occurredAt": "2026-11-13",
+    "detectedAt": "2026-11-13",
+    "disclosedAt": "2026-11-14",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": null,
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "생년월일",
+      "휴대전화번호",
+      "계좌번호",
+      "연계정보",
+      "이메일",
+      "암호화된 카드번호"
+    ],
+    "summary": "지역사랑상품권 플랫폼 착의 연계 시스템에서 비인가 개인정보 조회가 발생했습니다.",
+    "lessons": "민감정보를 조회하거나 표시할 때 요청자가 해당 자료에 접근할 권한이 있는지 검증해야 합니다."
+  },
+  {
+    "id": "public-prosecution-welfare-2026",
+    "slug": "public-prosecution-welfare-2026",
+    "title": "공소청 직원 복지사이트 개인정보 유출",
+    "organization": "공소청",
+    "industry": "government",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "검사",
+      "복지징검다리"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "public-prosecution-welfare-2026-public"
+      ],
+      "summary": [
+        "public-prosecution-welfare-2026-public"
+      ],
+      "occurredAt": [
+        "public-prosecution-welfare-2026-public"
+      ],
+      "exposedDataTypes": [
+        "public-prosecution-welfare-2026-public"
+      ],
+      "affectedSystems": [
+        "public-prosecution-welfare-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-12-06",
+        "publisher": "공소청",
+        "value": 13927,
+        "unit": "people",
+        "scope": "전·현직 공소청 직원",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "public-prosecution-welfare-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "public-prosecution-welfare-2026",
+    "sourceIds": [
+      "public-prosecution-welfare-2026-public"
+    ],
+    "occurredAt": "2026-12-04",
+    "detectedAt": null,
+    "disclosedAt": "2026-12-06",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "복지징검다리",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [
+      "성명",
+      "소속",
+      "직급",
+      "현직·퇴직 여부"
+    ],
+    "summary": "공소청 직원 전용 복지사이트에 외부 비인가 접근이 발생해 전·현직 검사와 직원의 정보가 유출됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "krx-kind-2026",
+    "slug": "krx-kind-2026",
+    "title": "한국거래소 상장공시시스템 개인정보 유출",
+    "organization": "한국거래소",
+    "industry": "finance",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion",
+      "malware"
+    ],
+    "status": "investigating",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "악성코드 삽입으로 공시 시스템 이용자 정보가 유출됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "KRX",
+      "KIND",
+      "공시"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "samsung-securities-2026-expanded"
+      ],
+      "occurredAt": [
+        "samsung-securities-2026-expanded"
+      ],
+      "affectedSystems": [
+        "samsung-securities-2026-expanded"
+      ],
+      "summary": [
+        "samsung-securities-2026-expanded"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-11-30",
+        "publisher": "한국거래소",
+        "value": 138,
+        "unit": "people",
+        "scope": "한국거래소가 공개한 유출 인원",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "samsung-securities-2026-expanded",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "krx-kind-2026",
+    "sourceIds": [
+      "samsung-securities-2026-expanded"
+    ],
+    "occurredAt": "2026-11-27",
+    "detectedAt": null,
+    "disclosedAt": "2026-11-30",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "상장공시시스템(KIND)",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [],
+    "summary": "한국거래소는 상장공시시스템에 악성코드가 삽입돼 개인정보가 유출됐다고 밝혔습니다. 금융당국과 금융보안원이 현장을 점검했습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
+  },
+  {
+    "id": "socar-members-2026",
+    "slug": "socar-members-2026",
+    "title": "쏘카 회원 조회 서비스 개인정보 유출",
+    "organization": "쏘카",
+    "industry": "transport",
+    "country": "대한민국",
+    "incidentTypes": [
+      "privacy",
+      "intrusion"
+    ],
+    "status": "unknown",
+    "verificationStatus": "organization",
+    "severity": {
+      "level": "중간",
+      "reason": "개인정보 유출 또는 비인가 접근이 확인됐습니다."
+    },
+    "recordType": "incident",
+    "tags": [
+      "SOCAR",
+      "카셰어링"
+    ],
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "fieldSources": {
+      "disclosedAt": [
+        "socar-members-2026-public"
+      ],
+      "summary": [
+        "socar-members-2026-public"
+      ],
+      "occurredAt": [
+        "socar-members-2026-public"
+      ],
+      "affectedSystems": [
+        "socar-members-2026-public"
+      ]
+    },
+    "impactReports": [
+      {
+        "key": "people",
+        "date": "2026-10-10",
+        "publisher": "쏘카",
+        "value": 248,
+        "unit": "people",
+        "scope": "2012년 4월~2013년 4월 가입 고객 중 유출 대상",
+        "certainty": "confirmed",
+        "approximate": false,
+        "sourceId": "socar-members-2026-public",
+        "difference": null
+      }
+    ],
+    "primaryImpact": "people",
+    "penaltyReports": [],
+    "timeline": "socar-members-2026",
+    "sourceIds": [
+      "socar-members-2026-public",
+      "socar-members-2026-media"
+    ],
+    "occurredAt": "2026-10-07",
+    "detectedAt": null,
+    "disclosedAt": "2026-10-10",
+    "resolvedAt": null,
+    "attackVector": null,
+    "attackMethod": null,
+    "rootCause": null,
+    "affectedSystems": "내부 회원 조회 기능",
+    "vulnerabilities": null,
+    "threatActor": null,
+    "technicalAnalysis": null,
+    "financialDamage": null,
+    "serviceDisruption": null,
+    "secondaryImpact": null,
+    "responses": null,
+    "remediation": null,
+    "penalties": null,
+    "vectorCategory": null,
+    "causeCategory": null,
+    "affectedPeople": null,
+    "affectedRecords": null,
+    "leakedDataSize": null,
+    "exposedDataTypes": [],
+    "summary": "쏘카의 회원 조회 기능에 비인가 접근이 발생해 일부 회원 정보가 유출됐습니다.",
+    "lessons": "침해 대응 중 유출 대상과 정보 항목을 개별 통지하고, 후속 조사에서 범위가 달라지면 이전 발표와 함께 갱신해야 합니다."
   }
 ]

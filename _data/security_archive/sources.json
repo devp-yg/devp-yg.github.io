@@ -2790,5 +2790,2193 @@
     "license": "원문 페이지의 이용·재배포 조건 참조",
     "linkStatus": "available",
     "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "soop-2026-public",
+    "incidentIds": [
+      "soop-2026"
+    ],
+    "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-09",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261209109051017",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261209109051017",
+    "sourceType": "news",
+    "summary": "SOOP 공지에 따른 피해 규모와 조치를 전했습니다.",
+    "keyFindings": [
+      "이용자 668명",
+      "쇼핑 주문 정보와 연동용 토큰 유출",
+      "토큰 무효화"
+    ],
+    "evidence": [
+      "이용자 668명",
+      "쇼핑 주문 정보와 연동용 토큰 유출",
+      "토큰 무효화"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "samsung-securities-2026-public",
+    "incidentIds": [
+      "samsung-securities-2026"
+    ],
+    "title": "삼성증권 '고객의 소리' 해킹 피해…8천여명 개인정보 유출(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-23",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261123060751008",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261123060751008",
+    "sourceType": "news",
+    "summary": "홈페이지 고객 상담 시스템 침해와 첫 피해 규모를 보도했습니다.",
+    "keyFindings": [
+      "초기 피해 약 8천 명",
+      "고객의 소리 시스템 침해"
+    ],
+    "evidence": [
+      "초기 피해 약 8천 명",
+      "고객의 소리 시스템 침해"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "samsung-securities-2026-expanded",
+    "incidentIds": [
+      "samsung-securities-2026",
+      "krx-kind-2026"
+    ],
+    "title": "한국거래소도 해킹당했다…138명 개인정보 유출(종합2보)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-30",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261130045653008",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261130045653008",
+    "sourceType": "news",
+    "summary": "금융권 침해 사례를 정리하며 삼성증권의 중간 집계도 전했습니다.",
+    "keyFindings": [
+      "삼성증권 중간 집계 12,168명",
+      "한국거래소 별도 사건"
+    ],
+    "evidence": [
+      "삼성증권 중간 집계 12,168명",
+      "한국거래소 별도 사건"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "samsung-securities-2026-update",
+    "incidentIds": [
+      "samsung-securities-2026"
+    ],
+    "title": "삼성증권, 정보유출 고객에 인당 3만원·보상보험 지원",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-04",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261204121900008",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261204121900008",
+    "sourceType": "news",
+    "summary": "정밀 재점검 결과와 피해 고객 지원 방침을 전했습니다.",
+    "keyFindings": [
+      "재분류 후 13,895명",
+      "보상보험 및 3만 원 지원"
+    ],
+    "evidence": [
+      "재분류 후 13,895명",
+      "보상보험 및 3만 원 지원"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "nh-investment-2026-public",
+    "incidentIds": [
+      "nh-investment-2026"
+    ],
+    "title": "NH투자증권 해킹에 고객·임직원 등 5천102명 정보 유출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-01",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261201098800008",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261201098800008",
+    "sourceType": "news",
+    "summary": "NH투자증권이 공개한 초기 집계와 대응을 보도했습니다.",
+    "keyFindings": [
+      "임직원·협력사 직원 5,042명과 고객 60명",
+      "관계기관 신고"
+    ],
+    "evidence": [
+      "임직원·협력사 직원 5,042명과 고객 60명",
+      "관계기관 신고"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "nh-investment-2026-update",
+    "incidentIds": [
+      "nh-investment-2026"
+    ],
+    "title": "NH투자증권서 7961명 고객정보 유출",
+    "publisher": "머니투데이",
+    "author": null,
+    "publishedAt": "2026-12-04",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.mt.co.kr/stock/2026/12/04/2026120417125760801",
+    "canonicalUrl": "https://www.mt.co.kr/stock/2026/12/04/2026120417125760801",
+    "sourceType": "news",
+    "summary": "회사 후속 점검에서 새로 확인한 피해 범위와 유출 항목을 보도했습니다.",
+    "keyFindings": [
+      "추가 고객 2,859명",
+      "기존 집계 포함 총 7,961명",
+      "추가 유출에 성명과 계좌번호 포함"
+    ],
+    "evidence": [
+      "추가 고객 2,859명",
+      "기존 집계 포함 총 7,961명",
+      "추가 유출에 성명과 계좌번호 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "lf-mall-2026-public",
+    "incidentIds": [
+      "lf-mall-2026"
+    ],
+    "title": "LF몰, 개인정보 유출 사고…회원 15만여명 정보 털렸다",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-12-07",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20261207_0003898639",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261207_0003898639",
+    "sourceType": "news",
+    "summary": "LF가 공지한 사고 규모와 유출 항목을 보도했습니다.",
+    "keyFindings": [
+      "회원 153,376명",
+      "암호화된 비밀번호 등 7개 항목"
+    ],
+    "evidence": [
+      "회원 153,376명",
+      "암호화된 비밀번호 등 7개 항목"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "epost-2026-public",
+    "incidentIds": [
+      "epost-2026"
+    ],
+    "title": "인터넷우체국 해킹에 73만여명 이름·주소·전화번호 털려(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-30",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261130168401017",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261130168401017",
+    "sourceType": "news",
+    "summary": "우정사업본부가 집계 범위를 확대해 공개한 결과를 보도했습니다.",
+    "keyFindings": [
+      "11월 17일부터 24일까지 집계",
+      "초기 하루치 약 11만 3천 명",
+      "확대 집계 약 73만 명"
+    ],
+    "evidence": [
+      "11월 17일부터 24일까지 집계",
+      "초기 하루치 약 11만 3천 명",
+      "확대 집계 약 73만 명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "lezhin-2026-public",
+    "incidentIds": [
+      "lezhin-2026"
+    ],
+    "title": "레진엔터테인먼트, 324만 건 고객정보 유출…개보위 자진 신고",
+    "publisher": "한국경제",
+    "author": null,
+    "publishedAt": "2026-12-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.hankyung.com/article/202612036488i",
+    "canonicalUrl": "https://www.hankyung.com/article/202612036488i",
+    "sourceType": "news",
+    "summary": "레진엔터테인먼트가 확인한 과거 고객 정보 유출을 보도했습니다.",
+    "keyFindings": [
+      "생년월일과 이메일이 포함된 자료 약 324만 건",
+      "2024년 6월 이전 가입자 데이터",
+      "개인정보위 자진 신고"
+    ],
+    "evidence": [
+      "생년월일과 이메일이 포함된 자료 약 324만 건",
+      "2024년 6월 이전 가입자 데이터",
+      "개인정보위 자진 신고"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "hollys-2026-public",
+    "incidentIds": [
+      "hollys-2026"
+    ],
+    "title": "할리스, 개인정보 276만건 유출…\"가상화폐 채굴 목적 접근\"(종합3보)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-10-19",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261019012453030",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261019012453030",
+    "sourceType": "news",
+    "summary": "할리스가 공개한 클라우드 침해와 임시 데이터 파일의 범위를 전했습니다.",
+    "keyFindings": [
+      "중복을 포함한 약 276만 건",
+      "멤버십 개편용 임시 자료",
+      "10월 16일 회사 공지"
+    ],
+    "evidence": [
+      "중복을 포함한 약 276만 건",
+      "멤버십 개편용 임시 자료",
+      "10월 16일 회사 공지"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "olive-young-2026-public",
+    "incidentIds": [
+      "olive-young-2026"
+    ],
+    "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-26",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261126192200030",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261126192200030",
+    "sourceType": "news",
+    "summary": "업무시스템 침해와 고객·임직원·협력사 정보 유출을 보도했습니다.",
+    "keyFindings": [
+      "회원번호 유출 대상 790명",
+      "일부는 성명과 연락처 등 추가 항목 유출"
+    ],
+    "evidence": [
+      "회원번호 유출 대상 790명",
+      "일부는 성명과 연락처 등 추가 항목 유출"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "olive-young-2026-records",
+    "incidentIds": [
+      "olive-young-2026"
+    ],
+    "title": "CJ올리브영, 업무시스템 해킹에 임직원·고객 개인정보 유출",
+    "publisher": "뉴스핌",
+    "author": null,
+    "publishedAt": "2026-11-27",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://ir.newspim.com/news/view/20261127000038",
+    "canonicalUrl": "https://ir.newspim.com/news/view/20261127000038",
+    "sourceType": "news",
+    "summary": "회사 공지에 기재된 회원번호 자료의 구성과 건수를 전했습니다.",
+    "keyFindings": [
+      "회원번호만 포함 2,344,549건",
+      "회원번호와 접속 IP 포함 61,789건"
+    ],
+    "evidence": [
+      "회원번호만 포함 2,344,549건",
+      "회원번호와 접속 IP 포함 61,789건"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "gmarket-2026-public",
+    "incidentIds": [
+      "gmarket-2026"
+    ],
+    "title": "G마켓, 개인정보 유출 고객에 1만 원 캐시 보상‥90만 명 피해 신고",
+    "publisher": "MBC",
+    "author": null,
+    "publishedAt": "2026-11-02",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://imnews.imbc.com/news/2026/econo/article/6862571_36933.html",
+    "canonicalUrl": "https://imnews.imbc.com/news/2026/econo/article/6862571_36933.html",
+    "sourceType": "news",
+    "summary": "개인정보 피해 신고와 e쿠폰 무단 사용에 대한 보상을 보도했습니다.",
+    "keyFindings": [
+      "피해자 약 90만 명 규모로 신고",
+      "e쿠폰 무단 사용 피해 보상"
+    ],
+    "evidence": [
+      "피해자 약 90만 명 규모로 신고",
+      "e쿠폰 무단 사용 피해 보상"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "gmarket-2026-initial",
+    "incidentIds": [
+      "gmarket-2026"
+    ],
+    "title": "G마켓 \"일부 e쿠폰 핀번호 무단 사용 정황…KISA에 신고\"",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-10-30",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261030136500030",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261030136500030",
+    "sourceType": "news",
+    "summary": "회사가 처음 공개한 무단 사용 정황과 신고를 보도했습니다.",
+    "keyFindings": [
+      "e쿠폰 무단 사용 정황",
+      "한국인터넷진흥원 신고"
+    ],
+    "evidence": [
+      "e쿠폰 무단 사용 정황",
+      "한국인터넷진흥원 신고"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "yellow-umbrella-2026-public",
+    "incidentIds": [
+      "yellow-umbrella-2026"
+    ],
+    "title": "노란우산 개인정보 유출 36만2천명 달해…당초보다 16만명 늘어(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-18",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261118064351030",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261118064351030",
+    "sourceType": "news",
+    "summary": "중소기업중앙회의 초기 신고와 외부 전문업체 조사 결과를 전했습니다.",
+    "keyFindings": [
+      "11월 14일 초기 신고 약 20만 5천 명",
+      "후속 조사 36만 2천 명"
+    ],
+    "evidence": [
+      "11월 14일 초기 신고 약 20만 5천 명",
+      "후속 조사 36만 2천 명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "sema-2026-public",
+    "incidentIds": [
+      "sema-2026"
+    ],
+    "title": "20만 과학기술인 개인정보 유출…공제회 전 회원 피해 추정(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-27",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261127047651017",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261127047651017",
+    "sourceType": "news",
+    "summary": "공제회의 사고 인지와 정밀조사 결과를 보도했습니다.",
+    "keyFindings": [
+      "11월 8일 침해 및 인지",
+      "11월 25일 유출 확인",
+      "16개 항목 유출"
+    ],
+    "evidence": [
+      "11월 8일 침해 및 인지",
+      "11월 25일 유출 확인",
+      "16개 항목 유출"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "sema-2026-records",
+    "incidentIds": [
+      "sema-2026"
+    ],
+    "title": "과학기술인공제회 사이버 침해로 21만 건 개인정보 유출",
+    "publisher": "스페셜타임스",
+    "author": null,
+    "publishedAt": "2026-11-27",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=490982",
+    "canonicalUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=490982",
+    "sourceType": "news",
+    "summary": "현 회원과 탈퇴 회원의 자료가 포함된 유출 규모를 전했습니다.",
+    "keyFindings": [
+      "공제회 발표 약 21만 건",
+      "현 회원과 탈퇴 회원 자료 포함"
+    ],
+    "evidence": [
+      "공제회 발표 약 21만 건",
+      "현 회원과 탈퇴 회원 자료 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "snuh-email-2026-public",
+    "incidentIds": [
+      "snuh-email-2026"
+    ],
+    "title": "개인정보 유출에 대한 안내",
+    "publisher": "서울대학교병원",
+    "author": null,
+    "publishedAt": "2026-03-19",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.snuh.org/board/B003/view.do?bbs_no=7489",
+    "canonicalUrl": "https://www.snuh.org/board/B003/view.do?bbs_no=7489",
+    "sourceType": "notice",
+    "summary": "병원이 이메일 오발송 경위와 관련 기관 신고를 안내했습니다.",
+    "keyFindings": [
+      "수신 주소 오입력에 따른 오발송",
+      "분만 및 진료 정보 포함",
+      "삭제 요청과 관계기관 신고"
+    ],
+    "evidence": [
+      "수신 주소 오입력에 따른 오발송",
+      "분만 및 진료 정보 포함",
+      "삭제 요청과 관계기관 신고"
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "snuh-email-2026-scope",
+    "incidentIds": [
+      "snuh-email-2026"
+    ],
+    "title": "서울대병원, 환자 1.6만명 진료정보 메일 유출…\"미수신 확인\"",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-03-19",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20260319109500530",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20260319109500530",
+    "sourceType": "news",
+    "summary": "오발송 자료의 피해 범위와 병원이 확인한 미수신 결과를 보도했습니다.",
+    "keyFindings": [
+      "오발송 자료에 약 1만 6천 명 포함",
+      "병원은 메일 미수신을 확인했다고 설명"
+    ],
+    "evidence": [
+      "오발송 자료에 약 1만 6천 명 포함",
+      "병원은 메일 미수신을 확인했다고 설명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "korea-investment-savings-2026-public",
+    "incidentIds": [
+      "korea-investment-savings-2026"
+    ],
+    "title": "한국투자저축은행 8만6천여명 개인정보 유출…업권 최대 규모",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-25",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261125165600002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261125165600002",
+    "sourceType": "news",
+    "summary": "모바일 홈페이지에서 비정상 접근이 발생해 고객 정보가 유출됐습니다.",
+    "keyFindings": [
+      "연합뉴스 보도에 인용된 초기 집계 86,433명"
+    ],
+    "evidence": [
+      "연합뉴스 보도에 인용된 초기 집계 86,433명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "goodoc-2026-public",
+    "incidentIds": [
+      "goodoc-2026"
+    ],
+    "title": "비대면진료 '굿닥'서 환자 9만 명 개인정보 유출",
+    "publisher": "MBC",
+    "author": null,
+    "publishedAt": "2026-12-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://imnews.imbc.com/news/2026/society/article/6870597_36919.html",
+    "canonicalUrl": "https://imnews.imbc.com/news/2026/society/article/6870597_36919.html",
+    "sourceType": "news",
+    "summary": "굿닥의 병원 예약관리 서비스에 비인가 접근이 발생해 예약 고객의 정보가 유출됐습니다.",
+    "keyFindings": [
+      "회사 공지 기준 예약관리 서비스 비인가 접근",
+      "공개 유출 인원 93,332명",
+      "접수 및 법정대리인 정보 포함"
+    ],
+    "evidence": [
+      "회사 공지 기준 예약관리 서비스 비인가 접근",
+      "공개 유출 인원 93,332명",
+      "접수 및 법정대리인 정보 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kt-skylife-2026-public",
+    "incidentIds": [
+      "kt-skylife-2026"
+    ],
+    "title": "KT스카이라이프 휴대전화번호 등 고객 개인정보 7만여건 유출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-30",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261130152300017",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261130152300017",
+    "sourceType": "news",
+    "summary": "KT스카이라이프에서 고객관리번호와 휴대전화번호를 중심으로 고객 정보가 유출됐습니다. 일부 자료에는 마스킹된 이름과 주소가 포함됐습니다.",
+    "keyFindings": [
+      "고객관리번호와 휴대전화번호 등의 자료 70,000건"
+    ],
+    "evidence": [
+      "고객관리번호와 휴대전화번호 등의 자료 70,000건"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "freet-2026-public",
+    "incidentIds": [
+      "freet-2026"
+    ],
+    "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
+    "publisher": "데일리시큐",
+    "author": null,
+    "publishedAt": "2026-12-05",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+    "canonicalUrl": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+    "sourceType": "news",
+    "summary": "프리텔레콤 업무시스템에 비인가 접근이 발생해 프리티 회원·요금납부·셀프개통 관련 정보가 유출됐습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 57,731명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 57,731명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "29cm-2026-public",
+    "incidentIds": [
+      "29cm-2026"
+    ],
+    "title": "무신사 운영 쇼핑 플랫폼 29CM, 개인정보 15만 9천 건 유출‥\"2차 피해 가능성\"",
+    "publisher": "MBC",
+    "author": null,
+    "publishedAt": "2026-08-30",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://imnews.imbc.com/news/2026/econo/article/6848305_36933.html",
+    "canonicalUrl": "https://imnews.imbc.com/news/2026/econo/article/6848305_36933.html",
+    "sourceType": "news",
+    "summary": "29CM 주문내역 조회 기능에 외부 비인가 접근이 발생해 고객의 주문·배송 관련 개인정보가 유출됐습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 159,000건"
+    ],
+    "evidence": [
+      "공개된 유출 규모 159,000건"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "woori-bank-2026-public",
+    "incidentIds": [
+      "woori-bank-2026"
+    ],
+    "title": "우리은행 고객 연계정보 1만7천여건 유출…\"악용 사례 없어\"(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-07-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20260703115451002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20260703115451002",
+    "sourceType": "news",
+    "summary": "위탁개발사 직원이 프로젝트 종료 후 보관하던 고객 연계정보와 서비스 별칭을 개발자 플랫폼에 공유해 유출됐습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 17,551건"
+    ],
+    "evidence": [
+      "공개된 유출 규모 17,551건"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "shinhan-bank-loans-2026-public",
+    "incidentIds": [
+      "shinhan-bank-loans-2026"
+    ],
+    "title": "신한은행서 2만5천명 고객정보 유출…금융당국 긴급 현장조사(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-10-01",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261001065851002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261001065851002",
+    "sourceType": "news",
+    "summary": "신한은행이 비인가 접근으로 대출 관련 고객 정보가 유출됐다고 밝혔습니다. 금융당국은 현장조사에 착수했습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 25,000명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 25,000명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "yegaram-savings-2026-public",
+    "incidentIds": [
+      "yegaram-savings-2026"
+    ],
+    "title": "개인정보 유출 사실 통지 안내 및 사과문",
+    "publisher": "예가람저축은행",
+    "author": null,
+    "publishedAt": "2026-10-02",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yegaramsb.co.kr/center/noticeView.frm?LINK_ACT=BBS_SELECT&bdGbnCd=N&srchSeq=2528&txGbnCd=DT",
+    "canonicalUrl": "https://www.yegaramsb.co.kr/center/noticeView.frm?LINK_ACT=BBS_SELECT&bdGbnCd=N&srchSeq=2528&txGbnCd=DT",
+    "sourceType": "notice",
+    "summary": "은행은 고객 개인정보가 저장된 서버에 비인가 접근과 개인정보 유출 정황을 확인하고 공지했습니다.",
+    "keyFindings": [
+      "은행은 고객 개인정보가 저장된 서버에 비인가 접근과 개인정보 유출 정황을 확인하고 공지했습니다."
+    ],
+    "evidence": [
+      "은행은 고객 개인정보가 저장된 서버에 비인가 접근과 개인정보 유출 정황을 확인하고 공지했습니다."
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kb-kookmin-bank-2026-public",
+    "incidentIds": [
+      "kb-kookmin-bank-2026"
+    ],
+    "title": "신한 이어 KB국민은행도 해킹당해…119명 고객정보 유출(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-10-02",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261002086351002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261002086351002",
+    "sourceType": "news",
+    "summary": "직원용 모바일 업무지원시스템이 침해됐습니다. 감독당국과 관계기관의 분석으로 유출 범위가 추가 확인됐습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 119명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 119명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "danal-aurora-2026-public",
+    "incidentIds": [
+      "danal-aurora-2026"
+    ],
+    "title": "다날엔터 음원 플랫폼 '오로라', 회원 2625명 개인정보 유출",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-12-05",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20261205_0003897096",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261205_0003897096",
+    "sourceType": "news",
+    "summary": "다날엔터테인먼트 음원 유통 플랫폼 오로라에서 외부 비인가 접근으로 회원정보가 유출됐습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 2,625명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 2,625명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "mirae-asset-securities-2026-public",
+    "incidentIds": [
+      "mirae-asset-securities-2026"
+    ],
+    "title": "미래에셋증권도 해킹…고객 3천800여명·임직원 3만5천여명 정보 유출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-07",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261107014451008",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261107014451008",
+    "sourceType": "news",
+    "summary": "미래에셋증권이 모바일웹 로그인 서비스와 그룹웨어에서 하루 간격으로 발생한 침해 및 고객·임직원 정보 유출을 함께 공개했습니다.",
+    "keyFindings": [
+      "퇴직자 및 외주직원을 포함한 임직원 35,255명"
+    ],
+    "evidence": [
+      "퇴직자 및 외주직원을 포함한 임직원 35,255명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "mirae-asset-life-2026-public",
+    "incidentIds": [
+      "mirae-asset-life-2026"
+    ],
+    "title": "미래에셋생명서도 해킹 유출 확인돼…보험사 중 첫 침해사고",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-10-26",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261026127600002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261026127600002",
+    "sourceType": "news",
+    "summary": "미래에셋생명에서 외부 침해로 고객의 식별정보와 거래 관련 자료가 유출됐습니다.",
+    "keyFindings": [
+      "미래에셋생명에서 외부 침해로 고객의 식별정보와 거래 관련 자료가 유출됐습니다."
+    ],
+    "evidence": [
+      "미래에셋생명에서 외부 침해로 고객의 식별정보와 거래 관련 자료가 유출됐습니다."
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "daishin-securities-2026-public",
+    "incidentIds": [
+      "daishin-securities-2026"
+    ],
+    "title": "대신증권, 고객정보 3만8천여건 유출…긴급 대응조치 시행",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-10-28",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261028036900008",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261028036900008",
+    "sourceType": "news",
+    "summary": "비대면 증권계좌 개설 연계 서버에서 비정상 접근이 발생했습니다. 대신증권과 금융보안원은 정밀 점검에서 고객 정보 유출을 확인했습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 38,490명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 38,490명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "hana-bank-2026-public",
+    "incidentIds": [
+      "hana-bank-2026"
+    ],
+    "title": "개인(신용)정보 유출 관련 안내 및 사과문",
+    "publisher": "하나은행",
+    "author": null,
+    "publishedAt": "2026-10-02",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://m.hanabank.com/cont/news/news01/1529105_127351.jsp",
+    "canonicalUrl": "https://m.hanabank.com/cont/news/news01/1529105_127351.jsp",
+    "sourceType": "notice",
+    "summary": "하나은행은 영업지원시스템에 외부 침입이 발생한 뒤 고객 정보 유출 정황을 확인하고 대상 고객에게 개별 안내했습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 89명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 89명"
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "unchecked",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "suhyup-bank-2026-public",
+    "incidentIds": [
+      "suhyup-bank-2026"
+    ],
+    "title": "Sh수협은행, 해킹으로 고객 54명 개인정보 유출…\"침해사고 경로 파악 중\"",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-11-27",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20261127_0003885666",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261127_0003885666",
+    "sourceType": "news",
+    "summary": "수협은행은 외부 침해로 고객의 대출·신용정보 등이 유출됐다고 금융감독원에 보고했습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 54명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 54명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "ok-savings-2026-public",
+    "incidentIds": [
+      "ok-savings-2026"
+    ],
+    "title": "OK저축은행, 고객 개인정보 추가 유출…518명으로 늘어",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-10-16",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20261016_0003829579",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261016_0003829579",
+    "sourceType": "news",
+    "summary": "OK저축은행이 대출신청 페이지와 모바일 수신 서비스에서 각각 비정상 접근을 확인했습니다. 회사는 두 피해를 합산해 518명으로 공개했습니다.",
+    "keyFindings": [
+      "초기 대출신청 페이지 관련 집계 250명"
+    ],
+    "evidence": [
+      "초기 대출신청 페이지 관련 집계 250명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "hyundai-capital-2026-public",
+    "incidentIds": [
+      "hyundai-capital-2026"
+    ],
+    "title": "현대캐피탈도 해킹‥주택대출 모집인 146명 정보 유출",
+    "publisher": "MBC",
+    "author": null,
+    "publishedAt": "2026-10-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://imnews.imbc.com/news/2026/econo/article/6855591_36932.html",
+    "canonicalUrl": "https://imnews.imbc.com/news/2026/econo/article/6855591_36932.html",
+    "sourceType": "news",
+    "summary": "현대캐피탈 주택대출 모집인 조회 페이지가 공격받아 모집인 정보가 유출됐습니다.",
+    "keyFindings": [
+      "주택대출 모집인 146명"
+    ],
+    "evidence": [
+      "주택대출 모집인 146명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kb-capital-2026-public",
+    "incidentIds": [
+      "kb-capital-2026"
+    ],
+    "title": "KB캐피탈, 해킹에 고객·임직원 1800명 정보 유출…\"전액 보상\"",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-11-13",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20261113_0003866753",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261113_0003866753",
+    "sourceType": "news",
+    "summary": "KB캐피탈의 자동차임대자산관리시스템에서 비정상 조회가 탐지됐고, 고객과 협력업체·임직원 정보가 유출됐습니다.",
+    "keyFindings": [
+      "고객 20명과 협력업체 직원·임직원 1,791명 1,811명"
+    ],
+    "evidence": [
+      "고객 20명과 협력업체 직원·임직원 1,791명 1,811명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kdb-capital-2026-public",
+    "incidentIds": [
+      "kdb-capital-2026"
+    ],
+    "title": "산은캐피탈, 해킹 나흘 만에 알았다…방치된 '테스트 페이지' 뚫려",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-10-15",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20261015_0003826982",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261015_0003826982",
+    "sourceType": "news",
+    "summary": "산은캐피탈에서 개발용 페이지를 통한 비인가 접근으로 개인·개인사업자·법인대표 등의 고객정보가 유출됐습니다.",
+    "keyFindings": [
+      "개인 221건·개인사업자 343건·법인대표 284건 848건"
+    ],
+    "evidence": [
+      "개인 221건·개인사업자 343건·법인대표 284건 848건"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "gopax-2026-public",
+    "incidentIds": [
+      "gopax-2026"
+    ],
+    "title": "고팍스 정보 유출 피해 2009명⋯당초 공지보다 2000명 늘어",
+    "publisher": "이투데이",
+    "author": null,
+    "publishedAt": "2026-11-18",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://m.etoday.co.kr/news/view/2649978",
+    "canonicalUrl": "https://m.etoday.co.kr/news/view/2649978",
+    "sourceType": "news",
+    "summary": "고팍스 운영사가 9월 침해에서 고객과 전·현직 임직원 정보가 유출됐다고 공지했습니다. 금융당국 자료에서 유출 규모가 당초 공지보다 늘어난 것으로 확인됐습니다.",
+    "keyFindings": [
+      "운영사 초기 공지 9명"
+    ],
+    "evidence": [
+      "운영사 초기 공지 9명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "bithumb-groupware-2026-public",
+    "incidentIds": [
+      "bithumb-groupware-2026"
+    ],
+    "title": "빗썸, 해킹 피해 추가 확인…보름 동안 해킹 사실 몰랐다",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-25",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261125176100002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261125176100002",
+    "sourceType": "news",
+    "summary": "빗썸 그룹웨어에서 고객과 임직원 정보가 유출됐습니다. 후속 점검에서 고객과 협력업체 직원의 피해가 추가 확인됐으며 추가 인원은 공개되지 않았습니다.",
+    "keyFindings": [
+      "공개된 중간 집계이며 이후 추가 인원은 비공개 7,159명"
+    ],
+    "evidence": [
+      "공개된 중간 집계이며 이후 추가 인원은 비공개 7,159명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "bgf-cu-parcel-2026-public",
+    "incidentIds": [
+      "bgf-cu-parcel-2026"
+    ],
+    "title": "CU편의점 택배, 개인정보 유출…\"깊이 사과\"",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-06-06",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20260606029800030",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20260606029800030",
+    "sourceType": "news",
+    "summary": "CU 편의점택배 운영사 BGF네트웍스는 외부 침해로 고객 정보가 유출된 사실을 공지했습니다.",
+    "keyFindings": [
+      "CU 편의점택배 운영사 BGF네트웍스는 외부 침해로 고객 정보가 유출된 사실을 공지했습니다."
+    ],
+    "evidence": [
+      "CU 편의점택배 운영사 BGF네트웍스는 외부 침해로 고객 정보가 유출된 사실을 공지했습니다."
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kurly-2026-public",
+    "incidentIds": [
+      "kurly-2026"
+    ],
+    "title": "컬리, 1만700여명 개인정보 유출…김슬아 대표 \"피해액 전액 보상\"",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-11-20",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20261120_0003877289",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261120_0003877289",
+    "sourceType": "news",
+    "summary": "컬리의 제휴 마케팅 프로그램에서 큐레이터와 일부 일반 고객의 개인정보가 유출됐습니다.",
+    "keyFindings": [
+      "큐레이터 10,699명 및 일반 고객 2명 10,701명"
+    ],
+    "evidence": [
+      "큐레이터 10,699명 및 일반 고객 2명 10,701명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "myrealtrip-october-2026-public",
+    "incidentIds": [
+      "myrealtrip-october-2026"
+    ],
+    "title": "개인정보 유출 사실 안내 및 사과의 말씀",
+    "publisher": "마이리얼트립",
+    "author": null,
+    "publishedAt": "2026-10-28",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://support.myrealtrip.com/notice/privacy-notice",
+    "canonicalUrl": "https://support.myrealtrip.com/notice/privacy-notice",
+    "sourceType": "notice",
+    "summary": "10월 25일께 비인가 접근으로 여행자 정보가 유출됐습니다. 회사는 여권 정보와 암호화된 비밀번호가 포함됐다고 안내했습니다.",
+    "keyFindings": [
+      "10월 25일께 비인가 접근으로 여행자 정보가 유출됐습니다. 회사는 여권 정보와 암호화된 비밀번호가 포함됐다고 안내했습니다."
+    ],
+    "evidence": [
+      "10월 25일께 비인가 접근으로 여행자 정보가 유출됐습니다. 회사는 여권 정보와 암호화된 비밀번호가 포함됐다고 안내했습니다."
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "myrealtrip-november-2026-public",
+    "incidentIds": [
+      "myrealtrip-november-2026"
+    ],
+    "title": "'마이리얼트립 또 털렸다' 2주새 두 번 해킹 당해…동행자 정보도 유출",
+    "publisher": "한국일보",
+    "author": null,
+    "publishedAt": "2026-11-13",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.hankookilbo.com/news/article/A2026111316490004528",
+    "canonicalUrl": "https://www.hankookilbo.com/news/article/A2026111316490004528",
+    "sourceType": "news",
+    "summary": "11월 9일 별도 침해로 예약자와 동행자의 정보가 유출됐습니다. 회사는 관계기관 조사 중이어서 피해 인원은 공개하지 않았습니다.",
+    "keyFindings": [
+      "11월 9일 별도 침해로 예약자와 동행자의 정보가 유출됐습니다. 회사는 관계기관 조사 중이어서 피해 인원은 공개하지 않았습니다."
+    ],
+    "evidence": [
+      "11월 9일 별도 침해로 예약자와 동행자의 정보가 유출됐습니다. 회사는 관계기관 조사 중이어서 피해 인원은 공개하지 않았습니다."
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "jin-air-2026-public",
+    "incidentIds": [
+      "jin-air-2026"
+    ],
+    "title": "진에어도 해킹에 뚫렸다…회원 1454명 개인정보 유출",
+    "publisher": "뉴스1",
+    "author": null,
+    "publishedAt": "2026-10-29",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.news1.kr/industry/general-industry/6337061",
+    "canonicalUrl": "https://www.news1.kr/industry/general-industry/6337061",
+    "sourceType": "news",
+    "summary": "진에어는 외부 공격으로 회원 개인정보가 유출됐다고 밝혔습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 1,454명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 1,454명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "remember-2026-public",
+    "incidentIds": [
+      "remember-2026"
+    ],
+    "title": "리멤버, 개인정보 유출 사고…시스템 장애로 타 회원에 명함 노출",
+    "publisher": "전자신문",
+    "author": null,
+    "publishedAt": "2026-10-20",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.etnews.com/20261020000387",
+    "canonicalUrl": "https://www.etnews.com/20261020000387",
+    "sourceType": "news",
+    "summary": "명함 자동입력 기능의 장애를 처리하던 중 일부 이용자의 명함이 다른 회원의 명함첩에 표시됐습니다.",
+    "keyFindings": [
+      "명함 자동입력 기능의 장애를 처리하던 중 일부 이용자의 명함이 다른 회원의 명함첩에 표시됐습니다."
+    ],
+    "evidence": [
+      "명함 자동입력 기능의 장애를 처리하던 중 일부 이용자의 명함이 다른 회원의 명함첩에 표시됐습니다."
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kakaowork-2026-public",
+    "incidentIds": [
+      "kakaowork-2026"
+    ],
+    "title": "카카오워크 해킹에 개인정보 유출…이름·연락처 등 노출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-13",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261113072800017",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261113072800017",
+    "sourceType": "news",
+    "summary": "카카오워크 운영사 디케이테크인이 외부의 비인가 접근으로 일부 이용자 정보가 유출됐다고 밝혔습니다.",
+    "keyFindings": [
+      "카카오워크 운영사 디케이테크인이 외부의 비인가 접근으로 일부 이용자 정보가 유출됐다고 밝혔습니다."
+    ],
+    "evidence": [
+      "카카오워크 운영사 디케이테크인이 외부의 비인가 접근으로 일부 이용자 정보가 유출됐다고 밝혔습니다."
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "komsco-chak-2026-public",
+    "incidentIds": [
+      "komsco-chak-2026"
+    ],
+    "title": "조폐공사 \"'chak' 정보 유출 사고는 API 인증 허점 노린 공격\"",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-16",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261116074700063",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261116074700063",
+    "sourceType": "news",
+    "summary": "지역사랑상품권 플랫폼 착의 연계 시스템에서 비인가 개인정보 조회가 발생했습니다.",
+    "keyFindings": [
+      "공개된 유출 규모 3,083명"
+    ],
+    "evidence": [
+      "공개된 유출 규모 3,083명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "public-prosecution-welfare-2026-public",
+    "incidentIds": [
+      "public-prosecution-welfare-2026"
+    ],
+    "title": "검사도 털렸다…공소청 복지사이트 1.4만명 개인정보 유출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-06",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261206035500004",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261206035500004",
+    "sourceType": "news",
+    "summary": "공소청 직원 전용 복지사이트에 외부 비인가 접근이 발생해 전·현직 검사와 직원의 정보가 유출됐습니다.",
+    "keyFindings": [
+      "전·현직 공소청 직원 13,927명"
+    ],
+    "evidence": [
+      "전·현직 공소청 직원 13,927명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "samsung-securities-2026-first",
+    "incidentIds": [
+      "samsung-securities-2026"
+    ],
+    "title": "[속보] 삼성증권도 해킹 피해…8천여명 개인정보 유출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-23",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261123055900008",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261123055900008",
+    "sourceType": "news",
+    "summary": "회사가 발표한 초기 유출 인원과 항목을 전했습니다.",
+    "keyFindings": [
+      "초기 8,241명",
+      "11월 21일 침입 흔적 발견",
+      "유출 항목에 계좌번호와 운전면허번호 포함"
+    ],
+    "evidence": [
+      "초기 8,241명",
+      "11월 21일 침입 흔적 발견",
+      "유출 항목에 계좌번호와 운전면허번호 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "korea-investment-savings-2026-update",
+    "incidentIds": [
+      "korea-investment-savings-2026"
+    ],
+    "title": "한국투자저축은행, 고객정보 8만6611명 유출",
+    "publisher": "코리아리포트",
+    "author": null,
+    "publishedAt": "2026-11-25",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.koreareport.co.kr/news/articleView.html?idxno=55164",
+    "canonicalUrl": "https://www.koreareport.co.kr/news/articleView.html?idxno=55164",
+    "sourceType": "news",
+    "summary": "은행이 공개한 두 차례 유출 규모를 전했습니다.",
+    "keyFindings": [
+      "첫 공지 86,433명",
+      "별도 추가 접근에서 178명",
+      "은행 발표 합계 86,611명"
+    ],
+    "evidence": [
+      "첫 공지 86,433명",
+      "별도 추가 접근에서 178명",
+      "은행 발표 합계 86,611명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "goodoc-2026-scope",
+    "incidentIds": [
+      "goodoc-2026"
+    ],
+    "title": "‘비대면 진료’ 제도화 코앞인데… 굿닥, 9만3000여명 개인정보 유출",
+    "publisher": "조선일보",
+    "author": null,
+    "publishedAt": "2026-12-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.chosun.com/national/welfare-medical/2026/12/03/ECNSKCUWSRHZVOTBFXEBFYGTHQ/",
+    "canonicalUrl": "https://www.chosun.com/national/welfare-medical/2026/12/03/ECNSKCUWSRHZVOTBFXEBFYGTHQ/",
+    "sourceType": "news",
+    "summary": "굿닥의 예약 시스템 침해와 피해 규모를 보도했습니다.",
+    "keyFindings": [
+      "이용자 93,332명",
+      "환자 접수 내역과 법정대리인 이름 등 포함"
+    ],
+    "evidence": [
+      "이용자 93,332명",
+      "환자 접수 내역과 법정대리인 이름 등 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "yegaram-savings-2026-estimate",
+    "incidentIds": [
+      "yegaram-savings-2026"
+    ],
+    "title": "예가람저축은행도 해킹 피해로 고객정보 유출…4만명 추정(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-10-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261003035051002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261003035051002",
+    "sourceType": "news",
+    "summary": "은행 공지에 따른 피해와 초기 인원 추정을 보도했습니다.",
+    "keyFindings": [
+      "초기 약 4만 명"
+    ],
+    "evidence": [
+      "초기 약 4만 명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "yegaram-savings-2026-final",
+    "incidentIds": [
+      "yegaram-savings-2026"
+    ],
+    "title": "예가람저축銀 \"개인정보 유출 4만3천246명 확정…14일 만에 인지\"",
+    "publisher": "연합인포맥스",
+    "author": null,
+    "publishedAt": "2026-10-16",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439681",
+    "canonicalUrl": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439681",
+    "sourceType": "news",
+    "summary": "은행이 관계기관과 확인한 최종 집계를 보도했습니다.",
+    "keyFindings": [
+      "최종 43,246명"
+    ],
+    "evidence": [
+      "최종 43,246명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kb-kookmin-bank-2026-update",
+    "incidentIds": [
+      "kb-kookmin-bank-2026"
+    ],
+    "title": "KB국민은행, 해킹 정보유출 119명→2210명으로…2091명 추가 확인",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-10-26",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20261026_0003841806",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261026_0003841806",
+    "sourceType": "news",
+    "summary": "감독당국과 관계기관의 정밀 분석으로 피해 범위가 확대된 내용을 전했습니다.",
+    "keyFindings": [
+      "총 2,210명",
+      "추가 고객 1,631명 및 임직원 460명"
+    ],
+    "evidence": [
+      "총 2,210명",
+      "추가 고객 1,631명 및 임직원 460명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "mirae-asset-life-2026-scope",
+    "incidentIds": [
+      "mirae-asset-life-2026",
+      "bithumb-groupware-2026"
+    ],
+    "title": "미래에셋생명 해킹 유출 1만명 넘어…스트리미 2천명으로 늘어",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-18",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261117164600002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261117164600002",
+    "sourceType": "news",
+    "summary": "금융위원회가 국회에 제출한 피해 집계와 유출 항목을 전했습니다.",
+    "keyFindings": [
+      "11월 5일 집계 10,418명",
+      "마스킹된 계좌번호 등 거래 정보 포함"
+    ],
+    "evidence": [
+      "11월 5일 집계 10,418명",
+      "마스킹된 계좌번호 등 거래 정보 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "mirae-asset-life-2026-early",
+    "incidentIds": [
+      "mirae-asset-life-2026"
+    ],
+    "title": "미래에셋생명 개인정보 유출 1만 명 넘어… 9명이라던 고팍스도 2009명",
+    "publisher": "한국일보",
+    "author": null,
+    "publishedAt": "2026-11-18",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.hankookilbo.com/news/article/A2026111811590001834",
+    "canonicalUrl": "https://www.hankookilbo.com/news/article/A2026111811590001834",
+    "sourceType": "news",
+    "summary": "보험사의 초기 보도 규모와 후속 집계를 비교했습니다.",
+    "keyFindings": [
+      "초기 약 6,800명",
+      "후속 10,418명"
+    ],
+    "evidence": [
+      "초기 약 6,800명",
+      "후속 10,418명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "daishin-securities-2026-response",
+    "incidentIds": [
+      "daishin-securities-2026"
+    ],
+    "title": "대신증권, '해킹 정보유출' 고객에 보상보험 가입 등 지원",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-09",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261109095300008",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261109095300008",
+    "sourceType": "news",
+    "summary": "회사가 발표한 보이스피싱 보상보험 등 지원책을 보도했습니다.",
+    "keyFindings": [
+      "피해 고객 대상 보상보험 지원"
+    ],
+    "evidence": [
+      "피해 고객 대상 보상보험 지원"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "gopax-2026-first",
+    "incidentIds": [
+      "gopax-2026"
+    ],
+    "title": "해킹 발생 한달만에 겨우 파악… 고팍스 “깊이 사과”",
+    "publisher": "조선비즈",
+    "author": null,
+    "publishedAt": "2026-10-18",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://biz.chosun.com/stock/finance/2026/10/18/BDIALHFOU5H5JMEPQ4XEJJ4UQE/",
+    "canonicalUrl": "https://biz.chosun.com/stock/finance/2026/10/18/BDIALHFOU5H5JMEPQ4XEJJ4UQE/",
+    "sourceType": "news",
+    "summary": "고팍스의 10월 16일 공지와 초기 피해 규모를 전했습니다.",
+    "keyFindings": [
+      "초기 고객 7명, 전·현직 임직원 2명",
+      "9월 비정상 접근"
+    ],
+    "evidence": [
+      "초기 고객 7명, 전·현직 임직원 2명",
+      "9월 비정상 접근"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "bgf-cu-parcel-2026-regulator",
+    "incidentIds": [
+      "bgf-cu-parcel-2026"
+    ],
+    "title": "개인정보위, CU 택배 개인정보 유출 조사 착수",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-06-15",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20260615161000530",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20260615161000530",
+    "sourceType": "news",
+    "summary": "개인정보위가 CU 편의점택배의 유출 경위와 범위를 조사한다는 사실을 전했습니다.",
+    "keyFindings": [
+      "6월 15일 조사 착수 공개"
+    ],
+    "evidence": [
+      "6월 15일 조사 착수 공개"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "myrealtrip-october-2026-media",
+    "incidentIds": [
+      "myrealtrip-october-2026"
+    ],
+    "title": "여행 플랫폼 마이리얼트립, 이용자 여권번호 해킹당해",
+    "publisher": "한겨레",
+    "author": null,
+    "publishedAt": "2026-10-29",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.hani.co.kr/arti/economy/economy_general/1284754.html",
+    "canonicalUrl": "https://www.hani.co.kr/arti/economy/economy_general/1284754.html",
+    "sourceType": "news",
+    "summary": "회사 공지에 따른 10월 사고의 정보 항목을 전했습니다.",
+    "keyFindings": [
+      "여권과 암호화된 비밀번호 포함"
+    ],
+    "evidence": [
+      "여권과 암호화된 비밀번호 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "myrealtrip-november-2026-notice",
+    "incidentIds": [
+      "myrealtrip-november-2026"
+    ],
+    "title": "[중요] 개인정보 유출 사실 안내 및 사과의 말씀",
+    "publisher": "마이리얼트립",
+    "author": null,
+    "publishedAt": "2026-11-12",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://help.myrealtrip.com/hc/ko/articles/50333385369613--%EC%A4%91%EC%9A%94-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%9C%A0%EC%B6%9C-%EC%82%AC%EC%8B%A4-%EC%95%88%EB%82%B4-%EB%B0%8F-%EC%82%AC%EA%B3%BC%EC%9D%98-%EB%A7%90%EC%94%80",
+    "canonicalUrl": "https://help.myrealtrip.com/hc/ko/articles/50333385369613--%EC%A4%91%EC%9A%94-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%9C%A0%EC%B6%9C-%EC%82%AC%EC%8B%A4-%EC%95%88%EB%82%B4-%EB%B0%8F-%EC%82%AC%EA%B3%BC%EC%9D%98-%EB%A7%90%EC%94%80",
+    "sourceType": "notice",
+    "summary": "회사가 11월 9일자 침해의 유출 항목과 대응을 안내했습니다.",
+    "keyFindings": [
+      "예약자와 동행자 정보 포함",
+      "확인된 피해자에게 개별 통지"
+    ],
+    "evidence": [
+      "예약자와 동행자 정보 포함",
+      "확인된 피해자에게 개별 통지"
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "restricted",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kepco-2026-exact",
+    "incidentIds": [
+      "kepco-2026"
+    ],
+    "title": "개보위, '152만명 개인정보 유출' 한전 조사 착수",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-11-23",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261123137200530",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261123137200530",
+    "sourceType": "news",
+    "summary": "조사 착수와 함께 한전이 밝힌 두 시스템별 유출 규모를 전했습니다.",
+    "keyFindings": [
+      "한전ON 650,487명",
+      "전자조달시스템 869,761명"
+    ],
+    "evidence": [
+      "한전ON 650,487명",
+      "전자조달시스템 869,761명"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "amadeus-korean-carriers-2026-pnr",
+    "incidentIds": [
+      "amadeus-korean-carriers-2026"
+    ],
+    "title": "[단독]대한항공 협력사, 해킹 차단하고 27일 뒤 알렸다…10.7만건 유출",
+    "publisher": "뉴스1",
+    "author": null,
+    "publishedAt": "2026-11-11",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.fnnews.com/news/202611111102487652",
+    "canonicalUrl": "https://www.fnnews.com/news/202611111102487652",
+    "sourceType": "news",
+    "summary": "개인정보위가 국회에 제출한 자료를 토대로 대한항공 예약정보의 유출 범위를 보도했습니다.",
+    "keyFindings": [
+      "대한항공 예약정보(PNR) 데이터 106,661건",
+      "아시아나항공은 동일 운영사 사고"
+    ],
+    "evidence": [
+      "대한항공 예약정보(PNR) 데이터 106,661건",
+      "아시아나항공은 동일 운영사 사고"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "fsec-2026-file-scope",
+    "incidentIds": [
+      "fsec-2026"
+    ],
+    "title": "금융보안원, '금감원 사칭' 계정에 당했다…48개사 자료 유출",
+    "publisher": "머니투데이",
+    "author": null,
+    "publishedAt": "2026-11-11",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.mt.co.kr/finance/2026/11/11/2026111117274134779",
+    "canonicalUrl": "https://www.mt.co.kr/finance/2026/11/11/2026111117274134779",
+    "sourceType": "news",
+    "summary": "침해된 상시평가 시스템의 금융사 제출 자료 범위를 보도했습니다.",
+    "keyFindings": [
+      "48개 금융사가 제출한 약 130개 자료",
+      "제출 자료 일부에 개인정보 포함"
+    ],
+    "evidence": [
+      "48개 금융사가 제출한 약 130개 자료",
+      "제출 자료 일부에 개인정보 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "kyowon-2026-pipc",
+    "incidentIds": [
+      "kyowon-2026"
+    ],
+    "title": "(보도참고) 개인정보위, '교원그룹' 조사 착수·진행 중",
+    "publisher": "개인정보보호위원회",
+    "author": null,
+    "publishedAt": "2026-01-13",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=11740",
+    "canonicalUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=11740",
+    "sourceType": "release",
+    "summary": "개인정보위가 교원그룹 8개 법인의 신고를 접수하고 조사에 착수했다고 밝혔습니다.",
+    "keyFindings": [
+      "교원그룹 8개 사 신고 접수",
+      "신고 당시 개인정보 유출 여부 확인 중"
+    ],
+    "evidence": [
+      "교원그룹 8개 사 신고 접수",
+      "신고 당시 개인정보 유출 여부 확인 중"
+    ],
+    "reliability": "관계기관 1차 자료 · 공개 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "restricted",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "tving-2026-dedup",
+    "incidentIds": [
+      "tving-2026"
+    ],
+    "title": "티빙 3954만개 계정 정보 유출…연계정보 중복제외 1324만개",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-09-03",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsis.com/view/NISX20260903_0003774726",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20260903_0003774726",
+    "sourceType": "news",
+    "summary": "민관합동조사단이 공개한 계정 수와 중복을 제거한 연계정보 수를 전했습니다.",
+    "keyFindings": [
+      "유출 계정 약 3,954만 개",
+      "중복 제거 연계정보 약 1,324만 개"
+    ],
+    "evidence": [
+      "유출 계정 약 3,954만 개",
+      "중복 제거 연계정보 약 1,324만 개"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "tving-2026-pipc-progress",
+    "incidentIds": [
+      "tving-2026"
+    ],
+    "title": "개보위, 티빙 3954만 계정 유출 조사 완료···내년 1분기 제재 논의",
+    "publisher": "서울파이낸스",
+    "author": null,
+    "publishedAt": "2026-12-10",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.seoulfn.com/news/articleView.html?idxno=645165",
+    "canonicalUrl": "https://www.seoulfn.com/news/articleView.html?idxno=645165",
+    "sourceType": "news",
+    "summary": "개인정보위의 조사 및 처분 심의 진행 상황을 보도했습니다.",
+    "keyFindings": [
+      "사업자 사전 통지 및 의견 청취",
+      "2027년 1분기 심의 검토"
+    ],
+    "evidence": [
+      "사업자 사전 통지 및 의견 청취",
+      "2027년 1분기 심의 검토"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "socar-members-2026-public",
+    "incidentIds": [
+      "socar-members-2026"
+    ],
+    "title": "개인정보 유출 관련 안내",
+    "publisher": "쏘카",
+    "author": null,
+    "publishedAt": "2026-10-10",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.socar.kr/",
+    "canonicalUrl": "https://www.socar.kr/",
+    "sourceType": "notice",
+    "summary": "쏘카는 고객 홈페이지에서 회원 조회 기능에 대한 비인가 접근과 관계기관 신고를 안내했습니다.",
+    "keyFindings": [
+      "2012년 4월~2013년 4월 가입 고객 중 248명",
+      "10월 7일 사고 발생",
+      "10월 8일 개인정보위와 KISA 신고"
+    ],
+    "evidence": [
+      "2012년 4월~2013년 4월 가입 고객 중 248명",
+      "10월 7일 사고 발생",
+      "10월 8일 개인정보위와 KISA 신고"
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "socar-members-2026-media",
+    "incidentIds": [
+      "socar-members-2026"
+    ],
+    "title": "쏘카, 한 달 새 개인정보 유출 두 차례…고객용 홈페이지엔 왜 공지 없었나",
+    "publisher": "뉴스피릿",
+    "author": null,
+    "publishedAt": "2026-11-18",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.newsspirit.kr/news/articleView.html?idxno=33091",
+    "canonicalUrl": "https://www.newsspirit.kr/news/articleView.html?idxno=33091",
+    "sourceType": "news",
+    "summary": "회사 공지와 전자공시를 인용해 10월 회원정보 유출과 11월 별도 사고를 구별했습니다.",
+    "keyFindings": [
+      "10월 사고 고객 248명",
+      "11월에는 별도 임직원·협력사 정보 노출"
+    ],
+    "evidence": [
+      "10월 사고 고객 248명",
+      "11월에는 별도 임직원·협력사 정보 노출"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "bithumb-groupware-2026-notice",
+    "incidentIds": [
+      "bithumb-groupware-2026"
+    ],
+    "title": "일부 고객, 임직원 개인정보 유출 안내 및 2차 피해 방지 안내 (개인정보 유출 조회 확인 포함)_11/25 업데이트",
+    "publisher": "빗썸",
+    "author": null,
+    "publishedAt": "2026-10-29",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://feed.bithumb.com/notice/1655458",
+    "canonicalUrl": "https://feed.bithumb.com/notice/1655458",
+    "sourceType": "notice",
+    "summary": "빗썸이 그룹웨어 침해의 추가 확인 사항과 대상자 안내를 공지했습니다.",
+    "keyFindings": [
+      "추가 피해 확인",
+      "유출 대상과 항목의 개별 통지"
+    ],
+    "evidence": [
+      "추가 피해 확인",
+      "유출 대상과 항목의 개별 통지"
+    ],
+    "reliability": "당사자 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "restricted",
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "hana-bank-2026-media",
+    "incidentIds": [
+      "hana-bank-2026"
+    ],
+    "title": "하나은행도 AI 해킹 뚫렸다…89명 개인정보 유출(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-10-02",
+    "collectedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261002160251002",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261002160251002",
+    "sourceType": "news",
+    "summary": "하나은행의 유출 공지와 피해 규모를 보도했습니다.",
+    "keyFindings": [
+      "고객 89명",
+      "영업지원시스템의 비인가 접근"
+    ],
+    "evidence": [
+      "고객 89명",
+      "영업지원시스템의 비인가 접근"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자·기관 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-10"
   }
 ]

@@ -416,6 +416,15 @@
       "sourceIds": [
         "kyowon-notice"
       ]
+    },
+    {
+      "id": "kyowon-2026-04",
+      "date": "2026-01-13",
+      "title": "개인정보위 조사 착수",
+      "description": "개인정보위가 교원그룹 8개 사의 신고를 접수하고 조사를 시작했습니다.",
+      "sourceIds": [
+        "kyowon-2026-pipc"
+      ]
     }
   ],
   "tving-2026": [
@@ -445,6 +454,15 @@
       "sourceIds": [
         "tving-msit"
       ]
+    },
+    {
+      "id": "tving-2026-04",
+      "date": "2026-12-07",
+      "title": "개인정보위 후속 절차 안내",
+      "description": "개인정보위 위원장이 조사 및 사전 통지를 마치고 사업자 의견을 받고 있다고 밝혔습니다.",
+      "sourceIds": [
+        "tving-2026-pipc-progress"
+      ]
     }
   ],
   "fsec-2026": [
@@ -473,6 +491,15 @@
       "description": "증빙자료에 포함된 일부 개인정보 유출을 공개했습니다.",
       "sourceIds": [
         "fsec-notice"
+      ]
+    },
+    {
+      "id": "fsec-2026-04",
+      "date": "2026-11-11",
+      "title": "금융회사 제출 자료 범위 보도",
+      "description": "48개 금융회사가 제출한 자료 약 130개가 유출된 것으로 보도됐습니다.",
+      "sourceIds": [
+        "fsec-2026-file-scope"
       ]
     }
   ],
@@ -662,6 +689,15 @@
       "sourceIds": [
         "amadeus-yna",
         "amadeus-mbc"
+      ]
+    },
+    {
+      "id": "amadeus-korean-carriers-2026-03",
+      "date": "2026-11-11",
+      "title": "대한항공 예약정보 집계 보도",
+      "description": "국회 제출 자료를 인용한 보도에서 대한항공 예약정보 106,661건이 확인됐습니다.",
+      "sourceIds": [
+        "amadeus-korean-carriers-2026-pnr"
       ]
     }
   ],
@@ -1009,6 +1045,699 @@
       "description": "사칭 이메일의 공격 주체에 대한 경찰 판단과 확인한 피해 범위가 공개됐습니다.",
       "sourceIds": [
         "diplomacy-2022-police"
+      ]
+    }
+  ],
+  "soop-2026": [
+    {
+      "id": "soop-2026-01",
+      "date": "2026-12-09",
+      "title": "사고 공개",
+      "description": "SOOP은 외부 침해로 일부 이용자의 계정과 숲토어 주문 관련 정보가 유출됐다고 밝혔습니다.",
+      "sourceIds": [
+        "soop-2026-public"
+      ]
+    },
+    {
+      "id": "soop-2026-02",
+      "date": "2026-12-07",
+      "title": "침해 신고",
+      "description": "SOOP이 한국인터넷진흥원에 침해 사고를 신고했습니다.",
+      "sourceIds": [
+        "soop-2026-public"
+      ]
+    }
+  ],
+  "samsung-securities-2026": [
+    {
+      "id": "samsung-securities-2026-01",
+      "date": "2026-11-23",
+      "title": "사고 공개",
+      "description": "삼성증권 홈페이지의 고객 상담 시스템이 침해됐습니다. 회사는 피해 범위를 재점검한 뒤 13,895명으로 집계했습니다.",
+      "sourceIds": [
+        "samsung-securities-2026-public"
+      ]
+    },
+    {
+      "id": "samsung-securities-2026-02",
+      "date": "2026-11-30",
+      "title": "중간 집계 확인",
+      "description": "보도에서 중간 집계 12,168명이 확인됐습니다.",
+      "sourceIds": [
+        "samsung-securities-2026-expanded"
+      ]
+    },
+    {
+      "id": "samsung-securities-2026-03",
+      "date": "2026-12-04",
+      "title": "재점검 집계 및 지원 발표",
+      "description": "삼성증권이 13,895명으로 다시 집계하고 지원책을 공개했습니다.",
+      "sourceIds": [
+        "samsung-securities-2026-update"
+      ]
+    }
+  ],
+  "nh-investment-2026": [
+    {
+      "id": "nh-investment-2026-01",
+      "date": "2026-12-01",
+      "title": "사고 공개",
+      "description": "NH투자증권은 외부 해킹으로 고객과 임직원 등의 정보가 유출됐다고 밝혔습니다. 후속 점검에서 고객 정보가 추가로 확인됐습니다.",
+      "sourceIds": [
+        "nh-investment-2026-public"
+      ]
+    },
+    {
+      "id": "nh-investment-2026-02",
+      "date": "2026-12-04",
+      "title": "고객 정보 추가 확인",
+      "description": "후속 점검에서 고객 2,859명분이 추가로 확인됐습니다.",
+      "sourceIds": [
+        "nh-investment-2026-update"
+      ]
+    }
+  ],
+  "lf-mall-2026": [
+    {
+      "id": "lf-mall-2026-01",
+      "date": "2026-12-07",
+      "title": "사고 공개",
+      "description": "LF는 LF몰 개인정보처리시스템에 외부 비인가 접근이 발생해 회원 정보가 유출됐다고 밝혔습니다.",
+      "sourceIds": [
+        "lf-mall-2026-public"
+      ]
+    }
+  ],
+  "epost-2026": [
+    {
+      "id": "epost-2026-01",
+      "date": "2026-11-28",
+      "title": "사고 공개",
+      "description": "인터넷우체국 수취인 배달장소 변경 서비스에서 배송 관련 개인정보가 유출됐습니다. 우정사업본부는 집계 기간을 확대해 피해 규모를 다시 발표했습니다.",
+      "sourceIds": [
+        "epost-2026-public"
+      ]
+    },
+    {
+      "id": "epost-2026-02",
+      "date": "2026-11-30",
+      "title": "피해 범위 확대 발표",
+      "description": "우정사업본부가 8일간의 집계에서 약 73만 명을 파악했습니다.",
+      "sourceIds": [
+        "epost-2026-public"
+      ]
+    }
+  ],
+  "lezhin-2026": [
+    {
+      "id": "lezhin-2026-01",
+      "date": "2026-12-03",
+      "title": "사고 공개",
+      "description": "레진엔터테인먼트는 시스템 이전에 사용했던 과거 저장 데이터에서 레진코믹스 고객 정보가 유출됐다고 밝혔습니다.",
+      "sourceIds": [
+        "lezhin-2026-public"
+      ]
+    }
+  ],
+  "hollys-2026": [
+    {
+      "id": "hollys-2026-01",
+      "date": "2026-10-16",
+      "title": "사고 공개",
+      "description": "할리스 멤버십 개편에 쓰인 과거 데이터 파일이 유출됐습니다. 약 276만 건에는 중복 회원 자료가 포함됩니다.",
+      "sourceIds": [
+        "hollys-2026-public"
+      ]
+    },
+    {
+      "id": "hollys-2026-02",
+      "date": "2026-10-19",
+      "title": "신고 수치와 자료 범위 공개",
+      "description": "할리스가 임시 파일의 자료 범위와 신고 건수를 밝혔습니다.",
+      "sourceIds": [
+        "hollys-2026-public"
+      ]
+    }
+  ],
+  "olive-young-2026": [
+    {
+      "id": "olive-young-2026-01",
+      "date": "2026-11-26",
+      "title": "사고 공개",
+      "description": "CJ올리브영 업무시스템에 외부 비인가 접근이 발생했습니다. 유출 범위는 개인별 확인 인원과 회원번호 자료 건수로 구분됩니다.",
+      "sourceIds": [
+        "olive-young-2026-public"
+      ]
+    },
+    {
+      "id": "olive-young-2026-02",
+      "date": "2026-11-27",
+      "title": "회원번호 자료 규모 보도",
+      "description": "회원번호가 포함된 두 종류의 자료 합계가 2,406,338건으로 보도됐습니다.",
+      "sourceIds": [
+        "olive-young-2026-records"
+      ]
+    }
+  ],
+  "gmarket-2026": [
+    {
+      "id": "gmarket-2026-01",
+      "date": "2026-10-30",
+      "title": "사고 공개",
+      "description": "G마켓은 무단 접근으로 개인정보가 유출됐으며, 일부 고객의 e쿠폰이 제3자에 의해 사용됐다고 밝혔습니다.",
+      "sourceIds": [
+        "gmarket-2026-public"
+      ]
+    },
+    {
+      "id": "gmarket-2026-02",
+      "date": "2026-11-02",
+      "title": "피해 신고 및 보상 보도",
+      "description": "유출 규모 약 90만 명과 보상 조치가 보도됐습니다.",
+      "sourceIds": [
+        "gmarket-2026-public"
+      ]
+    }
+  ],
+  "yellow-umbrella-2026": [
+    {
+      "id": "yellow-umbrella-2026-01",
+      "date": "2026-11-14",
+      "title": "사고 공개",
+      "description": "중소기업중앙회가 운영하는 노란우산 홈페이지에서 가입자 정보가 유출됐습니다. 외부 전문업체 조사에서 기존 신고보다 피해 범위가 늘었습니다.",
+      "sourceIds": [
+        "yellow-umbrella-2026-public"
+      ]
+    },
+    {
+      "id": "yellow-umbrella-2026-02",
+      "date": "2026-11-18",
+      "title": "후속 조사 집계 공개",
+      "description": "중소기업중앙회가 외부 전문업체 조사 결과를 공개했습니다.",
+      "sourceIds": [
+        "yellow-umbrella-2026-public"
+      ]
+    }
+  ],
+  "sema-2026": [
+    {
+      "id": "sema-2026-01",
+      "date": "2026-11-26",
+      "title": "사고 공개",
+      "description": "과학기술인공제회가 서버 침해로 회원 개인정보가 유출됐다고 밝혔습니다. 자료 건수는 현재 회원 수와 집계 범위가 다릅니다.",
+      "sourceIds": [
+        "sema-2026-public"
+      ]
+    },
+    {
+      "id": "sema-2026-02",
+      "date": "2026-11-25",
+      "title": "정밀조사에서 유출 확인",
+      "description": "공제회가 외부 전문가 조사를 거쳐 회원 정보 유출을 확인했습니다.",
+      "sourceIds": [
+        "sema-2026-public"
+      ]
+    }
+  ],
+  "snuh-email-2026": [
+    {
+      "id": "snuh-email-2026-01",
+      "date": "2026-03-19",
+      "title": "사고 공개",
+      "description": "서울대학교병원 직원이 이메일 수신 주소를 잘못 입력해 산모 진료정보를 잘못 발송했습니다. 병원은 이후 해당 메일이 수신되지 않았다고 설명했습니다.",
+      "sourceIds": [
+        "snuh-email-2026-public"
+      ]
+    }
+  ],
+  "korea-investment-savings-2026": [
+    {
+      "id": "korea-investment-savings-2026-01",
+      "date": "2026-11-24",
+      "title": "사고 공개",
+      "description": "모바일 홈페이지에서 비정상 접근이 발생해 고객 정보가 유출됐습니다.",
+      "sourceIds": [
+        "korea-investment-savings-2026-public"
+      ]
+    },
+    {
+      "id": "korea-investment-savings-2026-02",
+      "date": "2026-11-25",
+      "title": "추가 침해 피해 범위 공개",
+      "description": "은행은 별도 비정상 접근에서 178명분이 추가로 유출됐다고 밝혔습니다.",
+      "sourceIds": [
+        "korea-investment-savings-2026-update"
+      ]
+    }
+  ],
+  "goodoc-2026": [
+    {
+      "id": "goodoc-2026-01",
+      "date": "2026-11-30",
+      "title": "사고 공개",
+      "description": "굿닥의 병원 예약관리 서비스에 비인가 접근이 발생해 예약 고객의 정보가 유출됐습니다.",
+      "sourceIds": [
+        "goodoc-2026-public"
+      ]
+    },
+    {
+      "id": "goodoc-2026-02",
+      "date": "2026-12-03",
+      "title": "피해 인원 보도",
+      "description": "복수 보도에서 굿닥이 확인한 유출 인원 93,332명을 전했습니다.",
+      "sourceIds": [
+        "goodoc-2026-public",
+        "goodoc-2026-scope"
+      ]
+    }
+  ],
+  "kt-skylife-2026": [
+    {
+      "id": "kt-skylife-2026-01",
+      "date": "2026-11-30",
+      "title": "사고 공개",
+      "description": "KT스카이라이프에서 고객관리번호와 휴대전화번호를 중심으로 고객 정보가 유출됐습니다. 일부 자료에는 마스킹된 이름과 주소가 포함됐습니다.",
+      "sourceIds": [
+        "kt-skylife-2026-public"
+      ]
+    }
+  ],
+  "freet-2026": [
+    {
+      "id": "freet-2026-01",
+      "date": "2026-12-04",
+      "title": "사고 공개",
+      "description": "프리텔레콤 업무시스템에 비인가 접근이 발생해 프리티 회원·요금납부·셀프개통 관련 정보가 유출됐습니다.",
+      "sourceIds": [
+        "freet-2026-public"
+      ]
+    }
+  ],
+  "29cm-2026": [
+    {
+      "id": "29cm-2026-01",
+      "date": "2026-08-30",
+      "title": "사고 공개",
+      "description": "29CM 주문내역 조회 기능에 외부 비인가 접근이 발생해 고객의 주문·배송 관련 개인정보가 유출됐습니다.",
+      "sourceIds": [
+        "29cm-2026-public"
+      ]
+    }
+  ],
+  "woori-bank-2026": [
+    {
+      "id": "woori-bank-2026-01",
+      "date": "2026-07-03",
+      "title": "사고 공개",
+      "description": "위탁개발사 직원이 프로젝트 종료 후 보관하던 고객 연계정보와 서비스 별칭을 개발자 플랫폼에 공유해 유출됐습니다.",
+      "sourceIds": [
+        "woori-bank-2026-public"
+      ]
+    }
+  ],
+  "shinhan-bank-loans-2026": [
+    {
+      "id": "shinhan-bank-loans-2026-01",
+      "date": "2026-10-01",
+      "title": "사고 공개",
+      "description": "신한은행이 비인가 접근으로 대출 관련 고객 정보가 유출됐다고 밝혔습니다. 금융당국은 현장조사에 착수했습니다.",
+      "sourceIds": [
+        "shinhan-bank-loans-2026-public"
+      ]
+    }
+  ],
+  "yegaram-savings-2026": [
+    {
+      "id": "yegaram-savings-2026-01",
+      "date": "2026-10-02",
+      "title": "사고 공개",
+      "description": "은행은 고객 개인정보가 저장된 서버에 비인가 접근과 개인정보 유출 정황을 확인하고 공지했습니다.",
+      "sourceIds": [
+        "yegaram-savings-2026-public"
+      ]
+    },
+    {
+      "id": "yegaram-savings-2026-02",
+      "date": "2026-10-16",
+      "title": "유출 인원 확정 발표",
+      "description": "예가람저축은행이 유출 인원을 43,246명으로 확정했습니다.",
+      "sourceIds": [
+        "yegaram-savings-2026-final"
+      ]
+    }
+  ],
+  "kb-kookmin-bank-2026": [
+    {
+      "id": "kb-kookmin-bank-2026-01",
+      "date": "2026-10-02",
+      "title": "사고 공개",
+      "description": "직원용 모바일 업무지원시스템이 침해됐습니다. 감독당국과 관계기관의 분석으로 유출 범위가 추가 확인됐습니다.",
+      "sourceIds": [
+        "kb-kookmin-bank-2026-public"
+      ]
+    },
+    {
+      "id": "kb-kookmin-bank-2026-02",
+      "date": "2026-10-26",
+      "title": "정밀 분석에서 유출 범위 확대",
+      "description": "고객과 임직원 2,091명이 추가되어 총 2,210명으로 집계됐습니다.",
+      "sourceIds": [
+        "kb-kookmin-bank-2026-update"
+      ]
+    }
+  ],
+  "danal-aurora-2026": [
+    {
+      "id": "danal-aurora-2026-01",
+      "date": "2026-12-03",
+      "title": "사고 공개",
+      "description": "다날엔터테인먼트 음원 유통 플랫폼 오로라에서 외부 비인가 접근으로 회원정보가 유출됐습니다.",
+      "sourceIds": [
+        "danal-aurora-2026-public"
+      ]
+    }
+  ],
+  "mirae-asset-securities-2026": [
+    {
+      "id": "mirae-asset-securities-2026-01",
+      "date": "2026-11-07",
+      "title": "사고 공개",
+      "description": "미래에셋증권이 모바일웹 로그인 서비스와 그룹웨어에서 하루 간격으로 발생한 침해 및 고객·임직원 정보 유출을 함께 공개했습니다.",
+      "sourceIds": [
+        "mirae-asset-securities-2026-public"
+      ]
+    }
+  ],
+  "mirae-asset-life-2026": [
+    {
+      "id": "mirae-asset-life-2026-01",
+      "date": "2026-10-26",
+      "title": "사고 공개",
+      "description": "미래에셋생명에서 외부 침해로 고객의 식별정보와 거래 관련 자료가 유출됐습니다.",
+      "sourceIds": [
+        "mirae-asset-life-2026-public"
+      ]
+    },
+    {
+      "id": "mirae-asset-life-2026-02",
+      "date": "2026-11-18",
+      "title": "국회 제출 자료 집계 공개",
+      "description": "금융위원회의 11월 5일 기준 집계는 10,418명으로 보도됐습니다.",
+      "sourceIds": [
+        "mirae-asset-life-2026-scope"
+      ]
+    }
+  ],
+  "daishin-securities-2026": [
+    {
+      "id": "daishin-securities-2026-01",
+      "date": "2026-10-28",
+      "title": "사고 공개",
+      "description": "비대면 증권계좌 개설 연계 서버에서 비정상 접근이 발생했습니다. 대신증권과 금융보안원은 정밀 점검에서 고객 정보 유출을 확인했습니다.",
+      "sourceIds": [
+        "daishin-securities-2026-public"
+      ]
+    },
+    {
+      "id": "daishin-securities-2026-02",
+      "date": "2026-10-26",
+      "title": "정밀조사에서 고객정보 유출 확인",
+      "description": "대신증권이 관계기관과 조사한 결과 고객정보 유출을 확인했습니다.",
+      "sourceIds": [
+        "daishin-securities-2026-public"
+      ]
+    },
+    {
+      "id": "daishin-securities-2026-03",
+      "date": "2026-11-09",
+      "title": "피해 고객 지원책 발표",
+      "description": "대신증권이 정보 유출 고객에게 보상보험 가입 등 지원 방안을 발표했습니다.",
+      "sourceIds": [
+        "daishin-securities-2026-response"
+      ]
+    }
+  ],
+  "hana-bank-2026": [
+    {
+      "id": "hana-bank-2026-01",
+      "date": "2026-10-02",
+      "title": "사고 공개",
+      "description": "하나은행은 영업지원시스템에 외부 침입이 발생한 뒤 고객 정보 유출 정황을 확인하고 대상 고객에게 개별 안내했습니다.",
+      "sourceIds": [
+        "hana-bank-2026-public"
+      ]
+    }
+  ],
+  "suhyup-bank-2026": [
+    {
+      "id": "suhyup-bank-2026-01",
+      "date": "2026-11-27",
+      "title": "사고 공개",
+      "description": "수협은행은 외부 침해로 고객의 대출·신용정보 등이 유출됐다고 금융감독원에 보고했습니다.",
+      "sourceIds": [
+        "suhyup-bank-2026-public"
+      ]
+    }
+  ],
+  "ok-savings-2026": [
+    {
+      "id": "ok-savings-2026-01",
+      "date": "2026-10-15",
+      "title": "사고 공개",
+      "description": "OK저축은행이 대출신청 페이지와 모바일 수신 서비스에서 각각 비정상 접근을 확인했습니다. 회사는 두 피해를 합산해 518명으로 공개했습니다.",
+      "sourceIds": [
+        "ok-savings-2026-public"
+      ]
+    },
+    {
+      "id": "ok-savings-2026-02",
+      "date": "2026-10-16",
+      "title": "추가 유출 공개",
+      "description": "별도 서비스에서 268명분이 추가 확인됐습니다.",
+      "sourceIds": [
+        "ok-savings-2026-public"
+      ]
+    }
+  ],
+  "hyundai-capital-2026": [
+    {
+      "id": "hyundai-capital-2026-01",
+      "date": "2026-10-03",
+      "title": "사고 공개",
+      "description": "현대캐피탈 주택대출 모집인 조회 페이지가 공격받아 모집인 정보가 유출됐습니다.",
+      "sourceIds": [
+        "hyundai-capital-2026-public"
+      ]
+    }
+  ],
+  "kb-capital-2026": [
+    {
+      "id": "kb-capital-2026-01",
+      "date": "2026-11-13",
+      "title": "사고 공개",
+      "description": "KB캐피탈의 자동차임대자산관리시스템에서 비정상 조회가 탐지됐고, 고객과 협력업체·임직원 정보가 유출됐습니다.",
+      "sourceIds": [
+        "kb-capital-2026-public"
+      ]
+    }
+  ],
+  "kdb-capital-2026": [
+    {
+      "id": "kdb-capital-2026-01",
+      "date": "2026-10-14",
+      "title": "사고 공개",
+      "description": "산은캐피탈에서 개발용 페이지를 통한 비인가 접근으로 개인·개인사업자·법인대표 등의 고객정보가 유출됐습니다.",
+      "sourceIds": [
+        "kdb-capital-2026-public"
+      ]
+    }
+  ],
+  "gopax-2026": [
+    {
+      "id": "gopax-2026-01",
+      "date": "2026-10-16",
+      "title": "사고 공개",
+      "description": "고팍스가 고객과 전·현직 임직원 9명의 정보 유출을 공지했습니다.",
+      "sourceIds": [
+        "gopax-2026-first"
+      ]
+    },
+    {
+      "id": "gopax-2026-02",
+      "date": "2026-11-18",
+      "title": "후속 집계 보도",
+      "description": "금융감독원 국회 제출 자료에 2,009명이 포함됐습니다.",
+      "sourceIds": [
+        "gopax-2026-public"
+      ]
+    }
+  ],
+  "bithumb-groupware-2026": [
+    {
+      "id": "bithumb-groupware-2026-01",
+      "date": "2026-10-29",
+      "title": "사고 공개",
+      "description": "빗썸이 사내 그룹웨어 침해를 공지했습니다.",
+      "sourceIds": [
+        "bithumb-groupware-2026-notice"
+      ]
+    },
+    {
+      "id": "bithumb-groupware-2026-02",
+      "date": "2026-11-25",
+      "title": "추가 유출 확인",
+      "description": "빗썸은 추가 유출을 확인했으나 전체 인원은 공개하지 않았습니다.",
+      "sourceIds": [
+        "bithumb-groupware-2026-public"
+      ]
+    },
+    {
+      "id": "bithumb-groupware-2026-03",
+      "date": "2026-11-18",
+      "title": "금융당국 집계 보도",
+      "description": "국회 자료에 고객과 임직원 7,159명이 포함된 것으로 보도됐습니다.",
+      "sourceIds": [
+        "mirae-asset-life-2026-scope"
+      ]
+    }
+  ],
+  "bgf-cu-parcel-2026": [
+    {
+      "id": "bgf-cu-parcel-2026-01",
+      "date": "2026-06-05",
+      "title": "사고 공개",
+      "description": "CU 편의점택배 운영사 BGF네트웍스는 외부 침해로 고객 정보가 유출된 사실을 공지했습니다.",
+      "sourceIds": [
+        "bgf-cu-parcel-2026-public"
+      ]
+    },
+    {
+      "id": "bgf-cu-parcel-2026-02",
+      "date": "2026-06-15",
+      "title": "개인정보위 조사 착수",
+      "description": "개인정보위가 유출 경위 및 피해 규모 조사에 착수했습니다.",
+      "sourceIds": [
+        "bgf-cu-parcel-2026-regulator"
+      ]
+    }
+  ],
+  "kurly-2026": [
+    {
+      "id": "kurly-2026-01",
+      "date": "2026-11-20",
+      "title": "사고 공개",
+      "description": "컬리의 제휴 마케팅 프로그램에서 큐레이터와 일부 일반 고객의 개인정보가 유출됐습니다.",
+      "sourceIds": [
+        "kurly-2026-public"
+      ]
+    }
+  ],
+  "myrealtrip-october-2026": [
+    {
+      "id": "myrealtrip-october-2026-01",
+      "date": "2026-10-28",
+      "title": "사고 공개",
+      "description": "10월 25일께 비인가 접근으로 여행자 정보가 유출됐습니다. 회사는 여권 정보와 암호화된 비밀번호가 포함됐다고 안내했습니다.",
+      "sourceIds": [
+        "myrealtrip-october-2026-public"
+      ]
+    }
+  ],
+  "myrealtrip-november-2026": [
+    {
+      "id": "myrealtrip-november-2026-01",
+      "date": "2026-11-12",
+      "title": "사고 공개",
+      "description": "11월 9일 별도 침해로 예약자와 동행자의 정보가 유출됐습니다. 회사는 관계기관 조사 중이어서 피해 인원은 공개하지 않았습니다.",
+      "sourceIds": [
+        "myrealtrip-november-2026-notice",
+        "myrealtrip-november-2026-public"
+      ]
+    }
+  ],
+  "jin-air-2026": [
+    {
+      "id": "jin-air-2026-01",
+      "date": "2026-10-29",
+      "title": "사고 공개",
+      "description": "진에어는 외부 공격으로 회원 개인정보가 유출됐다고 밝혔습니다.",
+      "sourceIds": [
+        "jin-air-2026-public"
+      ]
+    }
+  ],
+  "remember-2026": [
+    {
+      "id": "remember-2026-01",
+      "date": "2026-10-20",
+      "title": "사고 공개",
+      "description": "명함 자동입력 기능의 장애를 처리하던 중 일부 이용자의 명함이 다른 회원의 명함첩에 표시됐습니다.",
+      "sourceIds": [
+        "remember-2026-public"
+      ]
+    }
+  ],
+  "kakaowork-2026": [
+    {
+      "id": "kakaowork-2026-01",
+      "date": "2026-11-12",
+      "title": "사고 공개",
+      "description": "카카오워크 운영사 디케이테크인이 외부의 비인가 접근으로 일부 이용자 정보가 유출됐다고 밝혔습니다.",
+      "sourceIds": [
+        "kakaowork-2026-public"
+      ]
+    }
+  ],
+  "komsco-chak-2026": [
+    {
+      "id": "komsco-chak-2026-01",
+      "date": "2026-11-14",
+      "title": "사고 공개",
+      "description": "지역사랑상품권 플랫폼 착의 연계 시스템에서 비인가 개인정보 조회가 발생했습니다.",
+      "sourceIds": [
+        "komsco-chak-2026-public"
+      ]
+    }
+  ],
+  "public-prosecution-welfare-2026": [
+    {
+      "id": "public-prosecution-welfare-2026-01",
+      "date": "2026-12-06",
+      "title": "사고 공개",
+      "description": "공소청 직원 전용 복지사이트에 외부 비인가 접근이 발생해 전·현직 검사와 직원의 정보가 유출됐습니다.",
+      "sourceIds": [
+        "public-prosecution-welfare-2026-public"
+      ]
+    }
+  ],
+  "krx-kind-2026": [
+    {
+      "id": "krx-kind-2026-01",
+      "date": "2026-11-30",
+      "title": "유출 사실 공개",
+      "description": "한국거래소는 상장공시시스템에 악성코드가 삽입돼 개인정보가 유출됐다고 밝혔습니다. 금융당국과 금융보안원이 현장을 점검했습니다.",
+      "sourceIds": [
+        "samsung-securities-2026-expanded"
+      ]
+    }
+  ],
+  "socar-members-2026": [
+    {
+      "id": "socar-members-2026-01",
+      "date": "2026-10-10",
+      "title": "사고 공개",
+      "description": "쏘카의 회원 조회 기능에 비인가 접근이 발생해 일부 회원 정보가 유출됐습니다.",
+      "sourceIds": [
+        "socar-members-2026-public"
+      ]
+    },
+    {
+      "id": "socar-members-2026-02",
+      "date": "2026-10-08",
+      "title": "관계기관 신고",
+      "description": "쏘카가 개인정보보호위원회와 한국인터넷진흥원에 신고했습니다.",
+      "sourceIds": [
+        "socar-members-2026-public"
       ]
     }
   ]
