@@ -65,6 +65,10 @@ The former `.html` addresses remain as redirect pages using `_layouts/redirect.h
 - 홈 링크는 `intro_url` → `store_url` → `project_url` → 전체 목록 순으로 연결합니다. 소개 페이지가 없는 제품도 동작합니다.
 - 새 분류는 `_data/app_categories.yml`에 `id`, 한국어 기본 문구인 `label`·`description`을 추가하고 두 언어팩의 `portfolio.categories`에 번역을 등록합니다. 홈과 메뉴에는 제품이 있는 분류만 자동으로 노출됩니다.
 
+## Security Archive
+
+사건·근거자료 편집, 검증 및 수집 방법은 [아카이브 운영 문서](docs/security-archive/README.md)를 참고하세요.
+
 ## Local preview
 
 Do not open source HTML files directly from IntelliJ IDEA or Finder. Jekyll must process Liquid templates and page data before the site can render correctly.

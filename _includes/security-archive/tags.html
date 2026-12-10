@@ -1,0 +1,3 @@
+{% assign taxonomy = site.data.security_archive.taxonomy %}
+<span class="sa-badge" data-status="{{ include.incident.status }}">{{ taxonomy.statuses[include.incident.status] }}</span>
+{% for type in include.incident.incidentTypes %}<span class="sa-badge">{{ taxonomy.types[type] }}</span>{% endfor %}

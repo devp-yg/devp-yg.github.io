@@ -1,0 +1,80 @@
+---
+layout: security-archive
+archive_section: incidents
+---
+{% assign data = site.data.security_archive %}
+{% assign incident = data.incidents | where: 'id', page.record_id | first %}
+{% assign events = data.timelines[incident.id] | sort: 'date' %}
+<section class="sa-card sa-detail">
+    <div class="sa-tags">{% include security-archive/tags.html incident=incident %}<span class="sa-badge">{{ data.taxonomy.verification[incident.verificationStatus] }}</span></div>
+    <dl class="sa-facts">
+        <div><dt>피해 기관</dt><dd>{{ incident.organization | escape }}</dd></div>
+        <div><dt>산업 · 영향 국가</dt><dd>{{ data.taxonomy.industries[incident.industry] }} · {{ incident.country }}</dd></div>
+        {% assign dates = 'occurredAt,detectedAt,disclosedAt,resolvedAt' | split: ',' %}
+        {% for key in dates %}
+            <div><dt>{{ data.taxonomy.facts[key] }}</dt><dd>{{ incident[key] | default: '미확인' }}{% assign fact_ids = incident.fieldSources[key] %}{% include security-archive/citations.html ids=fact_ids %}</dd></div>
+        {% endfor %}
+        <div><dt>대표 피해 규모</dt><dd>{% include security-archive/impact.html incident=incident %} <a href="#impacts">수치 근거</a></dd></div>
+        <div><dt>유출 정보</dt><dd>{% if incident.exposedDataTypes.size > 0 %}{{ incident.exposedDataTypes | join: ', ' | escape }}{% include security-archive/citations.html ids=incident.fieldSources.exposedDataTypes %}{% else %}미확인{% endif %}</dd></div>
+        <div><dt>중요도 · 평가 근거</dt><dd>{{ incident.severity.level | escape }} · {{ incident.severity.reason | escape }}</dd></div>
+        <div><dt>최종 갱신</dt><dd>{{ incident.updatedAt }}</dd></div>
+    </dl>
+</section>
+<div class="sa-prose">
+    <section class="sa-card sa-detail">
+        <h2>핵심 요약</h2>
+        <p>{{ incident.summary | escape }}{% include security-archive/citations.html ids=incident.fieldSources.summary %}</p>
+    </section>
+    <section class="sa-card sa-detail">
+        <h2>기술적 분석</h2>
+        <h3>확인된 사실</h3>
+        {% assign fields = 'attackVector,attackMethod,affectedSystems,vulnerabilities,rootCause,threatActor' %}
+        {% include security-archive/facts.html keys=fields incident=incident %}
+        {% if incident.technicalAnalysis %}<h3>아카이브의 분석</h3><p>{{ incident.technicalAnalysis | escape }}</p>{% endif %}
+    </section>
+    <section class="sa-card sa-detail" id="impacts">
+        <h2>피해 현황</h2>
+        {% if incident.impactReports.size > 0 %}
+        <div class="sa-table-wrap" role="region" tabindex="0" aria-label="피해 수치 발표 이력">
+            <table class="sa-table">
+                <thead><tr><th scope="col">발표일 · 기관</th><th scope="col">범위</th><th scope="col">수치</th><th scope="col">상태 · 변동</th><th scope="col">근거</th></tr></thead>
+                <tbody>{% assign reports = incident.impactReports | sort: 'date' | reverse %}
+                    {% for report in reports %}
+                    <tr><td>{{ report.date }} · {{ report.publisher | escape }}</td><td>{{ report.scope | escape }}</td>
+                        <td>{% if report.approximate %}약 {% endif %}{% include security-archive/number.html value=report.value %}{{ data.taxonomy.units[report.unit] }}</td>
+                        <td>{{ data.taxonomy.certainty[report.certainty] }}{% if report.difference != nil %} · {% if report.difference > 0 %}+{% endif %}{% include security-archive/number.html value=report.difference %}{{ data.taxonomy.units[report.unit] }}{% endif %}</td>
+                        <td>{% assign single = report.sourceId | split: ' ' %}{% include security-archive/citations.html ids=single %}</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}<p>공개 자료에서 피해 수치를 확인하지 못했습니다.</p>{% endif %}
+        {% include security-archive/facts.html keys='financialDamage,serviceDisruption,secondaryImpact' incident=incident %}
+    </section>
+    <section class="sa-card sa-detail">
+        <h2>사건 진행 및 변경 이력</h2>
+        <ol class="sa-timeline">
+        {% for event in events %}
+            <li><time datetime="{{ event.date }}">{{ event.date }}</time><h3>{{ event.title | escape }}</h3>
+            <p>{{ event.description | escape }}{% include security-archive/citations.html ids=event.sourceIds %}</p></li>
+        {% endfor %}
+        </ol>
+    </section>
+    <section class="sa-card sa-detail">
+        <h2>기업 및 관계기관 대응</h2>
+        {% include security-archive/facts.html keys='responses,penalties,remediation' incident=incident %}
+    </section>
+    <section class="sa-card sa-detail">
+        <h2>보안 관점의 시사점</h2>
+        <p>{{ incident.lessons | escape }}</p>
+    </section>
+    <section class="sa-detail">
+        <h2>관련 기사 및 증빙자료</h2>
+        <div class="sa-source-grid">
+        {% for id in incident.sourceIds %}
+            {% assign document = data.sources | where: 'id', id | first %}
+            {% include security-archive/source.html source=document %}
+        {% endfor %}
+        </div>
+    </section>
+</div>

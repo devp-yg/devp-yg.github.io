@@ -1,0 +1,117 @@
+name: Security Archive
+
+on:
+  pull_request:
+    paths:
+      - '_config.yml'
+      - '_data/**'
+      - '_includes/**'
+      - '_layouts/**'
+      - 'assets/**'
+      - 'pages/**'
+      - 'scripts/security-archive/**'
+      - '.github/workflows/security-archive.yml'
+  schedule:
+    # 09:00 Asia/Seoul
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      open_review_pr:
+        description: Open a draft pull request for the candidate queue
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - name: Validate data and compile with GitHub Pages Jekyll
+        run: |
+          python3 scripts/security-archive/validate.py
+          gem install jekyll --version 3.10.0 --no-document
+          jekyll _3.10.0_ build --safe --destination "$RUNNER_TEMP/archive-root"
+          python3 scripts/security-archive/validate.py --build "$RUNNER_TEMP/archive-root"
+          jekyll _3.10.0_ build --safe --baseurl /pages-preview --destination "$RUNNER_TEMP/archive-preview"
+          python3 scripts/security-archive/validate.py --build "$RUNNER_TEMP/archive-preview" --baseurl /pages-preview
+
+  collect:
+    if: github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Collect candidate metadata
+        run: python3 scripts/security-archive/collect.py --output "$RUNNER_TEMP/security-archive/candidates.json"
+      - name: Check curated source URLs
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/security-archive"
+          python3 scripts/security-archive/check_links.py --output "$RUNNER_TEMP/security-archive/links.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: security-archive-review
+          path: ${{ runner.temp }}/security-archive/
+          retention-days: 30
+
+  draft-review:
+    if: github.event_name == 'workflow_dispatch' && inputs.open_review_pr && github.ref_name == github.event.repository.default_branch
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: security-archive-review
+          path: ${{ runner.temp }}/security-archive/
+      - name: Open draft candidate review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARCHIVE_BASE: ${{ github.event.repository.default_branch }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          incoming = Path(os.environ['RUNNER_TEMP']) / 'security-archive/candidates.json'
+          report = json.loads(incoming.read_text())
+          if report['candidates']:
+              queue = Path('docs/security-archive/candidates.json')
+              if queue.exists():
+                  previous = json.loads(queue.read_text())
+                  report['candidates'].extend(previous['candidates'])
+              queue.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+          PY
+          git add -- docs/security-archive/
+          if git diff --cached --quiet; then exit 0; fi
+          branch="codex/security-archive-review-${GITHUB_RUN_ID}"
+          existing_pr=$(gh pr list --state all --head "$branch" --json number --jq 'length')
+          if [ "$existing_pr" -gt 0 ]; then exit 0; fi
+          remote_branch=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [ -z "$remote_branch" ]; then
+            git switch -c "$branch"
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Queue security archive candidates for review'
+            git push origin "HEAD:refs/heads/$branch"
+          fi
+          cat > "$RUNNER_TEMP/security-archive-pr.md" <<'PR'
+          공개 보도자료와 RSS에서 수집한 아카이브 검토 후보입니다. 각 원문과 사건 연결을 검증한 뒤 공개 데이터를 별도 변경으로 반영해 주세요.
+          PR
+          gh pr create --draft --base "$ARCHIVE_BASE" --head "$branch" --title 'Security Archive source candidates' --body-file "$RUNNER_TEMP/security-archive-pr.md"

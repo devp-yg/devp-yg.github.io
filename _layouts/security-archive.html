@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign archive = site.data.security_archive %}
+<main id="main" class="security-archive" lang="ko">
+    <header class="sa-banner">
+        <div class="site-shell">
+            <p class="sa-brand"><a href="{{ '/security-archive/' | relative_url }}" lang="en">Korea Cybersecurity Archive</a></p>
+            <h1>{{ page.heading | default: page.title | escape }}</h1>
+            {% if page.intro %}<p class="sa-intro">{{ page.intro | escape }}</p>{% endif %}
+        </div>
+    </header>
+    <div class="site-shell sa-shell">
+        <nav class="sa-nav" aria-label="보안 아카이브">
+            {% for item in archive.taxonomy.sections %}
+                {% assign url = '/security-archive/' %}
+                {% if item[0] != 'overview' %}{% assign url = url | append: item[0] | append: '/' %}{% endif %}
+                <a href="{{ url | relative_url }}"{% if page.archive_section == item[0] %} aria-current="{% if page.record_id %}location{% else %}page{% endif %}"{% endif %}>{{ item[1] }}</a>
+            {% endfor %}
+        </nav>
+        {{ content }}
+    </div>
+</main>

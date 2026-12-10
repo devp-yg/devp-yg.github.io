@@ -8,3 +8,6 @@ _site/
 _data/privacy_apps.yml
 _drafts/privacy/
 _includes/privacy/
+
+# Local Security Archive Python cache.
+scripts/security-archive/__pycache__/

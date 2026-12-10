@@ -1,0 +1,7 @@
+{% assign fields = include.keys | split: ',' %}
+<dl class="sa-facts">
+    {% for key in fields %}
+    <div><dt>{{ site.data.security_archive.taxonomy.facts[key] }}</dt>
+        <dd>{% if include.incident[key] %}{{ include.incident[key] | escape }}{% assign fact_ids = include.incident.fieldSources[key] %}{% include security-archive/citations.html ids=fact_ids %}{% else %}미확인{% endif %}</dd></div>
+    {% endfor %}
+</dl>

@@ -1,0 +1,18 @@
+---
+layout: security-archive
+archive_section: sources
+---
+{% assign source = site.data.security_archive.sources | where: 'id', page.record_id | first %}
+{% include security-archive/source.html source=source connections=true %}
+<section class="sa-card sa-detail">
+    <h2>출처 검증 정보</h2>
+    <dl class="sa-facts">
+        <div><dt>작성자</dt><dd>{{ source.author | default: '미확인' | escape }}</dd></div>
+        <div><dt>수집일</dt><dd>{{ source.collectedAt }}</dd></div>
+        <div><dt>최종 검증일</dt><dd>{{ source.verifiedAt }}</dd></div>
+        <div><dt>신뢰 수준</dt><dd>{{ source.reliability | escape }}</dd></div>
+        <div><dt>근거 범위</dt><dd>{{ source.evidence | join: ', ' | escape }}</dd></div>
+        <div><dt>이용 조건</dt><dd>{{ source.license | default: '원문 이용 조건 참조' | escape }}</dd></div>
+        {% if source.sha256 %}<div><dt>SHA-256</dt><dd><code>{{ source.sha256 }}</code></dd></div>{% endif %}
+    </dl>
+</section>

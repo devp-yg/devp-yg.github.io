@@ -1,0 +1,51 @@
+---
+layout: security-archive
+permalink: /security-archive/
+archive_section: overview
+title: 대한민국 사이버 보안 사고 아카이브
+description: 공개 자료로 확인한 국내 사이버 보안 사고의 현황, 사건 기록 및 증빙자료입니다.
+intro: 국내 침해 사고의 공개 시점부터 피해 규모 변경, 조사 결과와 후속 조치까지 근거와 함께 기록합니다.
+---
+{% assign data = site.data.security_archive %}
+{% assign updated = '' | split: ',' %}
+{% assign changed = '' | split: ',' %}
+{% assign updated_groups = data.incidents | group_by: 'updatedAt' | sort: 'name' | reverse %}
+{% for group in updated_groups %}
+    {% assign group_items = group.items | sort: 'disclosedAt' | reverse %}
+    {% assign updated = updated | concat: group_items %}
+{% endfor %}
+{% assign registered = '' | split: ',' %}
+{% assign registered_groups = data.incidents | group_by: 'createdAt' | sort: 'name' | reverse %}
+{% for group in registered_groups %}
+    {% assign group_items = group.items | sort: 'disclosedAt' | reverse %}
+    {% assign registered = registered | concat: group_items %}
+{% endfor %}
+{% assign last_update = updated | first %}
+{% for incident in updated %}
+    {% if incident.updatedAt > incident.createdAt %}
+        {% assign changed = changed | push: incident %}
+    {% endif %}
+{% endfor %}
+{% assign investigating = data.incidents | where: 'status', 'investigating' %}
+{% assign known = 0 %}
+{% for incident in data.incidents %}{% if incident.primaryImpact %}{% assign known = known | plus: 1 %}{% endif %}{% endfor %}
+<section data-sa-overview data-url="{{ '/security-archive/data.json' | relative_url }}" aria-label="등록 현황">
+    <div class="sa-section-head">
+        <p>공개 자료 기반 아카이브 집계</p>
+        <p>최종 갱신 <time datetime="{{ last_update.updatedAt }}">{{ last_update.updatedAt }}</time> KST</p>
+    </div>
+    <dl class="sa-metrics">
+        <div><dt>등록 사건</dt><dd>{{ data.incidents.size }}</dd></div>
+        <div><dt>올해 등록</dt><dd data-kpi="year">—</dd></div>
+        <div><dt>최근 30일 등록</dt><dd data-kpi="recent">—</dd></div>
+        <div><dt>피해 수치 확인</dt><dd>{{ known }}</dd></div>
+        <div><dt>증빙자료</dt><dd>{{ data.sources.size }}</dd></div>
+        <div><dt>조사 중</dt><dd>{{ investigating.size }}</dd></div>
+    </dl>
+    <div class="sa-section-head"><h2>최근 등록</h2><a href="{{ '/security-archive/incidents/' | relative_url }}">전체 사건 →</a></div>
+    <ul class="sa-cards">{% include security-archive/cards.html incidents=registered date='createdAt' limit=3 %}</ul>
+    <div class="sa-section-head"><h2>최근 갱신</h2><a href="{{ '/security-archive/timeline/' | relative_url }}">타임라인 →</a></div>
+    <ul class="sa-cards">{% include security-archive/cards.html incidents=changed date='updatedAt' limit=3 empty='등록 이후 갱신된 사건이 아직 없습니다.' %}</ul>
+    <div class="sa-section-head"><h2>등록 사건 추이</h2><a href="{{ '/security-archive/analytics/' | relative_url }}">전체 통계 →</a></div>
+    <div class="sa-chart-grid" data-charts></div>
+</section>
