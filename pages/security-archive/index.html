@@ -29,23 +29,31 @@ intro: 2022년 5월 10일 이후 공개된 국내 사이버 보안 사고의 피
 {% assign investigating = data.incidents | where: 'status', 'investigating' %}
 {% assign known = 0 %}
 {% for incident in data.incidents %}{% if incident.primaryImpact %}{% assign known = known | plus: 1 %}{% endif %}{% endfor %}
-<section data-sa-overview data-url="{{ '/security-archive/data.json' | relative_url }}" aria-label="등록 현황">
-    <div class="sa-section-head">
-        <p>공개 자료 기반 아카이브 집계</p>
-        <p>최종 갱신 <time datetime="{{ last_update.updatedAt }}">{{ last_update.updatedAt }}</time> KST</p>
+<div data-sa-overview data-url="{{ '/security-archive/data.json' | relative_url }}">
+    <div class="sa-overview">
+        <section class="sa-recent">
+            <div class="sa-section-head"><h2>최근 등록</h2><a href="{{ '/security-archive/incidents/' | relative_url }}">전체 사건 →</a></div>
+            <ul class="sa-entries" role="list">{% include security-archive/incident-entries.html incidents=registered date='createdAt' limit=3 %}</ul>
+        </section>
+        <section class="sa-register">
+            <div class="sa-section-head"><h2>등록 현황</h2></div>
+            <dl class="sa-metrics">
+                <div><dt>등록 사건</dt><dd>{{ data.incidents.size }}</dd></div>
+                <div><dt>올해 등록</dt><dd data-kpi="year">—</dd></div>
+                <div><dt>최근 30일 등록</dt><dd data-kpi="recent">—</dd></div>
+                <div><dt>피해 수치 확인</dt><dd>{{ known }}</dd></div>
+                <div><dt>증빙자료</dt><dd>{{ data.sources.size }}</dd></div>
+                <div><dt>조사 중</dt><dd>{{ investigating.size }}</dd></div>
+            </dl>
+            {% if last_update %}<p class="sa-meta sa-updated">최종 갱신 <time datetime="{{ last_update.updatedAt }}">{{ last_update.updatedAt }}</time> KST</p>{% endif %}
+        </section>
+        <section class="sa-changes">
+            <div class="sa-section-head"><h2>최근 갱신</h2><a href="{{ '/security-archive/timeline/' | relative_url }}">타임라인 →</a></div>
+            <ul class="sa-entries" role="list">{% include security-archive/incident-entries.html incidents=changed date='updatedAt' limit=3 empty='등록 이후 갱신된 사건이 아직 없습니다.' %}</ul>
+        </section>
     </div>
-    <dl class="sa-metrics">
-        <div><dt>등록 사건</dt><dd>{{ data.incidents.size }}</dd></div>
-        <div><dt>올해 등록</dt><dd data-kpi="year">—</dd></div>
-        <div><dt>최근 30일 등록</dt><dd data-kpi="recent">—</dd></div>
-        <div><dt>피해 수치 확인</dt><dd>{{ known }}</dd></div>
-        <div><dt>증빙자료</dt><dd>{{ data.sources.size }}</dd></div>
-        <div><dt>조사 중</dt><dd>{{ investigating.size }}</dd></div>
-    </dl>
-    <div class="sa-section-head"><h2>최근 등록</h2><a href="{{ '/security-archive/incidents/' | relative_url }}">전체 사건 →</a></div>
-    <ul class="sa-cards">{% include security-archive/cards.html incidents=registered date='createdAt' limit=3 %}</ul>
-    <div class="sa-section-head"><h2>최근 갱신</h2><a href="{{ '/security-archive/timeline/' | relative_url }}">타임라인 →</a></div>
-    <ul class="sa-cards">{% include security-archive/cards.html incidents=changed date='updatedAt' limit=3 empty='등록 이후 갱신된 사건이 아직 없습니다.' %}</ul>
-    <div class="sa-section-head"><h2>등록 사건 추이</h2><a href="{{ '/security-archive/analytics/' | relative_url }}">전체 통계 →</a></div>
-    <div class="sa-chart-grid" data-charts></div>
-</section>
+    <section class="sa-trends">
+        <div class="sa-section-head"><h2>등록 사건 추이</h2><a href="{{ '/security-archive/analytics/' | relative_url }}">전체 통계 →</a></div>
+        <div class="sa-chart-grid" data-charts></div>
+    </section>
+</div>

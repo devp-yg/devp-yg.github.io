@@ -3,14 +3,14 @@ layout: default
 ---
 {% assign archive = site.data.security_archive %}
 <main id="main" class="security-archive" lang="ko">
-    <header class="sa-banner">
-        <div class="site-shell">
-            <p class="sa-brand"><a href="{{ '/security-archive/' | relative_url }}" lang="en">Korea Cybersecurity Archive</a></p>
+    <div class="site-shell sa-shell">
+        <header class="sa-heading">
+            {% unless page.archive_section == 'overview' %}
+            <p class="sa-back"><a href="{{ '/security-archive/' | relative_url }}"><span aria-hidden="true">←</span> 보안 사고 아카이브</a></p>
+            {% endunless %}
             <h1>{{ page.heading | default: page.title | escape }}</h1>
             {% if page.intro %}<p class="sa-intro">{{ page.intro | escape }}</p>{% endif %}
-        </div>
-    </header>
-    <div class="site-shell sa-shell">
+        </header>
         <nav class="sa-nav" aria-label="보안 아카이브">
             {% for item in archive.taxonomy.sections %}
                 {% assign url = '/security-archive/' %}

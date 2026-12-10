@@ -1,0 +1,16 @@
+{% for incident in include.incidents limit: include.limit %}
+    <li class="sa-entry">
+        <div class="sa-entry-meta">
+            <time class="sa-date" datetime="{{ incident[include.date] }}">{{ incident[include.date] }}</time>
+            <span>{{ incident.organization | escape }}</span>
+        </div>
+        <div class="sa-entry-body">
+            <h3><a href="{{ '/security-archive/incidents/' | append: incident.slug | append: '/' | relative_url }}">{{ incident.title | escape }}</a></h3>
+            <p>{{ incident.summary | escape }}</p>
+            <div class="sa-impact">{% include security-archive/impact.html incident=incident %}</div>
+            <div class="sa-tags">{% include security-archive/tags.html incident=incident %}</div>
+        </div>
+    </li>
+{% else %}
+    <li class="sa-empty">{{ include.empty | default: "등록된 사건이 없습니다." | escape }}</li>
+{% endfor %}

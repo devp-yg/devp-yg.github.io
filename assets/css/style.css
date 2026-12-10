@@ -567,7 +567,7 @@ button:focus-visible {
 .text-link:hover i { transform: translate(3px, -3px); }
 .page-content { min-height: 55vh; }
 
-#main:not(.home-page):not(.citybus-page):not(.movlog-page):not(.app-page) { padding: 88px 0 110px; }
+#main:not(.home-page):not(.citybus-page):not(.movlog-page):not(.app-page, .security-archive) { padding: 88px 0 110px; }
 
 header.special {
     margin: 0 auto 52px;
@@ -697,7 +697,7 @@ ul.posts > li h2 { font-size: 1.45rem; letter-spacing: -0.035em; }
 
 @media (max-width: 560px) {
     body { font-size: 15px; word-break: normal; }
-    #main:not(.home-page):not(.citybus-page):not(.movlog-page):not(.app-page) { padding: 64px 0 78px; }
+    #main:not(.home-page):not(.citybus-page):not(.movlog-page):not(.app-page, .security-archive) { padding: 64px 0 78px; }
     .footer-links { gap: 28px; }
     .footer-bottom { align-items: flex-start; flex-direction: column; gap: 6px; }
 }
