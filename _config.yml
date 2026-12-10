@@ -29,6 +29,7 @@ defaults:
       path: pages/security-archive
     values:
       i18n_key: securityArchive
+      site_name: 대한민국 사이버 보안 사고 아카이브
       styles:
         - /assets/css/pages/security-archive.css
       scripts:

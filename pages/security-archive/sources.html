@@ -6,7 +6,7 @@ heading: 기사 및 증빙자료
 title: 기사 및 증빙자료 | 대한민국 사이버 보안 사고 아카이브
 description: 관계기관 발표, 기업 공지와 관련 기사의 원문, 요약 및 연결된 사건을 검색합니다.
 ---
-<section data-sa-list="sources" data-url="{{ '/security-archive/data.json' | relative_url }}" aria-label="증빙자료 검색 및 목록">
+<section class="sa-source-list" data-sa-list="sources" data-url="{{ '/security-archive/data.json' | relative_url }}" aria-label="증빙자료 검색 및 목록">
     <form class="sa-filters sa-card" hidden>
         <label class="sa-search">제목·요약 검색 <input type="search" name="q" placeholder="예: 조사 결과"></label>
         <label>게시 연도 <select name="year"><option value="">전체</option></select></label>
@@ -17,11 +17,14 @@ description: 관계기관 발표, 기업 공지와 관련 기사의 원문, 요�
         <button type="reset">검색 조건 초기화</button>
     </form>
     {% assign sources = site.data.security_archive.sources | sort: 'publishedAt' | reverse %}
-    <div class="sa-list-toolbar">
+    <div class="sa-list-toolbar sa-section-head">
+        <h2>공개 자료</h2>
         <p data-results role="status">{{ sources.size }}개 자료</p>
-        <button type="button" data-download="json" hidden>결과 JSON</button>
-        <button type="button" data-download="csv" hidden>결과 CSV</button>
-        <a href="{{ '/security-archive/data.json' | relative_url }}" download>전체 데이터 JSON</a>
+        <div class="sa-downloads">
+            <button type="button" data-download="json" hidden>결과 JSON</button>
+            <button type="button" data-download="csv" hidden>결과 CSV</button>
+            <a href="{{ '/security-archive/data.json' | relative_url }}" download>전체 데이터 JSON</a>
+        </div>
     </div>
     <ul class="sa-source-grid">
         {% for source in sources %}<li data-record-id="{{ source.id }}">{% include security-archive/source.html source=source connections=true %}</li>{% endfor %}

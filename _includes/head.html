@@ -1,6 +1,7 @@
 {% assign document_title = page.title | default: site.title %}
 {% assign document_description = page.description | default: site.description %}
 {% assign document_language = page.lang | default: site.lang %}
+{% assign document_site_name = page.site_name | default: site.title %}
 <head>
     <meta charset="utf-8" />
     <!-- Google Tag Manager -->
@@ -25,7 +26,7 @@
     {% endif %}
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="{% if document_language == 'en' %}en_US{% else %}ko_KR{% endif %}" />
-    <meta property="og:site_name" content="{{ site.title | escape }}" />
+    <meta property="og:site_name" content="{{ document_site_name | escape }}" />
     <meta property="og:title" content="{{ document_title | escape }}" />
     <meta property="og:description" content="{{ document_description | escape }}" />
     <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}" />

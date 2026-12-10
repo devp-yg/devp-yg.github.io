@@ -19,28 +19,27 @@ description: 공개된 보안 사고를 연도, 산업, 유형, 피해 규모와
         <button type="reset">검색 조건 초기화</button>
     </form>
     {% assign incidents = data.incidents | sort: 'disclosedAt' | reverse %}
-    <div class="sa-list-toolbar">
+    <div class="sa-list-toolbar sa-section-head">
+        <h2>공개 사건</h2>
         <p data-results role="status">{{ incidents.size }}건</p>
-        <button type="button" data-download="json" hidden>결과 JSON</button>
-        <button type="button" data-download="csv" hidden>결과 CSV</button>
-        <a href="{{ '/security-archive/data.json' | relative_url }}" download>전체 데이터 JSON</a>
+        <div class="sa-downloads">
+            <button type="button" data-download="json" hidden>결과 JSON</button>
+            <button type="button" data-download="csv" hidden>결과 CSV</button>
+            <a href="{{ '/security-archive/data.json' | relative_url }}" download>전체 데이터 JSON</a>
+        </div>
     </div>
-    <div class="sa-table-wrap" role="region" aria-label="사건 결과 표" tabindex="0">
-        <table class="sa-table">
-            <thead><tr><th scope="col">공개일</th><th scope="col">기관·사건</th><th scope="col">산업·유형</th><th scope="col">피해 규모</th><th scope="col">조사 상태</th><th scope="col">근거</th><th scope="col">갱신일</th></tr></thead>
-            <tbody>
-                {% for incident in incidents %}
-                <tr data-record-id="{{ incident.id }}">
-                    <td class="sa-date">{{ incident.disclosedAt }}</td>
-                    <th scope="row"><span class="sa-meta">{{ incident.organization | escape }}</span><a href="{{ '/security-archive/incidents/' | append: incident.slug | append: '/' | relative_url }}">{{ incident.title | escape }}</a></th>
-                    <td>{{ data.taxonomy.industries[incident.industry] }}<div class="sa-tags">{% for type in incident.incidentTypes %}<span class="sa-badge">{{ data.taxonomy.types[type] }}</span>{% endfor %}</div></td>
-                    <td>{% include security-archive/impact.html incident=incident %}</td>
-                    <td><span class="sa-badge" data-status="{{ incident.status }}">{{ data.taxonomy.statuses[incident.status] }}</span></td>
-                    <td>{{ incident.sourceIds.size }}개</td><td class="sa-date">{{ incident.updatedAt }}</td>
-                </tr>
-                {% endfor %}
-            </tbody>
-        </table>
-    </div>
+    <ul class="sa-entries sa-incident-list" role="list">
+        {% for incident in incidents %}
+        <li class="sa-entry" data-record-id="{{ incident.id }}">
+            <div class="sa-entry-meta"><time datetime="{{ incident.disclosedAt }}">{{ incident.disclosedAt }}</time><span>{{ incident.organization | escape }}</span></div>
+            <div class="sa-entry-body">
+                <h3><a href="{{ '/security-archive/incidents/' | append: incident.slug | append: '/' | relative_url }}">{{ incident.title | escape }}</a></h3>
+                <p>{{ incident.summary | escape }}</p>
+                <div class="sa-list-facts"><span>{{ data.taxonomy.industries[incident.industry] }}</span><span>{% include security-archive/impact.html incident=incident %}</span><span>근거 {{ incident.sourceIds.size }}개 · 갱신 {{ incident.updatedAt }}</span></div>
+                <div class="sa-tags">{% include security-archive/tags.html incident=incident %}</div>
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
     <p data-empty class="sa-empty" hidden>조건에 맞는 사건이 없습니다.</p>
 </section>
