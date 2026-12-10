@@ -9,26 +9,30 @@ intro: 아카이브에 등록한 사건을 집계합니다. 복수 유형과 복
 ---
 <section data-sa-analytics data-url="{{ '/security-archive/data.json' | relative_url }}" aria-label="아카이브 통계">
     <p class="sa-note">피해 인원 합계에는 사건 간 중복이 있을 수 있습니다. 잠정 수치와 일부 범위의 확인치는 상세 기록에서 확인할 수 있습니다.</p>
-    <section class="sa-type-timeline" aria-labelledby="sa-type-timeline-title" data-sa-type-timeline>
-        <div class="sa-section-head"><h2 id="sa-type-timeline-title">분기별 보안 사고 유형</h2></div>
-        <div class="sa-timeline-controls">
-            <label>날짜 기준
-                <select data-sa-date-field>
-                    <option value="occurredAt">발생일</option>
-                    <option value="disclosedAt">최초 공개일</option>
-                </select>
-            </label>
-            <button type="button" data-sa-period-toggle aria-pressed="false">연도별 보기</button>
+    <section class="sa-chart-explorer" aria-labelledby="sa-chart-explorer-title">
+        <div class="sa-section-head"><h2 id="sa-chart-explorer-title">통계 그래프</h2><p>그래프를 선택해 자세히 살펴보세요.</p></div>
+        <nav class="sa-chart-menu" data-sa-chart-menu aria-label="통계 그래프 목록"></nav>
+        <div class="sa-chart-viewer" data-sa-chart-viewer aria-live="polite">
+            <section class="sa-type-timeline" aria-labelledby="sa-type-timeline-title" data-sa-type-timeline>
+                <div class="sa-section-head"><h3 id="sa-type-timeline-title">분기별 사고 유형</h3></div>
+                <div class="sa-timeline-controls">
+                    <label>날짜 기준
+                        <select data-sa-date-field>
+                            <option value="occurredAt">발생일</option>
+                            <option value="disclosedAt">최초 공개일</option>
+                        </select>
+                    </label>
+                    <button type="button" data-sa-period-toggle aria-pressed="false">연도별 보기</button>
+                </div>
+                <p class="sa-note" data-sa-timeline-status role="status"></p>
+                <div class="sa-table-wrap sa-heatmap-wrap" role="region" aria-label="연도·분기별 사고 유형" tabindex="0">
+                    <table class="sa-type-heatmap" data-sa-heatmap>
+                        <caption class="sa-sr-only">가로축은 시간순 연도와 분기, 세로축은 사고 유형이며 칸의 숫자는 사건 수입니다.</caption>
+                    </table>
+                </div>
+                <p class="sa-note">칸의 숫자는 건수입니다. 한 사건이 여러 유형에 포함될 수 있습니다. 발생일 미확인 사건은 발생일 기준 집계에 나타나지 않습니다.</p>
+            </section>
         </div>
-        <p class="sa-note" data-sa-timeline-status role="status"></p>
-        <div class="sa-table-wrap sa-heatmap-wrap" role="region" aria-label="연도·분기별 사고 유형" tabindex="0">
-            <table class="sa-type-heatmap" data-sa-heatmap>
-                <caption class="sa-sr-only">가로축은 시간순 연도와 분기, 세로축은 사고 유형이며 칸의 숫자는 사건 수입니다.</caption>
-            </table>
-        </div>
-        <p class="sa-note">칸의 숫자는 건수입니다. 한 사건이 여러 유형에 포함될 수 있습니다. 발생일 미확인 사건은 발생일 기준 집계에 나타나지 않습니다.</p>
     </section>
     <noscript><p class="sa-empty">통계를 계산하려면 JavaScript를 켜 주세요. 사건 목록과 개별 기록은 그대로 열람할 수 있습니다.</p></noscript>
-    <div class="sa-section-head sa-analytics-head"><h2>등록 데이터 분석</h2><p>사건 {{ site.data.security_archive.incidents.size }}건 · 자료 {{ site.data.security_archive.sources.size }}건</p></div>
-    <div class="sa-chart-grid" data-charts></div>
 </section>

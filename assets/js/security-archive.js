@@ -341,8 +341,441 @@
         buildTable();
     }
 
+    const svgElement = (name, attributes = {}) => {
+        const element = document.createElementNS('http://www.w3.org/2000/svg', name);
+        for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+        return element;
+    };
+
+    function barChart(title, rows, suffix = '건') {
+        const section = document.createElement('section');
+        section.className = 'sa-chart sa-chart-detail';
+        const heading = document.createElement('h3');
+        heading.textContent = title;
+        section.append(heading);
+        if (!rows.length) {
+            const note = document.createElement('p');
+            note.className = 'sa-note';
+            note.textContent = '집계에 필요한 데이터가 아직 없습니다.';
+            section.append(note);
+            return section;
+        }
+        const rowHeight = 38;
+        const width = 860;
+        const labelWidth = 290;
+        const valueWidth = 74;
+        const barWidth = width - labelWidth - valueWidth - 24;
+        const height = Math.max(220, rows.length * rowHeight + 24);
+        const maximum = Math.max(1, ...rows.map(([, value]) => value));
+        const svg = svgElement('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': title, class: 'sa-bar-svg' });
+        const svgTitle = svgElement('title');
+        svgTitle.textContent = title;
+        svg.append(svgTitle);
+        rows.forEach(([label, value, href, valueLabel], index) => {
+            const y = index * rowHeight + 22;
+            const name = svgElement(href ? 'a' : 'text', href ? { href, target: '_self' } : {});
+            if (href) name.setAttribute('aria-label', `${label} 상세 기록`);
+            const text = svgElement('text', { x: 0, y, class: 'sa-bar-label' });
+            text.textContent = label.length > 30 ? `${label.slice(0, 29)}…` : label;
+            name.append(text);
+            svg.append(name);
+            const bar = svgElement('rect', {
+                x: labelWidth, y: y - 15, width: Math.max(2, barWidth * value / maximum), height: 20,
+                rx: 2, class: 'sa-bar-mark',
+            });
+            const hint = svgElement('title');
+            hint.textContent = `${label}: ${valueLabel ?? number.format(value) + suffix}`;
+            bar.append(hint);
+            svg.append(bar);
+            const amount = svgElement('text', { x: width - valueWidth, y, class: 'sa-bar-value' });
+            amount.textContent = valueLabel ?? number.format(value) + suffix;
+            svg.append(amount);
+        });
+        section.append(svg);
+        return section;
+    }
+
+    function paretoChart(title, rows) {
+        const section = document.createElement('section');
+        section.className = 'sa-chart sa-chart-detail';
+        const heading = document.createElement('h3');
+        heading.textContent = title;
+        section.append(heading);
+        if (!rows.length) {
+            const note = document.createElement('p');
+            note.className = 'sa-note';
+            note.textContent = '집계에 필요한 데이터가 아직 없습니다.';
+            section.append(note);
+            return section;
+        }
+        const rowHeight = 38, width = 860, labelWidth = 250, barWidth = 300;
+        const lineStart = 585, lineWidth = 190, percentX = 800;
+        const height = Math.max(220, rows.length * rowHeight + 24);
+        const maximum = Math.max(1, ...rows.map(([, value]) => value));
+        const total = rows.reduce((sum, [, value]) => sum + value, 0);
+        const svg = svgElement('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': title, class: 'sa-bar-svg' });
+        const lineHeading = svgElement('text', { x: lineStart + lineWidth / 2, y: 14, 'text-anchor': 'middle', class: 'sa-axis-label' });
+        lineHeading.textContent = '누적 비율';
+        svg.append(lineHeading);
+        let cumulative = 0;
+        const linePoints = [];
+        rows.forEach(([label, value], index) => {
+            const y = index * rowHeight + 22;
+            const name = svgElement('text', { x: 0, y, class: 'sa-bar-label' });
+            name.textContent = label.length > 30 ? `${label.slice(0, 29)}…` : label;
+            const bar = svgElement('rect', { x: labelWidth, y: y - 15, width: Math.max(2, barWidth * value / maximum), height: 20, rx: 2, class: 'sa-bar-mark' });
+            const hint = svgElement('title');
+            hint.textContent = `${label}: ${number.format(value)}건`;
+            bar.append(hint);
+            const amount = svgElement('text', { x: labelWidth + Math.max(2, barWidth * value / maximum) + 6, y, class: 'sa-bar-value' });
+            amount.textContent = number.format(value);
+            svg.append(name, bar, amount);
+            cumulative += value;
+            linePoints.push([lineStart + lineWidth * cumulative / total, y - 5]);
+            const percent = svgElement('text', { x: percentX, y, class: 'sa-bar-value' });
+            percent.textContent = `${(cumulative / total * 100).toFixed(0)}%`;
+            svg.append(percent);
+        });
+        svg.append(svgElement('polyline', { points: linePoints.map(([x, y]) => `${x},${y}`).join(' '), class: 'sa-pareto-mark' }));
+        section.append(svg);
+        const note = document.createElement('p');
+        note.className = 'sa-note';
+        note.textContent = `막대는 항목별 확인 건수, 선과 오른쪽 숫자는 누적 비율입니다. 분류가 확인된 ${number.format(total)}건 기준입니다.`;
+        section.append(note);
+        return section;
+    }
+
+    function lineChart(title, points, suffix = '건') {
+        const section = document.createElement('section');
+        section.className = 'sa-chart sa-chart-detail';
+        const heading = document.createElement('h3');
+        heading.textContent = title;
+        section.append(heading);
+        if (!points.length) {
+            const note = document.createElement('p');
+            note.className = 'sa-note';
+            note.textContent = '집계에 필요한 데이터가 아직 없습니다.';
+            section.append(note);
+            return section;
+        }
+        const width = 860;
+        const height = 380;
+        const left = 58;
+        const right = 22;
+        const top = 24;
+        const bottom = 52;
+        const plotWidth = width - left - right;
+        const plotHeight = height - top - bottom;
+        const maximum = Math.max(1, ...points.map(([, value]) => value));
+        const svg = svgElement('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': title, class: 'sa-line-svg' });
+        for (let tick = 0; tick <= 4; tick += 1) {
+            const value = maximum * tick / 4;
+            const y = top + plotHeight * (1 - tick / 4);
+            svg.append(svgElement('line', { x1: left, x2: width - right, y1: y, y2: y, class: 'sa-chart-gridline' }));
+            const label = svgElement('text', { x: left - 9, y: y + 4, 'text-anchor': 'end', class: 'sa-axis-label' });
+            label.textContent = number.format(Math.round(value));
+            svg.append(label);
+        }
+        const coords = points.map(([label, value], index) => ({
+            label, value,
+            x: left + (points.length === 1 ? plotWidth / 2 : plotWidth * index / (points.length - 1)),
+            y: top + plotHeight * (1 - value / maximum),
+        }));
+        svg.append(svgElement('polyline', { points: coords.map(point => `${point.x},${point.y}`).join(' '), class: 'sa-line-mark' }));
+        coords.forEach((point, index) => {
+            const dot = svgElement('circle', { cx: point.x, cy: point.y, r: 4, class: 'sa-line-dot' });
+            const hint = svgElement('title');
+            hint.textContent = `${point.label}: ${number.format(point.value)}${suffix}`;
+            dot.append(hint);
+            svg.append(dot);
+            if (index === 0 || index === coords.length - 1 || index % Math.ceil(coords.length / 8) === 0) {
+                const label = svgElement('text', { x: point.x, y: height - 15, 'text-anchor': 'middle', class: 'sa-axis-label' });
+                label.textContent = point.label;
+                svg.append(label);
+            }
+        });
+        section.append(svg);
+        const note = document.createElement('p');
+        note.className = 'sa-note';
+        note.textContent = `월별 수록 사건 수 · 날짜 미확인 사건 제외 · 단위 ${suffix}`;
+        section.append(note);
+        return section;
+    }
+
+    function stackedChart(title, years, series) {
+        const section = document.createElement('section');
+        section.className = 'sa-chart sa-chart-detail';
+        const heading = document.createElement('h3');
+        heading.textContent = title;
+        section.append(heading);
+        if (!years.length || !series.length) {
+            const note = document.createElement('p');
+            note.className = 'sa-note';
+            note.textContent = '집계에 필요한 데이터가 아직 없습니다.';
+            section.append(note);
+            return section;
+        }
+        const width = 860, height = 390, left = 58, right = 22, top = 24, bottom = 58;
+        const plotWidth = width - left - right, plotHeight = height - top - bottom;
+        const totals = years.map(year => series.reduce((sum, item) => sum + (item.values.get(year) ?? 0), 0));
+        const maximum = Math.max(1, ...totals);
+        const colors = ['#893d2e', '#b36143', '#ce8b5f', '#d6ae80', '#968a76', '#cbc4b8'];
+        const svg = svgElement('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': title, class: 'sa-line-svg' });
+        for (let tick = 0; tick <= 4; tick += 1) {
+            const y = top + plotHeight * (1 - tick / 4);
+            const label = svgElement('text', { x: left - 9, y: y + 4, 'text-anchor': 'end', class: 'sa-axis-label' });
+            label.textContent = number.format(Math.round(maximum * tick / 4));
+            svg.append(svgElement('line', { x1: left, x2: width - right, y1: y, y2: y, class: 'sa-chart-gridline' }), label);
+        }
+        const step = plotWidth / years.length;
+        const barWidth = Math.max(8, step * .62);
+        years.forEach((year, index) => {
+            let cumulative = 0;
+            series.forEach((item, seriesIndex) => {
+                const count = item.values.get(year) ?? 0;
+                if (!count) return;
+                const y = top + plotHeight * (1 - (cumulative + count) / maximum);
+                const h = plotHeight * count / maximum;
+                const rect = svgElement('rect', { x: left + step * index + (step - barWidth) / 2, y, width: barWidth, height: h, fill: colors[seriesIndex % colors.length] });
+                const hint = svgElement('title');
+                hint.textContent = `${year}년 · ${item.label}: ${number.format(count)}건`;
+                rect.append(hint);
+                svg.append(rect);
+                cumulative += count;
+            });
+            const label = svgElement('text', { x: left + step * index + step / 2, y: height - 24, 'text-anchor': 'middle', class: 'sa-axis-label' });
+            label.textContent = year;
+            svg.append(label);
+        });
+        section.append(svg);
+        const legend = document.createElement('ul');
+        legend.className = 'sa-chart-legend';
+        series.forEach((item, index) => {
+            const entry = document.createElement('li');
+            const swatch = document.createElement('span');
+            swatch.style.backgroundColor = colors[index % colors.length];
+            swatch.setAttribute('aria-hidden', 'true');
+            entry.append(swatch, document.createTextNode(item.label));
+            legend.append(entry);
+        });
+        section.append(legend);
+        const note = document.createElement('p');
+        note.className = 'sa-note';
+        note.textContent = '공개 연도 기준 · 한 사건이 여러 유형에 포함될 수 있습니다. 상위 유형 5개와 나머지를 합쳐 표시합니다.';
+        section.append(note);
+        return section;
+    }
+
+    function donutChart(title, rows) {
+        const section = document.createElement('section');
+        section.className = 'sa-chart sa-chart-detail';
+        const heading = document.createElement('h3');
+        heading.textContent = title;
+        section.append(heading);
+        if (!rows.length) {
+            const note = document.createElement('p');
+            note.className = 'sa-note';
+            note.textContent = '집계에 필요한 데이터가 아직 없습니다.';
+            section.append(note);
+            return section;
+        }
+        const total = rows.reduce((sum, row) => sum + row[1], 0);
+        const colors = ['#893d2e', '#b36143', '#ce8b5f', '#d6ae80', '#968a76', '#cbc4b8'];
+        const svg = svgElement('svg', { viewBox: '0 0 360 260', role: 'img', 'aria-label': title, class: 'sa-donut-svg' });
+        const radius = 82, circumference = 2 * Math.PI * radius;
+        let offset = 0;
+        rows.forEach((row, index) => {
+            const portion = row[1] / total;
+            const circle = svgElement('circle', {
+                cx: 130, cy: 130, r: radius, fill: 'none', stroke: colors[index % colors.length],
+                'stroke-width': 38, 'stroke-dasharray': `${portion * circumference} ${circumference}`,
+                'stroke-dashoffset': -offset, transform: 'rotate(-90 130 130)',
+            });
+            const hint = svgElement('title');
+            hint.textContent = `${row[0]}: ${number.format(row[1])}건 (${(portion * 100).toFixed(1)}%)`;
+            circle.append(hint);
+            svg.append(circle);
+            offset += portion * circumference;
+        });
+        const center = svgElement('text', { x: 130, y: 126, 'text-anchor': 'middle', class: 'sa-donut-total' });
+        center.textContent = number.format(total);
+        const centerLabel = svgElement('text', { x: 130, y: 148, 'text-anchor': 'middle', class: 'sa-axis-label' });
+        centerLabel.textContent = '사건';
+        svg.append(center, centerLabel);
+        section.append(svg);
+        const legend = document.createElement('ul');
+        legend.className = 'sa-chart-legend sa-chart-legend-donut';
+        rows.forEach((row, index) => {
+            const entry = document.createElement('li');
+            const swatch = document.createElement('span');
+            swatch.style.backgroundColor = colors[index % colors.length];
+            swatch.setAttribute('aria-hidden', 'true');
+            entry.append(swatch, document.createTextNode(`${row[0]} · ${number.format(row[1])}건 (${(row[1] / total * 100).toFixed(1)}%)`));
+            legend.append(entry);
+        });
+        section.append(legend);
+        const note = document.createElement('p');
+        note.className = 'sa-note';
+        note.textContent = '상위 산업 5개와 나머지를 합쳐 표시합니다.';
+        section.append(note);
+        return section;
+    }
+
+    function scatterChart(title, incidents, linkFor) {
+        const section = document.createElement('section');
+        section.className = 'sa-chart sa-chart-detail';
+        const heading = document.createElement('h3');
+        heading.textContent = title;
+        section.append(heading);
+        const points = incidents.filter(incident => people(incident) > 0 && incident.disclosedAt);
+        if (!points.length) {
+            const note = document.createElement('p');
+            note.className = 'sa-note';
+            note.textContent = '집계에 필요한 데이터가 아직 없습니다.';
+            section.append(note);
+            return section;
+        }
+        const width = 860, height = 390, left = 74, right = 28, top = 26, bottom = 58;
+        const plotWidth = width - left - right, plotHeight = height - top - bottom;
+        const years = points.map(incident => Number(incident.disclosedAt.slice(0, 4)));
+        const minYear = Math.min(...years), maxYear = Math.max(...years);
+        const maxLog = Math.max(6, ...points.map(incident => Math.log10(people(incident))));
+        const svg = svgElement('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': title, class: 'sa-line-svg' });
+        [1, 10, 100, 1000, 10000, 100000, 1000000].filter(value => Math.log10(value) <= maxLog).forEach(value => {
+            const y = top + plotHeight * (1 - Math.log10(value) / maxLog);
+            svg.append(svgElement('line', { x1: left, x2: width - right, y1: y, y2: y, class: 'sa-chart-gridline' }));
+            const label = svgElement('text', { x: left - 10, y: y + 4, 'text-anchor': 'end', class: 'sa-axis-label' });
+            label.textContent = number.format(value);
+            svg.append(label);
+        });
+        for (let year = minYear; year <= maxYear; year += 1) {
+            const x = left + plotWidth * (maxYear === minYear ? .5 : (year - minYear) / (maxYear - minYear));
+            const label = svgElement('text', { x, y: height - 24, 'text-anchor': 'middle', class: 'sa-axis-label' });
+            label.textContent = String(year);
+            svg.append(svgElement('line', { x1: x, x2: x, y1: top, y2: top + plotHeight, class: 'sa-chart-gridline' }), label);
+        }
+        points.forEach(incident => {
+            const x = left + plotWidth * (maxYear === minYear ? .5 : (Number(incident.disclosedAt.slice(0, 4)) - minYear) / (maxYear - minYear));
+            const y = top + plotHeight * (1 - Math.log10(people(incident)) / maxLog);
+            const dot = svgElement('a', { href: linkFor(incident), target: '_self' });
+            dot.append(svgElement('circle', { cx: x, cy: y, r: 5, class: 'sa-scatter-dot' }));
+            const hint = svgElement('title');
+            hint.textContent = `${incident.organization} · ${incident.title}: ${number.format(people(incident))}명`;
+            dot.append(hint);
+            svg.append(dot);
+        });
+        section.append(svg);
+        const note = document.createElement('p');
+        note.className = 'sa-note';
+        note.textContent = `최초 공개 연도와 대표 피해 인원 비교 · 피해 인원 단위가 확인된 사건 ${number.format(points.length)}건 · 세로축 로그 눈금`;
+        section.append(note);
+        return section;
+    }
+
+    function setupAnalyticsExplorer({ incidents, taxonomy }) {
+        const root = page.querySelector('[data-sa-chart-menu]');
+        const viewer = page.querySelector('[data-sa-chart-viewer]');
+        if (!root || !viewer) return;
+        const incidentBase = new URL('incidents/', new URL('.', new URL(page.dataset.url, location.href)));
+        const linkFor = (incident) => new URL(incident.slug + '/', incidentBase).href;
+        const groupedRows = (values, labels = {}) => grouped(values, labels).map(([label, count]) => [label, count]);
+        const monthCounts = new Map();
+        for (const incident of incidents) {
+            if (incident.disclosedAt) {
+                const month = incident.disclosedAt.slice(0, 7);
+                monthCounts.set(month, (monthCounts.get(month) ?? 0) + 1);
+            }
+        }
+        const monthKeys = [...monthCounts.keys()].sort(order.compare);
+        const monthly = [];
+        if (monthKeys.length) {
+            const first = monthKeys[0].split('-').map(Number);
+            const last = monthKeys.at(-1).split('-').map(Number);
+            const cursor = new Date(Date.UTC(first[0], first[1] - 1, 1));
+            const end = Date.UTC(last[0], last[1] - 1, 1);
+            while (cursor.getTime() <= end) {
+                const month = `${cursor.getUTCFullYear()}-${String(cursor.getUTCMonth() + 1).padStart(2, '0')}`;
+                monthly.push([month, monthCounts.get(month) ?? 0]);
+                cursor.setUTCMonth(cursor.getUTCMonth() + 1);
+            }
+        }
+        const yearSet = [...new Set(incidents.map(incident => incident.disclosedAt?.slice(0, 4)).filter(Boolean))].sort(order.compare);
+        const typeTotals = grouped(incidents.flatMap(incident => incident.incidentTypes)).slice(0, 5).map(([key]) => key);
+        const otherTypes = incidents.flatMap(incident => incident.incidentTypes).filter(key => !typeTotals.includes(key));
+        const typeSeries = [...typeTotals.map(key => ({
+            label: taxonomy.types[key] ?? key,
+            values: new Map(yearSet.map(year => [year, incidents.filter(incident => incident.disclosedAt?.startsWith(year) && incident.incidentTypes.includes(key)).length])),
+        }))];
+        if (otherTypes.length) typeSeries.push({
+            label: '그 외 유형',
+            values: new Map(yearSet.map(year => [year, incidents.filter(incident => incident.disclosedAt?.startsWith(year)).reduce((sum, incident) => sum + incident.incidentTypes.filter(key => !typeTotals.includes(key)).length, 0)])),
+        });
+        const peopleIncidents = incidents.filter(incident => people(incident) !== null)
+            .sort((a, b) => people(b) - people(a));
+        const impactRows = peopleIncidents.slice(0, 12).map(incident => [
+            `${incident.organization} · ${incident.title}`,
+            people(incident), linkFor(incident), `${number.format(people(incident))}명`,
+        ]);
+        const penaltyRows = incidents.flatMap(incident => incident.penaltyReports.map(report => [
+            `${incident.organization} · ${report.publisher} (${report.date})`, report.amount,
+            linkFor(incident), `${number.format(report.amount)}원`,
+        ])).sort((a, b) => b[1] - a[1]).slice(0, 12);
+        const dateDelayRows = (start, end) => incidents.filter(incident => incident[start] && incident[end] && incident[start] <= incident[end])
+            .map(incident => [incident.title, (Date.parse(incident[end]) - Date.parse(incident[start])) / 86400000, linkFor(incident)])
+            .sort((a, b) => b[1] - a[1]).slice(0, 12)
+            .map(([label, value, href]) => [label, value, href, `${number.format(value)}일`]);
+        const delayDistribution = (start, end) => {
+            const buckets = [['1일 이내', 0], ['2–7일', 0], ['8–30일', 0], ['31–90일', 0], ['91–365일', 0], ['1년 초과', 0]];
+            incidents.filter(incident => incident[start] && incident[end] && incident[start] <= incident[end]).forEach(incident => {
+                const days = (Date.parse(incident[end]) - Date.parse(incident[start])) / 86400000;
+                const index = days <= 1 ? 0 : days <= 7 ? 1 : days <= 30 ? 2 : days <= 90 ? 3 : days <= 365 ? 4 : 5;
+                buckets[index][1] += 1;
+            });
+            return buckets.filter(([, count]) => count > 0);
+        };
+        const industries = grouped(incidents.map(incident => incident.industry), taxonomy.industries);
+        const industryTop = industries.slice(0, 5);
+        if (industries.length > 5) industryTop.push(['그 외 산업', industries.slice(5).reduce((sum, [, count]) => sum + count, 0)]);
+        const chartItems = [
+            { title: '분기별 사고 유형 히트맵', render: () => page.querySelector('[data-sa-type-timeline]') },
+            { title: '월별 최초 공개 추이', render: () => lineChart('월별 최초 공개 추이', monthly, '건') },
+            { title: '연도별 유형 누적 막대', render: () => stackedChart('연도별 사고 유형 누적 건수', yearSet, typeSeries) },
+            { title: '산업별 사고 분포', render: () => barChart('산업별 사고 분포', groupedRows(incidents.map(({ industry }) => industry), taxonomy.industries)) },
+            { title: '산업 구성 도넛 그래프', render: () => donutChart('산업 구성 비율', industryTop) },
+            { title: '피해 인원 산포도', render: () => scatterChart('피해 인원과 최초 공개 연도', incidents, linkFor) },
+            { title: '사고 유형별 발생 건수', render: () => barChart('사고 유형별 발생 건수 · 중복 집계', groupedRows(incidents.flatMap(({ incidentTypes }) => incidentTypes), taxonomy.types)) },
+            { title: '공격 경로 파레토', render: () => paretoChart('공격 경로 파레토 · 확인 사례', groupedRows(incidents.map(({ vectorCategory }) => vectorCategory))) },
+            { title: '근본 원인 파레토', render: () => paretoChart('근본 원인 파레토 · 확인 사례', groupedRows(incidents.map(({ causeCategory }) => causeCategory))) },
+            { title: '유출 정보 유형', render: () => barChart('유출 정보 유형 · 한 사건에 여러 항목 포함 가능', groupedRows(incidents.flatMap(({ exposedDataTypes }) => exposedDataTypes))) },
+            { title: '피해 인원 상위 사건', render: () => barChart('피해 인원 상위 사건 · 대표 수치', impactRows, '명') },
+            { title: '발생부터 인지까지 분포', render: () => barChart('발생부터 인지까지 걸린 기간 분포', delayDistribution('occurredAt', 'detectedAt'), '건') },
+            { title: '인지부터 공개까지 분포', render: () => barChart('인지부터 공개까지 걸린 기간 분포', delayDistribution('detectedAt', 'disclosedAt'), '건') },
+            { title: '인지 지연이 긴 사례', render: () => barChart('발생부터 인지까지 걸린 기간 · 확인된 사례', dateDelayRows('occurredAt', 'detectedAt'), '일') },
+            { title: '과징금 상위 사례', render: () => barChart('의결 과징금 상위 사례 · 처분 내역 기준', penaltyRows, '원') },
+            { title: '조사 상태', render: () => barChart('조사 상태별 사건 수', groupedRows(incidents.map(({ status }) => status), taxonomy.statuses)) },
+        ];
+        chartItems.forEach((item, index) => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'sa-chart-choice';
+            button.textContent = `${String(index + 1).padStart(2, '0')} · ${item.title}`;
+            button.setAttribute('aria-pressed', String(index === 0));
+            button.addEventListener('click', () => {
+                for (const choice of root.querySelectorAll('button')) choice.setAttribute('aria-pressed', String(choice === button));
+                const view = item.render();
+                viewer.replaceChildren(view);
+            });
+            root.append(button);
+        });
+        setupTypeTimeline(incidents, taxonomy);
+    }
+
     function showCharts({ incidents, taxonomy }) {
         const overview = page.hasAttribute('data-sa-overview');
+        if (!overview) {
+            setupAnalyticsExplorer({ incidents, taxonomy });
+            return;
+        }
         const full = page.querySelector('[data-charts]');
         const comparePeople = incidents.filter((incident) => people(incident) !== null)
             .sort((a, b) => people(b) - people(a));
@@ -353,7 +786,6 @@
                 + (report.certainty === 'provisional' ? ' · 잠정' : '');
             return [incident.title + ' (' + report.scope + ')', report.value, new URL(incident.slug + '/', incidentBase), label];
         });
-        setupTypeTimeline(incidents, taxonomy);
         const byMonth = (field) => grouped(incidents.map((incident) => incident[field]?.slice(0, 7)), {}, true);
         full.append(
             chart('연도별 최초 공개', grouped(incidents.map(({ disclosedAt }) => disclosedAt.slice(0, 4)), {}, true)),
