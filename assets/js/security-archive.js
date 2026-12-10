@@ -361,9 +361,9 @@
             return section;
         }
         const rowHeight = 38;
-        const width = 860;
+        const width = 960;
         const labelWidth = 290;
-        const valueWidth = 74;
+        const valueWidth = 160;
         const barWidth = width - labelWidth - valueWidth - 24;
         const height = Math.max(220, rows.length * rowHeight + 24);
         const maximum = Math.max(1, ...rows.map(([, value]) => value));
@@ -373,12 +373,17 @@
         svg.append(svgTitle);
         rows.forEach(([label, value, href, valueLabel], index) => {
             const y = index * rowHeight + 22;
-            const name = svgElement(href ? 'a' : 'text', href ? { href, target: '_self' } : {});
-            if (href) name.setAttribute('aria-label', `${label} 상세 기록`);
             const text = svgElement('text', { x: 0, y, class: 'sa-bar-label' });
-            text.textContent = label.length > 30 ? `${label.slice(0, 29)}…` : label;
-            name.append(text);
-            svg.append(name);
+            const characters = Array.from(label);
+            text.textContent = characters.length > 18 ? `${characters.slice(0, 17).join('')}…` : label;
+            text.setAttribute('aria-label', label);
+            if (href) {
+                const link = svgElement('a', { href, target: '_self', 'aria-label': `${label} 상세 기록` });
+                link.append(text);
+                svg.append(link);
+            } else {
+                svg.append(text);
+            }
             const bar = svgElement('rect', {
                 x: labelWidth, y: y - 15, width: Math.max(2, barWidth * value / maximum), height: 20,
                 rx: 2, class: 'sa-bar-mark',
