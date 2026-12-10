@@ -216,6 +216,7 @@
         const periodToggle = root.querySelector('[data-sa-period-toggle]');
         const status = root.querySelector('[data-sa-timeline-status]');
         const table = root.querySelector('[data-sa-heatmap]');
+        const caption = table.querySelector('caption');
         const start = '2022-05-10';
         const lastDate = incidents.reduce((latest, incident) =>
             incident.disclosedAt > latest ? incident.disclosedAt : latest, start);
@@ -320,8 +321,8 @@
                 }
             }
 
-            table.replaceChildren(header, body);
-            table.querySelector('caption').textContent = annual
+            table.replaceChildren(caption, header, body);
+            caption.textContent = annual
                 ? '가로축은 시간순 연도, 세로축은 사고 유형이며 칸의 숫자는 사건 수입니다.'
                 : '가로축은 시간순 연도와 분기, 세로축은 사고 유형이며 칸의 숫자는 사건 수입니다.';
             periodToggle.textContent = annual ? '분기별 보기' : '연도별 보기';
