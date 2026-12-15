@@ -27,20 +27,9 @@ python3 scripts/security-archive/validate.py --build _site
 
 GitHub Pages에서 쓰는 Jekyll 버전으로 실행하거나 `Security Archive` Actions 검사를 확인합니다. `--generate`는 자료에 대응하는 상세 페이지 front matter를 갱신합니다. 누락되거나 오래된 경로와 연결을 검사합니다. 사건 URL은 검색·인용에 쓰이므로 식별자를 유지합니다. 공개 URL을 변경해야 할 때는 기존 주소에 리디렉션을 둡니다.
 
-## 매일 수집 및 편집 검토
+## 자동 검증
 
-GitHub Actions의 `Security Archive`에는 오전 9시 KST 예약 실행과 수동 실행이 있습니다. 예약 워크플로는 기본 브랜치에 반영된 뒤 동작합니다. GitHub 큐 상황에 따라 시작이 지연될 수 있습니다.
-
-- 정책브리핑 공식 공개 목록과 연합뉴스TV RSS에서 제목, 날짜, 발행처, URL을 수집합니다. URL 정규화로 이미 등록된 출처와 중복 후보를 줄이고, 제목의 기관명과 태그로 기존 사건을 제안합니다. 자료의 사실성이나 사건 일치 여부는 편집자가 판단합니다.
-- `security-archive-review` 실행 산출물에서 후보 목록과 출처 링크 상태를 내려받을 수 있습니다. 수집 오류는 Actions 로그 및 `collectionFailures`에 남습니다. 수집 워크플로는 공개 사건 데이터에 쓰기 작업을 하지 않습니다.
-- 기본 브랜치에서 수동 실행할 때 `open_review_pr`를 선택하면 검토 대기열 변경을 담은 초안 PR을 엽니다. 이 기능에는 저장소의 Actions 설정에서 GitHub Actions의 PR 생성 허용이 필요합니다. 해당 옵션을 쓰지 않아도 산출물에서 후보를 검토할 수 있습니다. 후보가 없으면 브랜치나 PR을 생성하지 않습니다.
-- 승인한 자료는 데이터 편집 절차에 따라 별도 검토 PR로 반영합니다. 주 브랜치에 병합되면 기존 GitHub Pages 배포가 처리합니다. 공개 요약은 근거를 읽고 작성합니다. 현재 수집에는 AI API 키가 필요하지 않습니다.
-- 외부 링크의 HTTP 응답과 본문, 사건 정보가 일치하는지 확인합니다. 요청 제한 또는 서버 오류는 실패와 구분해 기록합니다. 자동 링크 상태 결과는 기존 사건 출처의 검증을 덮어쓰지 않습니다.
-
-```sh
-python3 scripts/security-archive/collect.py --output /tmp/security-archive-candidates.json
-python3 scripts/security-archive/check_links.py --output /tmp/security-archive-links.json
-```
+GitHub Actions의 `Security Archive`는 아카이브 관련 파일을 바꾸는 pull request에서 데이터 연결과 필드를 검증하고, GitHub Pages용 Jekyll 빌드를 확인합니다. 외부 사이트를 주기적으로 수집하거나 출처 링크를 자동 점검하지는 않습니다. 새 사건은 편집자가 공개 근거를 확인해 데이터에 반영합니다.
 
 ## 초기 범위와 확장
 

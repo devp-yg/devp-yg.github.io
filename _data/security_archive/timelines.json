@@ -1740,5 +1740,115 @@
         "socar-members-2026-public"
       ]
     }
+  ],
+  "lotte-on-2026": [
+    {
+      "id": "lotte-on-2026-01",
+      "date": "2026-12-05",
+      "title": "불법 로그인 및 정보 유출",
+      "description": "사고 발생일은 12월 5일이며, 롯데온은 12월 7일께 인지하고 관계기관에 신고했다고 밝혔습니다.",
+      "sourceIds": [
+        "lotte-on-2026-yna"
+      ]
+    }
+  ],
+  "coway-mobile-order-2026": [
+    {
+      "id": "coway-mobile-order-2026-01",
+      "date": "2026-12-08",
+      "title": "비정상 조회 및 고객정보 유출",
+      "description": "공격자가 판매인 정상 조회처럼 위장해 고객 목록을 수집했습니다.",
+      "sourceIds": [
+        "coway-mobile-order-2026-yna"
+      ]
+    }
+  ],
+  "kct-tplus-2026": [
+    {
+      "id": "kct-tplus-2026-01",
+      "date": "2026-12-04",
+      "title": "홈페이지 회원정보 유출 확인",
+      "description": "회사는 12월 7일 로그 분석으로 12월 4일 비인가 접근과 개인정보 유출을 확인했다고 밝혔습니다.",
+      "sourceIds": [
+        "kct-tplus-2026-etnews"
+      ]
+    }
+  ],
+  "mfds-openapi-2026": [
+    {
+      "id": "mfds-openapi-2026-01",
+      "date": "2026-12-08",
+      "title": "오픈 API 개인정보 노출 확인",
+      "description": "식약처는 오픈 API 자료의 처분사유에 개인정보가 포함되어 민간 플랫폼을 통해 공개된 사실을 확인했습니다.",
+      "sourceIds": [
+        "mfds-openapi-2026-notice"
+      ]
+    }
+  ],
+  "isu-recruitment-2026": [
+    {
+      "id": "isu-recruitment-2026-01",
+      "date": "2026-11-27",
+      "title": "채용 솔루션 공격 및 지원자 정보 노출",
+      "description": "보도에 따르면 채용 솔루션 공격 후 일부 첨부파일명 개인정보가 노출돼 지원자에게 통지했습니다.",
+      "sourceIds": [
+        "isu-recruitment-2026-ceoscore"
+      ]
+    }
+  ],
+  "bgf-cu-callcenter-2026": [
+    {
+      "id": "bgf-cu-callcenter-2026-01",
+      "date": "2026-12-02",
+      "title": "고객센터 정보 유출 추정",
+      "description": "BGF리테일은 외부 IP 침입과 포렌식 조사 후 고객센터 문의자 정보 497건의 유출을 확인했다고 밝혔습니다.",
+      "sourceIds": [
+        "bgf-cu-callcenter-2026-yna"
+      ]
+    }
+  ],
+  "kia-shop-2026": [
+    {
+      "id": "kia-shop-2026-01",
+      "date": "2026-12-04",
+      "title": "기아샵 데이터베이스 접근 및 반출",
+      "description": "외부인이 클라우드 사업자 서버 운영 설비를 통해 기아샵 서버에 접근해 개인정보를 추출하고 외부로 반출했습니다.",
+      "sourceIds": [
+        "kia-shop-2026-newsis"
+      ]
+    }
+  ],
+  "pulmuone-shop-2026": [
+    {
+      "id": "pulmuone-shop-2026-01",
+      "date": "2026-12-09",
+      "title": "고객정보 무단 조회 확인",
+      "description": "풀무원은 12월 9일 외부 불법 시스템 접근으로 고객 정보가 무단 조회된 사실을 확인했고 12일 공지했습니다.",
+      "sourceIds": [
+        "pulmuone-shop-2026-yna"
+      ]
+    }
+  ],
+  "nice-info-2026": [
+    {
+      "id": "nice-info-2026-01",
+      "date": "2026-12-09",
+      "title": "가맹점·단말기 관리 시스템 비정상 접근",
+      "description": "외부인이 12월 9일 밤부터 두 시스템에 접근했고 나이스정보통신은 10일 오전 침해를 확인했습니다.",
+      "sourceIds": [
+        "nice-info-2026-digitaltoday"
+      ]
+    }
+  ],
+  "hanmi-group-2026": [
+    {
+      "id": "hanmi-group-2026-01",
+      "date": "2026-12-10",
+      "title": "개인정보 포함 문서 외부 유출",
+      "description": "세 회사는 12월 10일 외부 비인가 접근으로 개인정보가 담긴 문서가 유출됐다고 발표했으며 개인별 범위를 조사하고 있습니다.",
+      "sourceIds": [
+        "hanmi-group-2026-yna"
+      ]
+    }
   ]
 }

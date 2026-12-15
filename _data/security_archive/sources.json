@@ -4978,5 +4978,333 @@
     "license": "원문 페이지의 이용·재배포 조건 참조",
     "linkStatus": "available",
     "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "lotte-on-2026-yna",
+    "incidentIds": [
+      "lotte-on-2026"
+    ],
+    "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-10",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261210140051030?section=industry%2Fall",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261210140051030?section=industry%2Fall",
+    "sourceType": "news",
+    "summary": "회사 발표를 인용해 불법 로그인, 유출 대상과 정보 항목, 대응을 보도했습니다.",
+    "keyFindings": [
+      "개인회원 약 714만 명",
+      "CI만 유출된 회원 약 336만 명, 다른 정보도 함께 유출된 회원 약 378만 명",
+      "공동현관 비밀번호와 환불계좌 등 항목 포함"
+    ],
+    "evidence": [
+      "개인회원 약 714만 명",
+      "CI만 유출된 회원 약 336만 명, 다른 정보도 함께 유출된 회원 약 378만 명",
+      "공동현관 비밀번호와 환불계좌 등 항목 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "coway-mobile-order-2026-yna",
+    "incidentIds": [
+      "coway-mobile-order-2026"
+    ],
+    "title": "코웨이 고객 7만8천명 정보 유출…경로 즉각 차단·피해 예방",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-10",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://www.yna.co.kr/amp/view/AKR20261210140400030",
+    "canonicalUrl": "https://www.yna.co.kr/amp/view/AKR20261210140400030",
+    "sourceType": "news",
+    "summary": "회사 공지를 인용해 판매인용 주문 시스템의 인증 취약점, 피해 규모와 항목을 보도했습니다.",
+    "keyFindings": [
+      "고객 약 7만8천 명",
+      "유출 기간 12월 8일 02:13경~12월 9일 00:44경",
+      "약 900명은 추가 결제 관련 정보 포함"
+    ],
+    "evidence": [
+      "고객 약 7만8천 명",
+      "유출 기간 12월 8일 02:13경~12월 9일 00:44경",
+      "약 900명은 추가 결제 관련 정보 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "kct-tplus-2026-etnews",
+    "incidentIds": [
+      "kct-tplus-2026"
+    ],
+    "title": "알뜰폰 티플러스, 고객 1234명 개인정보 유출",
+    "publisher": "전자신문",
+    "author": null,
+    "publishedAt": "2026-12-10",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://m.etnews.com/20261210000496",
+    "canonicalUrl": "https://m.etnews.com/20261210000496",
+    "sourceType": "news",
+    "summary": "한국케이블텔레콤의 공지를 인용해 티플러스 홈페이지 회원 유출 범위를 보도했습니다.",
+    "keyFindings": [
+      "회원 1,234명",
+      "홈페이지 계정·연락처 등 개인정보 유출",
+      "알뜰폰 개통 관련 정보는 대상에서 제외"
+    ],
+    "evidence": [
+      "회원 1,234명",
+      "홈페이지 계정·연락처 등 개인정보 유출",
+      "알뜰폰 개통 관련 정보는 대상에서 제외"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "mfds-openapi-2026-notice",
+    "incidentIds": [
+      "mfds-openapi-2026"
+    ],
+    "title": "개인정보 노출에 대한 사과문",
+    "publisher": "식품의약품안전처",
+    "author": null,
+    "publishedAt": "2026-12-10",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://data.mfds.go.kr/blbd/2/98",
+    "canonicalUrl": "https://data.mfds.go.kr/blbd/2/98",
+    "sourceType": "notice",
+    "summary": "식약처가 오픈 API에서 성명·소속 정보가 노출된 경위와 조치를 공지했습니다.",
+    "keyFindings": [
+      "개인정보 118건이 민간 플랫폼을 통해 공개",
+      "위반내용 컬럼 삭제 및 민간 플랫폼 게시 내용 비공개"
+    ],
+    "evidence": [
+      "개인정보 118건이 민간 플랫폼을 통해 공개",
+      "위반내용 컬럼 삭제 및 민간 플랫폼 게시 내용 비공개"
+    ],
+    "reliability": "관계기관 1차 자료 · 공지 시점에 확인한 범위",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "isu-recruitment-2026-ceoscore",
+    "incidentIds": [
+      "isu-recruitment-2026"
+    ],
+    "title": "대기업 입사지원자 개인정보 노출…이수시스템 채용 서비스 중단",
+    "publisher": "CEO스코어데일리",
+    "author": null,
+    "publishedAt": "2026-12-10",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://m.ceoscoredaily.com/page/view/2026120909050915633",
+    "canonicalUrl": "https://m.ceoscoredaily.com/page/view/2026120909050915633",
+    "sourceType": "news",
+    "summary": "이수시스템의 설명을 인용해 채용솔루션 공격, 개인정보 노출과 고객사 서비스 중단을 보도했습니다.",
+    "keyFindings": [
+      "공격 시작 11월 27일, 사고 인지 12월 1일로 보도",
+      "첨부파일명에 포함된 일부 개인정보가 노출됐다고 회사가 설명",
+      "고객사 채용 서비스 일부 중단"
+    ],
+    "evidence": [
+      "공격 시작 11월 27일, 사고 인지 12월 1일로 보도",
+      "첨부파일명에 포함된 일부 개인정보가 노출됐다고 회사가 설명",
+      "고객사 채용 서비스 일부 중단"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "bgf-cu-callcenter-2026-yna",
+    "incidentIds": [
+      "bgf-cu-callcenter-2026"
+    ],
+    "title": "CU 고객센터 해킹에 이름·전화번호 등 개인정보 497건 유출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-11",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261211127100030?section=issue%2Findex",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261211127100030?section=issue%2Findex",
+    "sourceType": "news",
+    "summary": "BGF리테일 공지를 인용해 CU 고객센터 침해 및 유출 항목·건수를 보도했습니다.",
+    "keyFindings": [
+      "총 497건",
+      "성명 330건, 휴대전화번호 44건, 이메일 156건(항목별 중복 있음)",
+      "멤버십 정보와 별도 시스템"
+    ],
+    "evidence": [
+      "총 497건",
+      "성명 330건, 휴대전화번호 44건, 이메일 156건(항목별 중복 있음)",
+      "멤버십 정보와 별도 시스템"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "kia-shop-2026-newsis",
+    "incidentIds": [
+      "kia-shop-2026"
+    ],
+    "title": "NHN클라우드 해킹 여파…기아샵 고객 90만명 개인정보 유출",
+    "publisher": "뉴시스",
+    "author": null,
+    "publishedAt": "2026-12-11",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://www.newsis.com/view/NISX20261211_0003906068",
+    "canonicalUrl": "https://www.newsis.com/view/NISX20261211_0003906068",
+    "sourceType": "news",
+    "summary": "NHN커머스 공지를 인용해 기아샵 서버 접근 및 고객 데이터 외부 반출을 보도했습니다.",
+    "keyFindings": [
+      "고객 약 90만 명",
+      "DB에서 12월 4일 정보 추출, 4~5일 외부 반출",
+      "회원정보 및 차대번호·차량번호·계약번호 포함"
+    ],
+    "evidence": [
+      "고객 약 90만 명",
+      "DB에서 12월 4일 정보 추출, 4~5일 외부 반출",
+      "회원정보 및 차대번호·차량번호·계약번호 포함"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "pulmuone-shop-2026-yna",
+    "incidentIds": [
+      "pulmuone-shop-2026"
+    ],
+    "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-12",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261212033451030?section=issue%2Feconomy",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261212033451030?section=issue%2Feconomy",
+    "sourceType": "news",
+    "summary": "샵풀무원 공지를 인용해 사고 시점, 피해 규모와 정보 항목을 보도했습니다.",
+    "keyFindings": [
+      "고객 약 57만 명",
+      "일반 회원 약 16만2천 명, 선물하기 고객 약 1만4천 명, 휴면회원 약 39만3천 명 포함",
+      "공동현관 비밀번호 등 9개 항목"
+    ],
+    "evidence": [
+      "고객 약 57만 명",
+      "일반 회원 약 16만2천 명, 선물하기 고객 약 1만4천 명, 휴면회원 약 39만3천 명 포함",
+      "공동현관 비밀번호 등 9개 항목"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "nice-info-2026-digitaltoday",
+    "incidentIds": [
+      "nice-info-2026"
+    ],
+    "title": "나이스정보통신, 가맹점·임직원 개인정보 4만5980건 유출",
+    "publisher": "디지털투데이",
+    "author": null,
+    "publishedAt": "2026-12-13",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282",
+    "canonicalUrl": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282",
+    "sourceType": "news",
+    "summary": "회사 발표를 인용해 침해된 시스템, 유출 규모와 정보 항목을 보도했습니다.",
+    "keyFindings": [
+      "총 45,980건: 가맹점 임직원 45,460건, 본사·대리점 임직원 520건",
+      "9,899건은 성명만 포함",
+      "출고관리 시스템 임직원 아이디·비밀번호 등 유출"
+    ],
+    "evidence": [
+      "총 45,980건: 가맹점 임직원 45,460건, 본사·대리점 임직원 520건",
+      "9,899건은 성명만 포함",
+      "출고관리 시스템 임직원 아이디·비밀번호 등 유출"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "hanmi-group-2026-yna",
+    "incidentIds": [
+      "hanmi-group-2026"
+    ],
+    "title": "한미약품그룹 해킹 피해…고객·주주 개인정보 유출",
+    "publisher": "연합뉴스",
+    "author": null,
+    "publishedAt": "2026-12-14",
+    "collectedAt": "2026-12-15",
+    "updatedAt": "2026-12-15",
+    "originalUrl": "https://www.yna.co.kr/view/AKR20261214169700017?section=industry%2Fbioindustry-health",
+    "canonicalUrl": "https://www.yna.co.kr/view/AKR20261214169700017?section=industry%2Fbioindustry-health",
+    "sourceType": "news",
+    "summary": "세 회사의 안내문을 바탕으로 사고 시점, 대상 회사와 유출 가능 항목을 보도했습니다.",
+    "keyFindings": [
+      "한미약품·한미사이언스·온라인팜에서 같은 날 사고 확인",
+      "개인정보 포함 문서 유출, 전체 피해 규모는 미공개",
+      "주민등록번호·계좌·건강·의료정보 등 포함 가능"
+    ],
+    "evidence": [
+      "한미약품·한미사이언스·온라인팜에서 같은 날 사고 확인",
+      "개인정보 포함 문서 유출, 전체 피해 규모는 미공개",
+      "주민등록번호·계좌·건강·의료정보 등 포함 가능"
+    ],
+    "reliability": "언론 보도 · 기사에 인용된 당사자 발표 범위에서 사용",
+    "archivedFile": null,
+    "archivedUrl": null,
+    "sha256": null,
+    "license": "원문 페이지의 이용·재배포 조건 참조",
+    "linkStatus": "available",
+    "verifiedAt": "2026-12-15"
   }
 ]
