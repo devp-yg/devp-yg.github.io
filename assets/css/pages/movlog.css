@@ -1349,3 +1349,25 @@
         transition-duration: 0.01ms !important;
     }
 }
+
+.movlog-glance, .movlog-ipad { padding: 110px 32px; }
+.movlog-glance { background: #fff3dd; }
+.movlog-glance-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 42px; }
+.movlog-glance-card { background: #fffdf7; border: 1px solid var(--movlog-line); border-radius: 28px; padding: 34px; overflow: hidden; }
+.movlog-glance-card h3 { color: var(--movlog-ink); font-size: 1.65rem; margin: 0 0 14px; }
+.movlog-glance-card > p:not(.movlog-kicker), .movlog-ipad-grid > div > p:not(.movlog-kicker) { line-height: 1.75; }
+.movlog-glance-card figure { margin: 25px 0 0; }
+.movlog-glance-card figure img { border-radius: 20px; display: block; max-width: 100%; }
+.movlog-live-card { background: #3f2b20; }
+.movlog-live-card h3 { color: #fff9ed; }
+.movlog-live-card > p:not(.movlog-kicker) { color: #e7d9c9; }
+.movlog-live-card .movlog-kicker { color: #ffc67f; }
+.movlog-ipad { background: #fffdf7; }
+.movlog-ipad-grid { align-items: center; display: grid; gap: 55px; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+.movlog-ipad-grid figure { background: #342b27; border: 8px solid #342b27; border-radius: 25px; box-shadow: 0 24px 55px rgba(63,43,32,.18); margin: 0; overflow: hidden; }
+.movlog-ipad-grid img { display: block; height: auto; width: 100%; }
+@media (max-width: 760px) {
+    .movlog-glance, .movlog-ipad { padding: 72px 22px; }
+    .movlog-glance-grid, .movlog-ipad-grid { grid-template-columns: 1fr; }
+    .movlog-glance-card { padding: 26px; }
+}

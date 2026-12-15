@@ -466,7 +466,20 @@
     "finalKicker": "TRACE YOUR PATH, TELL YOUR STORY",
     "finalTitle": "Start with today’s movement.<br><em>Make it your story.</em>",
     "finalDescription": "Movlog is available to download for free on the App Store.",
-    "allApps": "View all apps"
+    "allApps": "View all apps",
+    "glanceTitle": "Your day at a glance,<br /><em>even outside the app.</em>",
+    "glanceDescription": "Keep your records close with Home Screen widgets and Live Activities.",
+    "widgetLabel": "HOME SCREEN WIDGETS",
+    "widgetTitle": "Today’s record and route",
+    "widgetDescription": "See your movement distance and time, photos, and events in the Today widget. The Today’s Route widget shows your path, total distance, and update time. Tap a widget to open today’s record.",
+    "widgetAlt": "Today’s Route widget on the Home Screen, before any movement is recorded",
+    "liveLabel": "LIVE ACTIVITY",
+    "liveTitle": "See your movement as it happens",
+    "liveDescription": "Check your movement or stay status, time, and distance on the Lock Screen and Dynamic Island. Available on iOS 18 or later, with support for compatible Apple Watch and CarPlay.",
+    "ipadTitle": "More room for<br /><em>your journeys.</em>",
+    "ipadDescription": "Movlog is on iPad, too. Explore your maps and records on a larger screen, and revisit your journeys with the visit map and replay.",
+    "ipadAlt": "Movlog map running on iPad in landscape",
+    "liveAlt": "Movlog recording status in a Live Activity on the Lock Screen"
   },
   "apps": {
     "snapqr": {

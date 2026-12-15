@@ -466,7 +466,20 @@
     "finalKicker": "TRACE YOUR PATH, TELL YOUR STORY",
     "finalTitle": "오늘의 이동부터<br><em>나만의 이야기를 시작해요.</em>",
     "finalDescription": "무블로그는 App Store에서 무료로 다운로드할 수 있습니다.",
-    "allApps": "앱 전체 보기"
+    "allApps": "앱 전체 보기",
+    "glanceTitle": "앱을 열지 않아도<br /><em>오늘의 이동을 한눈에.</em>",
+    "glanceDescription": "홈 화면의 위젯과 실시간 현황으로 기록을 가까이에서 확인하세요.",
+    "widgetLabel": "홈 화면 위젯",
+    "widgetTitle": "오늘의 기록과 이동 지도",
+    "widgetDescription": "오늘 기록 위젯에서 이동 거리와 시간, 사진과 이벤트를 살펴보세요. 오늘의 이동 지도 위젯은 경로와 총 이동 거리, 집계 시각을 보여줍니다. 위젯을 누르면 오늘 기록이 열려요.",
+    "widgetAlt": "홈 화면의 오늘의 이동 지도 위젯: 아직 기록이 없는 상태",
+    "liveLabel": "실시간 현황",
+    "liveTitle": "지금의 움직임을 바로 확인",
+    "liveDescription": "잠금 화면과 Dynamic Island에서 이동이나 체류 상태와 시간, 거리를 확인하세요. iOS 18 이상에서 사용할 수 있으며 호환되는 Apple Watch와 CarPlay도 지원합니다.",
+    "ipadTitle": "더 넓게 펼쳐지는<br /><em>나의 이동 기록.</em>",
+    "ipadDescription": "iPad에서도 무블로그를 만나보세요. 넓은 화면에서 지도와 기록을 살펴보고, 방문 지도와 리플레이로 지나온 여정을 다시 만나볼 수 있어요.",
+    "ipadAlt": "iPad 가로 화면에서 실행한 무블로그 지도",
+    "liveAlt": "잠금 화면에 표시된 무블로그 기록 중 실시간 현황"
   },
   "apps": {
     "snapqr": {
