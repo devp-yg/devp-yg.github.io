@@ -1371,3 +1371,22 @@
     .movlog-glance-grid, .movlog-ipad-grid { grid-template-columns: 1fr; }
     .movlog-glance-card { padding: 26px; }
 }
+
+.movlog-examples { background: #fffaf0; padding: 105px 32px; }
+.movlog-example-intro { font-size: 1.05rem; line-height: 1.75; margin: 22px 0 0; max-width: 740px; }
+.movlog-example-note { font-size: .85rem; margin: 12px 0 0; }
+.movlog-widget-gallery { align-items: start; display: grid; gap: 24px; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 36px; }
+.movlog-widget-gallery figure, .movlog-live-gallery figure { margin: 0; min-width: 0; }
+.movlog-widget-gallery img { border-radius: 18px; box-shadow: 0 12px 32px rgba(63,43,32,.12); display: block; height: auto; width: 100%; }
+.movlog-widget-gallery figcaption { color: var(--movlog-ink); font-weight: 700; margin-top: 14px; }
+.movlog-live-gallery-heading { margin-top: 110px; }
+.movlog-live-gallery { display: grid; gap: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 36px; }
+.movlog-live-gallery figure { background: #f1e8da; border-radius: 22px; padding: 20px; }
+.movlog-live-gallery figcaption { color: var(--movlog-ink); font-size: .9rem; font-weight: 700; margin-bottom: 12px; }
+.movlog-live-gallery img { border-radius: 16px; display: block; height: auto; width: 100%; }
+@media (max-width: 760px) {
+    .movlog-examples { padding: 72px 22px; }
+    .movlog-widget-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .movlog-live-gallery { grid-template-columns: 1fr; }
+    .movlog-live-gallery-heading { margin-top: 72px; }
+}
