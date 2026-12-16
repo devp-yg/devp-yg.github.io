@@ -510,7 +510,9 @@
     "stateParked": "Parked",
     "stateParkedAlt": "Parked Live Activity example",
     "stateStaying": "Staying",
-    "stateStayingAlt": "Staying Live Activity example"
+    "stateStayingAlt": "Staying Live Activity example",
+    "liveScrollHint": "Scroll sideways to explore every state. →",
+    "liveGalleryLabel": "Live Activity state examples"
   },
   "apps": {
     "snapqr": {

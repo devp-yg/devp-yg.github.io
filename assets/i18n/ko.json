@@ -510,7 +510,9 @@
     "stateParked": "주차",
     "stateParkedAlt": "주차 실시간 현황 예시",
     "stateStaying": "체류",
-    "stateStayingAlt": "체류 실시간 현황 예시"
+    "stateStayingAlt": "체류 실시간 현황 예시",
+    "liveScrollHint": "옆으로 넘겨 모든 상태를 살펴보세요. →",
+    "liveGalleryLabel": "실시간 현황 상태 예시"
   },
   "apps": {
     "snapqr": {
